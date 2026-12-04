@@ -449,6 +449,37 @@ export default {
   'A aba Roteiro está escondida no painel do OBS. O roteiro continua guardado.':
     'The Rundown tab is hidden in the OBS panel. The order of service is still saved.',
   'clique: ir para o passo': 'click: go to the step',
+  'Painel em outro computador ou celular': 'Panel on another computer or phone',
+  'Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.':
+    'Open the control panel on another computer, tablet or phone on the same network as this computer. Only the panel is available on the network, and only to those who have the access code. It does not work over the internet, from outside the network.',
+  'Permitir o painel na rede': 'Allow the panel on the network',
+  'Não foi possível abrir o painel na rede: {reason}':
+    'Could not open the panel on the network: {reason}',
+  'Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.':
+    'This computer is not on any network. Connect to Wi-Fi or cable.',
+  'No outro computador, abra este endereço no navegador':
+    'On the other computer, open this address in the browser',
+  'Código de acesso': 'Access code',
+  'No celular, aponte a câmera para o QR Code: ele já leva o código.':
+    'On a phone, point the camera at the QR code: it already carries the code.',
+  'Rede deste computador': 'Network of this computer',
+  'Senha (opcional)': 'Password (optional)',
+  'Sem senha': 'No password',
+  'Salvar senha': 'Save password',
+  'Tirar a senha': 'Remove password',
+  'Gerar novo código': 'New code',
+  'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.':
+    'If the page does not open on the other device, allow Church Lower Thirds in the firewall of this computer.',
+  'Senha salva: o painel na rede vai pedir a senha':
+    'Password saved: the panel on the network will ask for it',
+  'Senha removida': 'Password removed',
+  'Novo código gerado: quem já tinha entrado precisa entrar de novo':
+    'New code created: whoever was already in must enter again',
+  'A senha precisa ter pelo menos 4 caracteres': 'The password needs at least 4 characters',
+  'Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?':
+    'Whoever already opened the panel on another device loses access and must type the new code. Continue?',
+  'Copia o endereço para abrir no outro computador':
+    'Copies the address to open on the other computer',
   'No ar agora': 'On air now',
   'No ar': 'On air',
   'Fora do ar': 'Off air',

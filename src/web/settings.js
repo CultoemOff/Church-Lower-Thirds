@@ -3102,6 +3102,7 @@ const pages = {
     const label = (el) => PAGES.find(([id]) => id === el)?.[1] || 'Todos os elementos';
     return [
       obsCard(),
+      remoteCard(),
       card(
         'Endereços para copiar',
         ...mainAddresses(),
@@ -3609,12 +3610,12 @@ function renderNav() {
 }
 // ---------- Addresses for OBS ----------
 /** An address with a button that copies it (and says so on the button itself). */
-function copyRow(text, { primary = false } = {}) {
+function copyRow(text, { primary = false, title = 'Copia o endereço para colar no OBS' } = {}) {
   const button = h(
     'button',
     {
       class: primary ? 'primary' : '',
-      title: 'Copia o endereço para colar no OBS',
+      title,
       onclick: async () => {
         try {
           await navigator.clipboard.writeText(text);
@@ -4181,6 +4182,168 @@ function obsCard() {
     hint(
       'O painel de controle (dock) ainda é adicionado à mão: o OBS não deixa um programa criar docks. O endereço está logo abaixo.',
     ),
+  );
+}
+// ---------- The panel on another computer or phone of the same network ----------
+// Turning it on opens the door on the network (the server's remote.ts): the address, the
+// access code and the QR code that carries both are shown here.
+let remoteState = null,
+  remoteAsked = false,
+  remoteNet = '',
+  remoteBusy = false;
+async function remoteSet(change, done) {
+  remoteBusy = true;
+  const r = await api('/api/remote', { method: 'POST', body: change });
+  remoteBusy = false;
+  if (r.error) toast(friendly(r.error));
+  else {
+    remoteState = r;
+    if (done) toast(t(done));
+  }
+  renderForm();
+}
+function remoteCard() {
+  if (!remoteAsked) {
+    remoteAsked = true;
+    api('/api/remote').then((r) => {
+      if (r.error) return;
+      remoteState = r;
+      renderForm();
+    });
+  }
+  const s = remoteState,
+    on = !!s?.enabled,
+    at = s?.addresses?.find((a) => a.address === remoteNet) || s?.addresses?.[0];
+  let password = '';
+  const savePassword = () =>
+    password.length < 4
+      ? toast(t('A senha precisa ter pelo menos 4 caracteres'))
+      : remoteSet({ password }, 'Senha salva: o painel na rede vai pedir a senha');
+  return card(
+    'Painel em outro computador ou celular',
+    hint(
+      'Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.',
+    ),
+    h(
+      'label',
+      { class: 'field check remoteSwitch' },
+      h('input', {
+        type: 'checkbox',
+        checked: on,
+        disabled: !s || remoteBusy,
+        onchange: (e) => remoteSet({ enabled: e.target.checked }),
+      }),
+      h('span', {}, 'Permitir o painel na rede'),
+    ),
+    !on
+      ? null
+      : s.error
+        ? h(
+            'p',
+            { class: 'hint bad', 'data-raw': '' },
+            t('Não foi possível abrir o painel na rede: {reason}', { reason: friendly(s.error) }),
+          )
+        : !at
+          ? hint('Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.', 'bad')
+          : h(
+              'div',
+              { class: 'remoteBox' },
+              h('img', {
+                class: 'remoteQr',
+                alt: 'QR Code',
+                src: 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(at.qr),
+              }),
+              h(
+                'div',
+                { class: 'remoteSide' },
+                field(
+                  'No outro computador, abra este endereço no navegador',
+                  copyRow(at.url, { title: 'Copia o endereço para abrir no outro computador' }),
+                ),
+                field(
+                  'Código de acesso',
+                  h('code', { class: 'remoteCode', 'data-raw': '' }, s.code),
+                ),
+                hint('No celular, aponte a câmera para o QR Code: ele já leva o código.'),
+                s.addresses.length > 1
+                  ? field(
+                      'Rede deste computador',
+                      h(
+                        'select',
+                        {
+                          'data-raw': '',
+                          onchange: (e) => {
+                            remoteNet = e.target.value;
+                            renderForm();
+                          },
+                        },
+                        s.addresses.map((a) =>
+                          h(
+                            'option',
+                            { value: a.address, selected: a.address === at.address },
+                            a.address,
+                          ),
+                        ),
+                      ),
+                    )
+                  : null,
+              ),
+            ),
+    on
+      ? grid(
+          field(
+            'Senha (opcional)',
+            h('input', {
+              type: 'password',
+              autocomplete: 'new-password',
+              maxlength: 128,
+              placeholder: s.hasPassword ? '••••••' : t('Sem senha'),
+              'data-raw': '',
+              oninput: (e) => (password = e.target.value),
+              onkeydown: (e) => e.key === 'Enter' && savePassword(),
+            }),
+          ),
+        )
+      : null,
+    on
+      ? h(
+          'div',
+          { class: 'fillRow remoteActions' },
+          h('button', { disabled: remoteBusy, onclick: savePassword }, 'Salvar senha'),
+          s.hasPassword
+            ? h(
+                'button',
+                {
+                  disabled: remoteBusy,
+                  onclick: () => remoteSet({ password: null }, 'Senha removida'),
+                },
+                'Tirar a senha',
+              )
+            : null,
+          h(
+            'button',
+            {
+              disabled: remoteBusy,
+              onclick: () =>
+                confirm(
+                  t(
+                    'Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?',
+                  ),
+                ) &&
+                remoteSet(
+                  { newCode: true },
+                  'Novo código gerado: quem já tinha entrado precisa entrar de novo',
+                ),
+            },
+            'Gerar novo código',
+          ),
+        )
+      : null,
+    on
+      ? hint(
+          'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.',
+        )
+      : null,
   );
 }
 // ---------- Simple and advanced ----------

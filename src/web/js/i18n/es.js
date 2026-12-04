@@ -457,6 +457,37 @@ export default {
   'A aba Roteiro está escondida no painel do OBS. O roteiro continua guardado.':
     'La pestaña Guion está oculta en el panel de OBS. El guion sigue guardado.',
   'clique: ir para o passo': 'clic: ir al paso',
+  'Painel em outro computador ou celular': 'Panel en otro ordenador o móvil',
+  'Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.':
+    'Abre el panel de control en otro ordenador, tableta o móvil que esté en la misma red que este ordenador. Solo el panel queda disponible en la red, y solo para quien tiene el código de acceso. No funciona por internet, desde fuera de la red.',
+  'Permitir o painel na rede': 'Permitir el panel en la red',
+  'Não foi possível abrir o painel na rede: {reason}':
+    'No se pudo abrir el panel en la red: {reason}',
+  'Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.':
+    'Este ordenador no está en ninguna red. Conéctalo a la Wi-Fi o al cable.',
+  'No outro computador, abra este endereço no navegador':
+    'En el otro ordenador, abre esta dirección en el navegador',
+  'Código de acesso': 'Código de acceso',
+  'No celular, aponte a câmera para o QR Code: ele já leva o código.':
+    'En el móvil, apunta la cámara al código QR: ya lleva el código.',
+  'Rede deste computador': 'Red de este ordenador',
+  'Senha (opcional)': 'Contraseña (opcional)',
+  'Sem senha': 'Sin contraseña',
+  'Salvar senha': 'Guardar contraseña',
+  'Tirar a senha': 'Quitar la contraseña',
+  'Gerar novo código': 'Nuevo código',
+  'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.':
+    'Si la página no se abre en el otro dispositivo, permite Church Lower Thirds en el firewall de este ordenador.',
+  'Senha salva: o painel na rede vai pedir a senha':
+    'Contraseña guardada: el panel en la red la pedirá',
+  'Senha removida': 'Contraseña quitada',
+  'Novo código gerado: quem já tinha entrado precisa entrar de novo':
+    'Nuevo código generado: quien ya había entrado debe entrar de nuevo',
+  'A senha precisa ter pelo menos 4 caracteres': 'La contraseña necesita al menos 4 caracteres',
+  'Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?':
+    'Quien ya abrió el panel en otro dispositivo pierde el acceso y debe escribir el nuevo código. ¿Continuar?',
+  'Copia o endereço para abrir no outro computador':
+    'Copia la dirección para abrirla en el otro ordenador',
   'No ar agora': 'Al aire ahora',
   'No ar': 'Al aire',
   'Fora do ar': 'Fuera del aire',

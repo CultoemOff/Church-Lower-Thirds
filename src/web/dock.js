@@ -23,6 +23,10 @@ const built = {}; // panes are built once, so typing is never interrupted by an 
 let builtFor = null; // the profile the panes were built for
 const editing = { lower: '', agenda: '' };
 document.documentElement.classList.toggle('inObs', !!window.obsstudio);
+// Opened from another computer or a phone (the panel on the network): what opens the settings
+// page is left out, since that page stays on the computer of the program.
+const remote = !/^(127\.0\.0\.1|localhost|\[::1\])$/i.test(location.hostname);
+document.documentElement.classList.toggle('remote', remote);
 
 function applyTheme(t = theme()) {
   $('#themeToggle img').src = t === 'dark' ? '/icons/sun.svg' : '/icons/moon.svg';
@@ -1152,6 +1156,7 @@ function buildRundown() {
           'a',
           {
             href: '#',
+            class: 'localOnly',
             title: 'Abre as configurações para montar ou mudar o roteiro',
             onclick: (e) => (e.preventDefault(), command('/api/open-settings?page=rundown')),
           },
@@ -1373,7 +1378,7 @@ $('#openSettings').onclick = () => command('/api/open-settings');
 
 autoLocalize();
 // A quiet check: the gear gets a dot when a new version can be installed from the settings.
-api('/api/update').then((u) => {
+(remote ? Promise.resolve({}) : api('/api/update')).then((u) => {
   if (!u.newer) return;
   const gear = $('#openSettings');
   gear.classList.add('hasUpdate');

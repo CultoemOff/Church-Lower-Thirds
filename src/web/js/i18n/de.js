@@ -460,6 +460,37 @@ export default {
   'A aba Roteiro está escondida no painel do OBS. O roteiro continua guardado.':
     'Der Tab Ablauf ist im OBS-Panel ausgeblendet. Der Ablauf bleibt gespeichert.',
   'clique: ir para o passo': 'Klick: zum Schritt gehen',
+  'Painel em outro computador ou celular': 'Bedienfeld auf einem anderen Computer oder Handy',
+  'Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.':
+    'Öffne das Bedienfeld auf einem anderen Computer, Tablet oder Handy im selben Netzwerk wie dieser Computer. Nur das Bedienfeld ist im Netzwerk verfügbar, und nur für alle, die den Zugangscode haben. Über das Internet, von außerhalb des Netzwerks, funktioniert es nicht.',
+  'Permitir o painel na rede': 'Bedienfeld im Netzwerk erlauben',
+  'Não foi possível abrir o painel na rede: {reason}':
+    'Das Bedienfeld konnte im Netzwerk nicht geöffnet werden: {reason}',
+  'Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.':
+    'Dieser Computer ist in keinem Netzwerk. Verbinde ihn mit WLAN oder Kabel.',
+  'No outro computador, abra este endereço no navegador':
+    'Öffne auf dem anderen Computer diese Adresse im Browser',
+  'Código de acesso': 'Zugangscode',
+  'No celular, aponte a câmera para o QR Code: ele já leva o código.':
+    'Richte am Handy die Kamera auf den QR-Code: Er enthält den Code bereits.',
+  'Rede deste computador': 'Netzwerk dieses Computers',
+  'Senha (opcional)': 'Passwort (optional)',
+  'Sem senha': 'Kein Passwort',
+  'Salvar senha': 'Passwort speichern',
+  'Tirar a senha': 'Passwort entfernen',
+  'Gerar novo código': 'Neuer Code',
+  'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.':
+    'Öffnet sich die Seite auf dem anderen Gerät nicht, erlaube Church Lower Thirds in der Firewall dieses Computers.',
+  'Senha salva: o painel na rede vai pedir a senha':
+    'Passwort gespeichert: Das Bedienfeld im Netzwerk fragt danach',
+  'Senha removida': 'Passwort entfernt',
+  'Novo código gerado: quem já tinha entrado precisa entrar de novo':
+    'Neuer Code erstellt: Wer schon angemeldet war, muss sich neu anmelden',
+  'A senha precisa ter pelo menos 4 caracteres': 'Das Passwort braucht mindestens 4 Zeichen',
+  'Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?':
+    'Wer das Bedienfeld schon auf einem anderen Gerät geöffnet hat, verliert den Zugriff und muss den neuen Code eingeben. Fortfahren?',
+  'Copia o endereço para abrir no outro computador':
+    'Kopiert die Adresse zum Öffnen auf dem anderen Computer',
   'No ar agora': 'Jetzt im Bild',
   'No ar': 'Im Bild',
   'Fora do ar': 'Nicht im Bild',

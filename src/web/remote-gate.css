@@ -1,0 +1,108 @@
+/* Church Lower Thirds — the door of the panel on the network (served by remote.ts) */
+:root {
+  --bg: #101319;
+  --panel: #181d25;
+  --text: #f3f5f8;
+  --muted: #95a0b0;
+  --border: #2d3542;
+  --accent: #4f7cff;
+  --danger: #ff6b6b;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px system-ui,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: calc(16px + env(safe-area-inset-top)) 18px calc(12px + env(safe-area-inset-bottom));
+}
+[hidden] {
+  display: none !important;
+}
+main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  text-align: center;
+}
+main img {
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+}
+h1 {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+}
+p {
+  margin: 0;
+  max-width: 36ch;
+  line-height: 1.45;
+  color: var(--muted);
+}
+form {
+  display: grid;
+  gap: 10px;
+  width: min(100%, 320px);
+  margin-top: 6px;
+}
+input,
+button {
+  width: 100%;
+  min-width: 0;
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  padding: 0 14px;
+}
+#code {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+#code::placeholder {
+  font-weight: 400;
+  opacity: 0.35;
+}
+button {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+button:disabled {
+  opacity: 0.6;
+}
+.note {
+  min-height: 1.45em;
+  color: var(--danger);
+}
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+footer b {
+  color: var(--text);
+}

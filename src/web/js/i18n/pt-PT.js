@@ -102,6 +102,9 @@ export default {
     'A separador Roteiro está escondida. Clique para voltar a aparecer no painel do OBS.',
   'A aba Roteiro está escondida no painel do OBS. O roteiro continua guardado.':
     'A separador Roteiro está escondida no painel do OBS. O roteiro continua guardado.',
+  'No celular, aponte a câmera para o QR Code: ele já leva o código.':
+    'No telemóvel, aponte a câmara para o código QR: já leva o código.',
+  'Salvar senha': 'Guardar palavra-passe',
   'Seus arquivos': 'Os seus ficheiros',
   'Esta pasta guarda as configurações, os nomes, as imagens e os arquivos das fontes do OBS. Copie a pasta inteira para fazer backup.':
     'Esta pasta guarda as definições, os nomes, as imagens e os ficheiros das fontes do OBS. Copie a pasta inteira para fazer backup.',
@@ -295,4 +298,23 @@ export default {
     'Eliminar este perfil, com os nomes, textos e contribuições que guarda.',
   'Excluir o perfil "{name}"? Os nomes e textos dele também são apagados.':
     'Eliminar o perfil "{name}"? Os nomes e textos dele também são apagados.',
+  'Painel em outro computador ou celular': 'Painel noutro computador ou telemóvel',
+  'Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.':
+    'Abra o painel de controlo noutro computador, tablet ou telemóvel que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.',
+  'Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.':
+    'Este computador não está em nenhuma rede. Ligue-o ao Wi-Fi ou ao cabo.',
+  'No outro computador, abra este endereço no navegador':
+    'No outro computador, abra este endereço no navegador',
+  'Senha (opcional)': 'Palavra-passe (opcional)',
+  'Sem senha': 'Sem palavra-passe',
+  'Tirar a senha': 'Remover a palavra-passe',
+  'Senha salva: o painel na rede vai pedir a senha':
+    'Palavra-passe guardada: o painel na rede vai pedi-la',
+  'Senha removida': 'Palavra-passe removida',
+  'A senha precisa ter pelo menos 4 caracteres':
+    'A palavra-passe precisa de ter pelo menos 4 caracteres',
+  'Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?':
+    'Quem já abriu o painel noutro dispositivo perde o acesso e tem de introduzir o novo código. Continuar?',
+  'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.':
+    'Se a página não abrir no outro dispositivo, permita o Church Lower Thirds na firewall deste computador.',
 };

@@ -1,6 +1,6 @@
-**Church Lower Thirds 1.1** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
+**Church Lower Thirds 1.2** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
 
-Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.1: the offering card stays on air until it is switched off and has a live miniature in the OBS panel, saved names can be kept in folding groups, each kind of QR keeps its own texts, and the order-of-service tab can be hidden.
+Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.2: the control panel can be opened on another computer, tablet or phone of the same network, with an access code (and a QR code that carries it) and an optional password.
 
 ### Download
 
@@ -14,6 +14,14 @@ Free lower thirds & overlays for church live streams in OBS Studio, for **Window
 - **Windows:** se o SmartScreen avisar, clique em **Mais informações › Executar assim mesmo**.
 - **macOS:** o pacote ainda não é assinado pela Apple. No macOS 15 ou mais novo, abra **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; no 13 e no 14, clique no arquivo com o botão direito e escolha **Abrir**.
 
+### Novidades da 1.2
+
+- **Painel em outro computador ou celular.** Em **Configurações › OBS e atalhos**, ligue "Permitir o painel na rede". O programa mostra um endereço, um código de acesso e um QR Code. No outro computador, abra o endereço no navegador e digite o código; no celular, aponte a câmera para o QR Code.
+- **Só na mesma rede.** Funciona no Wi-Fi ou no cabo da igreja, sem abrir porta no roteador. Não funciona pela internet, de fora da rede.
+- **Só o painel.** Pela rede dá para mostrar e esconder os elementos, digitar nomes, trocar de perfil e seguir o roteiro. As configurações, o backup, a restauração e a atualização continuam só no computador do programa.
+- **Senha opcional** e botão para gerar um novo código, que tira o acesso de quem já tinha entrado.
+- **Desligado por padrão.** Enquanto a opção estiver desligada, o programa não aparece na rede. No Windows, o instalador cria a regra de firewall para a rede local.
+
 ### Novidades da 1.1
 
 - **Ofertas e dízimos ficam no ar até serem desligados.** O cartão com o QR Code não segue mais o tempo na tela (as pessoas precisam de tempo para apontar a câmera). Por isso a aba não tem mais o botão de fixar. Nomes, redes, comentários e agenda continuam como antes.
@@ -24,6 +32,6 @@ Free lower thirds & overlays for church live streams in OBS Studio, for **Window
 - **Grupos de nomes.** O botão "+ Grupo" cria grupos (Pastores, Louvor, Convidados…). Cada grupo pode ser minimizado, renomeado e removido (os nomes continuam na lista). A busca procura em todos os grupos de uma vez. Nas configurações, cada nome ganhou o campo do grupo.
 - **Esconder o roteiro.** Quem não usa o roteiro do culto pode tirar a aba do painel: "Esconder esta aba" no próprio roteiro, ou o olho de "Roteiro do culto" nas configurações. O roteiro continua guardado.
 
-### Quem atualiza da 1.0
+### Quem atualiza
 
 A atualização é feita pelo botão **Atualizar agora**, e as configurações são mantidas. O título e o texto do cartão que estavam em uso ficam com o tipo de QR que estava selecionado. Depois de atualizar, se o OBS ainda mostrar o visual antigo, use **Atualizar cache da página atual** nas propriedades de cada fonte de navegador e do painel.

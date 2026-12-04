@@ -255,3 +255,45 @@ Perfil: troca de uma vez tudo o que é de uma igreja ou de um evento (nome, log�
 
 Liga ou desliga na tela o elemento desta aba
 Liga ou desliga no ecrã o elemento deste separador
+
+Painel em outro computador ou celular
+Painel noutro computador ou telemóvel
+
+Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.
+Abra o painel de controlo noutro computador, tablet ou telemóvel que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.
+
+Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.
+Este computador não está em nenhuma rede. Ligue-o ao Wi-Fi ou ao cabo.
+
+No outro computador, abra este endereço no navegador
+No outro computador, abra este endereço no navegador
+
+No celular, aponte a câmera para o QR Code: ele já leva o código.
+No telemóvel, aponte a câmara para o código QR: já leva o código.
+
+Senha (opcional)
+Palavra-passe (opcional)
+
+Sem senha
+Sem palavra-passe
+
+Salvar senha
+Guardar palavra-passe
+
+Tirar a senha
+Remover a palavra-passe
+
+Senha salva: o painel na rede vai pedir a senha
+Palavra-passe guardada: o painel na rede vai pedi-la
+
+Senha removida
+Palavra-passe removida
+
+A senha precisa ter pelo menos 4 caracteres
+A palavra-passe precisa de ter pelo menos 4 caracteres
+
+Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?
+Quem já abriu o painel noutro dispositivo perde o acesso e tem de introduzir o novo código. Continuar?
+
+Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.
+Se a página não abrir no outro dispositivo, permita o Church Lower Thirds na firewall deste computador.

@@ -105,9 +105,15 @@ Name: "{group}\Church Lower Thirds"; Filename: "{sys}\wscript.exe"; Parameters: 
 Root: HKLM; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "Church Lower Thirds"; ValueData: """{sys}\wscript.exe"" ""{app}\start-server.vbs"""; Flags: uninsdeletevalue
 
 [UninstallRun]
+Filename: "{sys}\netsh.exe"; Parameters: "advfirewall firewall delete rule name=""Church Lower Thirds"""; Flags: runhidden waituntilterminated; RunOnceId: "RemoveLowerThirdFirewallRule"
 Filename: "powershell.exe"; Parameters: "-NoProfile -ExecutionPolicy Bypass -File ""{app}\stop-server.ps1"" -AppDir ""{app}"""; Flags: runhidden waituntilterminated; RunOnceId: "StopLowerThirdServer"
 
 [Run]
+; The panel on the network (Settings > OBS and shortcuts): computers and phones of the same
+; network reach the runtime of the program, and nothing listens there until the person
+; turns that option on.
+Filename: "{sys}\netsh.exe"; Parameters: "advfirewall firewall delete rule name=""Church Lower Thirds"""; Flags: runhidden waituntilterminated
+Filename: "{sys}\netsh.exe"; Parameters: "advfirewall firewall add rule name=""Church Lower Thirds"" dir=in action=allow program=""{app}\runtime\node.exe"" protocol=TCP remoteip=localsubnet profile=any"; Flags: runhidden waituntilterminated
 ; Always start the server (silent installs too); opening the page is optional.
 ; runasoriginaluser: started as the person at the computer, not as the administrator whose
 ; password was typed, so the settings land in the right account.
