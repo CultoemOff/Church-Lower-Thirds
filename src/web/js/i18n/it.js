@@ -455,6 +455,37 @@ export default {
   'A aba Roteiro está escondida no painel do OBS. O roteiro continua guardado.':
     'La scheda Scaletta è nascosta nel pannello di OBS. La scaletta resta salvata.',
   'clique: ir para o passo': 'clic: vai al passo',
+  'Painel em outro computador ou celular': 'Pannello su un altro computer o telefono',
+  'Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.':
+    'Apri il pannello di controllo su un altro computer, tablet o telefono che sia sulla stessa rete di questo computer. Solo il pannello è disponibile in rete, e solo per chi ha il codice di accesso. Non funziona via internet, da fuori della rete.',
+  'Permitir o painel na rede': 'Consenti il pannello in rete',
+  'Não foi possível abrir o painel na rede: {reason}':
+    'Impossibile aprire il pannello in rete: {reason}',
+  'Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.':
+    'Questo computer non è in nessuna rete. Collegalo al Wi-Fi o al cavo.',
+  'No outro computador, abra este endereço no navegador':
+    "Sull'altro computer, apri questo indirizzo nel browser",
+  'Código de acesso': 'Codice di accesso',
+  'No celular, aponte a câmera para o QR Code: ele já leva o código.':
+    'Sul telefono, inquadra il codice QR con la fotocamera: contiene già il codice.',
+  'Rede deste computador': 'Rete di questo computer',
+  'Senha (opcional)': 'Password (facoltativa)',
+  'Sem senha': 'Nessuna password',
+  'Salvar senha': 'Salva password',
+  'Tirar a senha': 'Rimuovi la password',
+  'Gerar novo código': 'Nuovo codice',
+  'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.':
+    "Se la pagina non si apre sull'altro dispositivo, consenti Church Lower Thirds nel firewall di questo computer.",
+  'Senha salva: o painel na rede vai pedir a senha':
+    'Password salvata: il pannello in rete la chiederà',
+  'Senha removida': 'Password rimossa',
+  'Novo código gerado: quem já tinha entrado precisa entrar de novo':
+    'Nuovo codice generato: chi era già entrato deve entrare di nuovo',
+  'A senha precisa ter pelo menos 4 caracteres': 'La password deve avere almeno 4 caratteri',
+  'Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?':
+    "Chi ha già aperto il pannello su un altro dispositivo perde l'accesso e deve digitare il nuovo codice. Continuare?",
+  'Copia o endereço para abrir no outro computador':
+    "Copia l'indirizzo da aprire sull'altro computer",
   'No ar agora': 'In onda ora',
   'No ar': 'In onda',
   'Fora do ar': 'Non in onda',

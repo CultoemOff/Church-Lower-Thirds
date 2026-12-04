@@ -100,6 +100,7 @@ During the service the operator only uses the panel, without leaving OBS.
 - **Time on screen.** A global time takes names, social networks and comments off by themselves, and the pin keeps what should stay.
 - **Order of service.** Puts what goes on air in order and moves on with one click on "Next". Those who do not use it can hide the tab.
 - **Profile.** Changes everything at once, for example from the Sunday service to the women's meeting.
+- **On another computer or a phone.** With "Allow the panel on the network" turned on (Settings › OBS and shortcuts), the panel opens on any device of the same network, with an access code, a QR code and an optional password. Only the panel is available; it does not work over the internet.
 
 ![The Church Lower Thirds panel next to the OBS output: one click on the name and on the switches brings each element on and off screen](docs/media/painel-dock-obs.gif)
 

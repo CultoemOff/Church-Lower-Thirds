@@ -247,6 +247,40 @@ jobs:
           # An address that does not exist answers in JSON, without internals.
           try { Invoke-WebRequest "$base/api/nope" -UseBasicParsing | Out-Null; throw "Unknown address was accepted" }
           catch { if ($_.Exception.Message -match 'accepted') { throw } }
+          # The panel on the network: off until asked for. Turned on, the door answers on the
+          # network address; the access code opens the panel and nothing else of the program.
+          $remote = Invoke-RestMethod "$base/api/remote"
+          if ($remote.enabled -or $remote.running) { throw "The panel is on the network without being asked: $($remote | ConvertTo-Json -Compress)" }
+          $remote = Invoke-RestMethod "$base/api/remote" -Method Post -ContentType 'application/json' -Body '{"enabled":true}'
+          $first = @($remote.addresses)[0]
+          if (-not $remote.running -or -not $first -or $remote.code -notmatch '^[A-Z2-9]{4}-[A-Z2-9]{4}$' -or $first.qr -notlike '<svg*') { throw "The panel did not open on the network: $($remote | ConvertTo-Json -Compress -Depth 4)" }
+          $lan = "http://$($first.address):$($remote.port)"
+          function Lan-Code([string]$Path, $Session, [string]$Method = 'Get') {
+            [int](Invoke-WebRequest "$lan$Path" -Method $Method -WebSession $Session -UseBasicParsing -SkipHttpErrorCheck).StatusCode
+          }
+          $door = Invoke-WebRequest "$lan/" -UseBasicParsing
+          if ($door.Content -notmatch 'remote-gate\.js') { throw "The door was not served at $lan" }
+          $nobody = New-Object Microsoft.PowerShell.Commands.WebRequestSession
+          foreach ($closed in '/api/state', '/dock.js', '/settings', '/api/backup') {
+            if ((Lan-Code $closed $nobody) -ne 401) { throw "$lan$closed answered without the access code" }
+          }
+          $paired = Invoke-WebRequest "$lan/pair" -Method Post -ContentType 'application/json' -Body (@{ code = $remote.code } | ConvertTo-Json) -SessionVariable inside -UseBasicParsing
+          if ($paired.StatusCode -ne 200) { throw "The access code was refused" }
+          foreach ($open in '/dock', '/dock.js', '/api/state', '/js/common.js') {
+            if ((Lan-Code $open $inside) -ne 200) { throw "$lan$open did not open with the access code" }
+          }
+          foreach ($closed in '/settings', '/settings.js', '/api/backup', '/api/remote', '/api/info') {
+            if ((Lan-Code $closed $inside) -ne 404) { throw "$lan$closed is reachable from the network" }
+          }
+          if ((Lan-Code '/api/reset' $inside 'Post') -ne 404) { throw "The settings can be reset from the network" }
+          if ((Lan-Code '/api/live/top/show' $inside 'Post') -ne 200) { throw "The panel on the network could not show an element" }
+          if (-not (Invoke-RestMethod "$base/api/state").live.top.on) { throw "The command given on the network did not reach the program" }
+          Invoke-RestMethod "$base/api/live/all/hide" -Method Post | Out-Null
+          $remote = Invoke-RestMethod "$base/api/remote" -Method Post -ContentType 'application/json' -Body '{"enabled":false}'
+          if ($remote.running) { throw "The panel did not leave the network" }
+          netsh advfirewall firewall show rule name="Church Lower Thirds" | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw "Firewall rule for the panel on the network was not created" }
+          Write-Host "Panel on the network OK at $lan; firewall rule present"
           Write-Host "Installed server v$version OK; fonts: $(@($fonts).Count)"
       - name: Installer test 3 of 5 - update over itself, change of folder
         shell: pwsh
@@ -357,6 +391,9 @@ jobs:
             if (Test-Path $f) { throw "Left behind after uninstall: $f" }
           }
           try { Invoke-RestMethod "$base/api/health" -TimeoutSec 2 | Out-Null; throw "Server still running after uninstall" } catch { if ($_.Exception.Message -match 'still running') { throw } }
+          netsh advfirewall firewall show rule name="Church Lower Thirds" | Out-Null
+          if ($LASTEXITCODE -eq 0) { throw "Firewall rule left behind by the uninstall" }
+          $global:LASTEXITCODE = 0
           Write-Host "Uninstall removed the app and stopped the server."
       - name: Name the installer after its version
         shell: pwsh
@@ -536,6 +573,31 @@ jobs:
           for _ in $(seq 1 60); do sleep 0.5; health=$(curl -fs $base/api/health) && break; done
           [ -n "$health" ] || { echo "Server did not come back after installing over itself"; exit 1; }
           curl -fs $base/api/state | grep -q '"name":"Igreja Teste"' || { echo "Settings lost by installing over itself"; exit 1; }
+          # The panel on the network: off until asked for. Turned on, the door answers on the
+          # network address; the access code opens the panel and nothing else of the program.
+          curl -fs $base/api/remote | grep -q '"running":false' || { echo "The panel is on the network without being asked"; exit 1; }
+          on=$(curl -fs -X POST -H 'content-type: application/json' -d '{"enabled":true}' $base/api/remote)
+          lan=$(node -e 'const r = JSON.parse(process.argv[1]); if (!r.running || !r.addresses.length) process.exit(1); console.log(`http://${r.addresses[0].address}:${r.port}`)' "$on") || { echo "The panel did not open on the network: $on"; exit 1; }
+          code=$(node -p 'JSON.parse(process.argv[1]).code' "$on")
+          status() { curl -s -o /dev/null -w '%{http_code}' "$@"; }
+          curl -fs "$lan/" | grep -q 'remote-gate.js' || { echo "The door was not served at $lan"; exit 1; }
+          for closed in /api/state /dock.js /settings /api/backup; do
+            [ "$(status "$lan$closed")" = 401 ] || { echo "$lan$closed answered without the access code"; exit 1; }
+          done
+          jar="$RUNNER_TEMP/door.jar"
+          [ "$(status -c "$jar" -X POST -H 'content-type: application/json' -d "{\"code\":\"$code\"}" "$lan/pair")" = 200 ] || { echo "The access code was refused"; exit 1; }
+          for open in /dock /dock.js /api/state /js/common.js; do
+            [ "$(status -b "$jar" "$lan$open")" = 200 ] || { echo "$lan$open did not open with the access code"; exit 1; }
+          done
+          for closed in /settings /settings.js /api/backup /api/remote /api/info; do
+            [ "$(status -b "$jar" "$lan$closed")" = 404 ] || { echo "$lan$closed is reachable from the network"; exit 1; }
+          done
+          [ "$(status -b "$jar" -X POST "$lan/api/reset")" = 404 ] || { echo "The settings can be reset from the network"; exit 1; }
+          [ "$(status -b "$jar" -X POST "$lan/api/live/top/show")" = 200 ] || { echo "The panel on the network could not show an element"; exit 1; }
+          curl -fs $base/api/state | grep -q '"top":{"on":true' || { echo "The command given on the network did not reach the program"; exit 1; }
+          curl -fs -X POST $base/api/live/all/hide > /dev/null
+          curl -fs -X POST -H 'content-type: application/json' -d '{"enabled":false}' $base/api/remote | grep -q '"running":false' || { echo "The panel did not leave the network"; exit 1; }
+          echo "Panel on the network OK at $lan"
           sudo "$res/uninstall.sh"
           sleep 2
           if curl -fs $base/api/health; then echo "Server still running after uninstall"; exit 1; fi

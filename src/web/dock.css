@@ -865,3 +865,10 @@ footer {
     display: none;
   }
 }
+
+/* The panel on the network: the settings page stays on the computer of the program. */
+.remote #openSettings,
+.remote .changeQr,
+.remote .localOnly {
+  display: none !important;
+}

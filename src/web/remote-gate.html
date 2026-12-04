@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#101319" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Church Lower Thirds</title>
+    <link rel="stylesheet" href="/remote-gate.css" />
+    <link rel="icon" type="image/svg+xml" href="/remote-gate.svg" />
+  </head>
+  <body>
+    <main>
+      <img src="/remote-gate.svg" alt="" />
+      <h1>Church Lower Thirds</h1>
+      <p id="text"></p>
+      <form id="form">
+        <input
+          id="code"
+          autocomplete="off"
+          autocapitalize="characters"
+          spellcheck="false"
+          maxlength="12"
+          placeholder="ABCD-EFGH"
+        />
+        <input
+          id="password"
+          type="password"
+          autocomplete="current-password"
+          maxlength="128"
+          hidden
+        />
+        <button id="enter" type="submit"></button>
+      </form>
+      <p id="note" class="note" role="status"></p>
+    </main>
+    <footer><span id="by"></span> <b>Culto em Off</b></footer>
+    <script type="module" src="/remote-gate.js"></script>
+  </body>
+</html>

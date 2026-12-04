@@ -29,6 +29,17 @@ import { installedFonts } from './fonts.js';
 import { pixPayload, validPixPayload } from './pix.js';
 import { sepaPayload } from './sepa.js';
 import { qrSvg } from './qr.js';
+import {
+  createRemote,
+  hashPassword,
+  lanAddresses,
+  MAX_PASSWORD,
+  newCode,
+  remoteConfigFrom,
+  remoteUrl,
+  shownCode,
+  type RemoteConfig,
+} from './remote.js';
 import { createObsSources } from './obs.js';
 import { SOURCES, sourceFileName, writeSourceFiles } from './sources.js';
 import {
@@ -825,6 +836,74 @@ app.post('/api/open-folder', (_q, r) => {
   r.json({ ok: true, folder: dir });
 });
 // One address per element, with the same English names as the source files.
+// ---- The panel on another computer or phone of the same network ----
+// A second server (remote.ts), a door in front of this one, that only exists while the person
+// leaves it on. Its code and password live in their own file: they are no part of the
+// settings that go to the panels, to a backup or to a shared profile.
+const remoteFile = join(dataDir, 'remote.json');
+const REMOTE_PORT_AFTER = 100;
+let remoteConfig: RemoteConfig = remoteConfigFrom(undefined);
+const remote = createRemote({ webRoot: webDir, config: () => remoteConfig, mainPort: () => port });
+async function saveRemote() {
+  const tmp = remoteFile + '.tmp';
+  await writeFile(tmp, JSON.stringify(remoteConfig, null, 2));
+  await rename(tmp, remoteFile);
+}
+async function applyRemote() {
+  try {
+    await remote.apply(port + REMOTE_PORT_AFTER);
+    return undefined;
+  } catch (e) {
+    logError('opening the panel on the network', e);
+    return (e as Error).message;
+  }
+}
+function remoteInfo(error?: string) {
+  return {
+    enabled: remoteConfig.enabled,
+    running: remote.running,
+    hasPassword: !!remoteConfig.password,
+    port: remote.port,
+    code: shownCode(remoteConfig.code),
+    addresses: remote.running
+      ? lanAddresses().map((address) => ({
+          address,
+          url: `http://${address}:${remote.port}`,
+          qr: qrSvg(remoteUrl(address, remote.port, remoteConfig.code), { margin: 2 }),
+        }))
+      : [],
+    error,
+  };
+}
+app.get('/api/remote', (_q, r) => r.json(remoteInfo()));
+app.post('/api/remote', async (q, r) => {
+  try {
+    const b = (q.body || {}) as Record<string, unknown>,
+      next = { ...remoteConfig };
+    let forget = false;
+    if (typeof b.enabled === 'boolean') next.enabled = b.enabled;
+    if (b.password === null) {
+      forget = !!next.password;
+      next.password = undefined;
+    } else if (typeof b.password === 'string' && b.password) {
+      if (b.password.length < 4 || b.password.length > MAX_PASSWORD)
+        throw new Error('Password must have 4 to 128 characters');
+      next.password = hashPassword(b.password);
+      forget = true;
+    }
+    if (b.newCode === true) {
+      next.code = newCode();
+      forget = true;
+    }
+    remoteConfig = next;
+    if (forget) remote.forget();
+    await saveRemote();
+    r.json(remoteInfo(await applyRemote()));
+  } catch (e) {
+    fail(r, e);
+  }
+});
+
 app.get('/source/:slug', (q, r) =>
   SOURCES.some((s) => s.slug === q.params.slug)
     ? r.sendFile(join(webDir, 'overlay.html'))
@@ -915,6 +994,13 @@ try {
 }
 baseUrl = `http://127.0.0.1:${port}`;
 remember(port);
+remoteConfig = remoteConfigFrom(
+  await readFile(remoteFile, 'utf8')
+    .then((text) => JSON.parse(text))
+    .catch(() => undefined),
+);
+if (remoteConfig.enabled && !(await applyRemote()))
+  console.log(`Panel on the network: port ${remote.port}`);
 sourcesDir = await writeSourceFiles(userFolder, baseUrl).catch((e) => {
   console.error(`Could not write the OBS source files: ${(e as Error).message}`);
   return '';

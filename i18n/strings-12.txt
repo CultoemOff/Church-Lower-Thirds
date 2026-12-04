@@ -1,0 +1,125 @@
+Painel em outro computador ou celular
+Panel on another computer or phone
+Panel en otro ordenador o móvil
+Pannello su un altro computer o telefono
+Bedienfeld auf einem anderen Computer oder Handy
+
+Abra o painel de controle em outro computador, tablet ou celular que esteja na mesma rede deste computador. Só o painel fica disponível na rede, e só para quem tem o código de acesso. Não funciona pela internet, de fora da rede.
+Open the control panel on another computer, tablet or phone on the same network as this computer. Only the panel is available on the network, and only to those who have the access code. It does not work over the internet, from outside the network.
+Abre el panel de control en otro ordenador, tableta o móvil que esté en la misma red que este ordenador. Solo el panel queda disponible en la red, y solo para quien tiene el código de acceso. No funciona por internet, desde fuera de la red.
+Apri il pannello di controllo su un altro computer, tablet o telefono che sia sulla stessa rete di questo computer. Solo il pannello è disponibile in rete, e solo per chi ha il codice di accesso. Non funziona via internet, da fuori della rete.
+Öffne das Bedienfeld auf einem anderen Computer, Tablet oder Handy im selben Netzwerk wie dieser Computer. Nur das Bedienfeld ist im Netzwerk verfügbar, und nur für alle, die den Zugangscode haben. Über das Internet, von außerhalb des Netzwerks, funktioniert es nicht.
+
+Permitir o painel na rede
+Allow the panel on the network
+Permitir el panel en la red
+Consenti il pannello in rete
+Bedienfeld im Netzwerk erlauben
+
+Não foi possível abrir o painel na rede: {reason}
+Could not open the panel on the network: {reason}
+No se pudo abrir el panel en la red: {reason}
+Impossibile aprire il pannello in rete: {reason}
+Das Bedienfeld konnte im Netzwerk nicht geöffnet werden: {reason}
+
+Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.
+This computer is not on any network. Connect to Wi-Fi or cable.
+Este ordenador no está en ninguna red. Conéctalo a la Wi-Fi o al cable.
+Questo computer non è in nessuna rete. Collegalo al Wi-Fi o al cavo.
+Dieser Computer ist in keinem Netzwerk. Verbinde ihn mit WLAN oder Kabel.
+
+No outro computador, abra este endereço no navegador
+On the other computer, open this address in the browser
+En el otro ordenador, abre esta dirección en el navegador
+Sull'altro computer, apri questo indirizzo nel browser
+Öffne auf dem anderen Computer diese Adresse im Browser
+
+Código de acesso
+Access code
+Código de acceso
+Codice di accesso
+Zugangscode
+
+No celular, aponte a câmera para o QR Code: ele já leva o código.
+On a phone, point the camera at the QR code: it already carries the code.
+En el móvil, apunta la cámara al código QR: ya lleva el código.
+Sul telefono, inquadra il codice QR con la fotocamera: contiene già il codice.
+Richte am Handy die Kamera auf den QR-Code: Er enthält den Code bereits.
+
+Rede deste computador
+Network of this computer
+Red de este ordenador
+Rete di questo computer
+Netzwerk dieses Computers
+
+Senha (opcional)
+Password (optional)
+Contraseña (opcional)
+Password (facoltativa)
+Passwort (optional)
+
+Sem senha
+No password
+Sin contraseña
+Nessuna password
+Kein Passwort
+
+Salvar senha
+Save password
+Guardar contraseña
+Salva password
+Passwort speichern
+
+Tirar a senha
+Remove password
+Quitar la contraseña
+Rimuovi la password
+Passwort entfernen
+
+Gerar novo código
+New code
+Nuevo código
+Nuovo codice
+Neuer Code
+
+Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.
+If the page does not open on the other device, allow Church Lower Thirds in the firewall of this computer.
+Si la página no se abre en el otro dispositivo, permite Church Lower Thirds en el firewall de este ordenador.
+Se la pagina non si apre sull'altro dispositivo, consenti Church Lower Thirds nel firewall di questo computer.
+Öffnet sich die Seite auf dem anderen Gerät nicht, erlaube Church Lower Thirds in der Firewall dieses Computers.
+
+Senha salva: o painel na rede vai pedir a senha
+Password saved: the panel on the network will ask for it
+Contraseña guardada: el panel en la red la pedirá
+Password salvata: il pannello in rete la chiederà
+Passwort gespeichert: Das Bedienfeld im Netzwerk fragt danach
+
+Senha removida
+Password removed
+Contraseña quitada
+Password rimossa
+Passwort entfernt
+
+Novo código gerado: quem já tinha entrado precisa entrar de novo
+New code created: whoever was already in must enter again
+Nuevo código generado: quien ya había entrado debe entrar de nuevo
+Nuovo codice generato: chi era già entrato deve entrare di nuovo
+Neuer Code erstellt: Wer schon angemeldet war, muss sich neu anmelden
+
+A senha precisa ter pelo menos 4 caracteres
+The password needs at least 4 characters
+La contraseña necesita al menos 4 caracteres
+La password deve avere almeno 4 caratteri
+Das Passwort braucht mindestens 4 Zeichen
+
+Quem já abriu o painel em outro aparelho perde o acesso e precisa digitar o novo código. Continuar?
+Whoever already opened the panel on another device loses access and must type the new code. Continue?
+Quien ya abrió el panel en otro dispositivo pierde el acceso y debe escribir el nuevo código. ¿Continuar?
+Chi ha già aperto il pannello su un altro dispositivo perde l'accesso e deve digitare il nuovo codice. Continuare?
+Wer das Bedienfeld schon auf einem anderen Gerät geöffnet hat, verliert den Zugriff und muss den neuen Code eingeben. Fortfahren?
+
+Copia o endereço para abrir no outro computador
+Copies the address to open on the other computer
+Copia la dirección para abrirla en el otro ordenador
+Copia l'indirizzo da aprire sull'altro computer
+Kopiert die Adresse zum Öffnen auf dem anderen Computer

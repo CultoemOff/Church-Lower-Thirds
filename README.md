@@ -132,6 +132,7 @@ Durante o culto, o operador só usa o painel, sem sair do OBS.
 - **Tempo na tela.** Um tempo global tira nomes, redes e comentários sozinhos, e o alfinete fixa o que deve ficar.
 - **Roteiro do culto.** Põe em ordem o que vai ao ar e avança com um clique em "Próximo". Quem não usa pode esconder a aba.
 - **Perfil.** Troca tudo de uma vez, por exemplo do culto de domingo para o encontro de mulheres.
+- **Em outro computador ou no celular.** Com "Permitir o painel na rede" ligado (Configurações › OBS e atalhos), o painel abre em qualquer aparelho da mesma rede, com código de acesso, QR Code e senha opcional. Só o painel fica disponível; não funciona pela internet.
 
 ![Painel do Church Lower Thirds ao lado da saída no OBS: um clique no nome e nas chaves faz cada elemento entrar e sair da tela](docs/media/painel-dock-obs.gif)
 
