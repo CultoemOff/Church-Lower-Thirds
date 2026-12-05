@@ -285,8 +285,10 @@ test('giving: PIX is one method among others, and old settings carry over', () =
   // Outside Brazil a first run does not start on PIX.
   assert.equal(firstConfig('pt-BR').giving.method, 'pix');
   // ...but on what its main country uses: a phone-number app, a SEPA transfer or a link.
+  assert.equal(firstConfig('fr').brand.name, "Nom de l'Église");
+  assert.equal(firstConfig('fr').language, 'fr');
   assert.deepEqual(
-    ['pt-PT', 'es', 'it', 'de', 'en'].map((l) => {
+    ['pt-PT', 'es', 'it', 'de', 'fr', 'en'].map((l) => {
       const g = firstConfig(l).giving;
       return [g.method, g.app.name];
     }),
@@ -295,6 +297,7 @@ test('giving: PIX is one method among others, and old settings carry over', () =
       ['app', 'Bizum'],
       ['app', 'BANCOMAT Pay'],
       ['sepa', 'Wero'],
+      ['app', 'Wero'],
       ['link', 'Zelle'],
     ],
   );

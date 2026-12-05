@@ -243,18 +243,18 @@ const PAGES = [
     ),
   ],
   [
-    'rundown',
-    'Roteiro do culto',
-    'Tela',
-    'A ordem do que vai ao ar: no painel do OBS, um clique em "Próximo" a cada momento.',
-    svg('<path d="M8 6h12M8 12h12M8 18h12M4 6h.010M4 12h.010M4 18h.010"/>'),
-  ],
-  [
     'bug',
     'Logo',
     'Elementos',
     'O logo sozinho num canto da tela.',
     svg('<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>'),
+  ],
+  [
+    'rundown',
+    'Roteiro do culto',
+    'Tela',
+    'A ordem do que vai ao ar: no painel do OBS, um clique em "Próximo" a cada momento.',
+    svg('<path d="M8 6h12M8 12h12M8 18h12M4 6h.010M4 12h.010M4 18h.010"/>'),
   ],
   [
     'layout',

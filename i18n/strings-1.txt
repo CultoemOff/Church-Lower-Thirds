@@ -3,179 +3,209 @@ Developed by
 Desarrollado por
 Sviluppato da
 Entwickelt von
+Développé par
 
 Tempo na tela: quanto tempo nomes, redes sociais e comentários ficam antes de sair sozinhos. O cartão de ofertas não segue o tempo: fica até ser desligado.
 Time on screen: how long names, social networks and comments stay before leaving by themselves. The offering card does not follow the time: it stays until it is switched off.
 Tiempo en pantalla: cuánto permanecen los nombres, las redes y los comentarios antes de salir solos. La tarjeta de ofrendas no sigue el tiempo: se queda hasta que se apague.
 Tempo a schermo: quanto restano nomi, social e commenti prima di uscire da soli. La scheda delle offerte non segue il tempo: resta finché non viene spenta.
 Zeit im Bild: wie lange Namen, soziale Netzwerke und Kommentare bleiben, bevor sie von selbst verschwinden. Die Spendenkarte folgt der Zeit nicht: Sie bleibt, bis sie ausgeschaltet wird.
+Temps à l'écran : combien de temps les noms, les réseaux sociaux et les commentaires restent avant de partir d'eux-mêmes. La carte d'offrande ne suit pas ce temps : elle reste jusqu'à ce qu'on l'éteigne.
 
 Tirar tudo do ar
 Take everything off air
 Quitar todo del aire
 Togli tutto dallo schermo
 Alles ausblenden
+Tout retirer de l'antenne
 
 Tema claro / escuro
 Light / dark theme
 Tema claro / oscuro
 Tema chiaro / scuro
 Helles / dunkles Design
+Thème clair / sombre
 
 Conectando…
 Connecting…
 Conectando…
 Connessione…
 Verbinde…
+Connexion…
 
 Prévia
 Preview
 Vista previa
 Anteprima
 Vorschau
+Aperçu
 
 Repetir animação
 Replay animation
 Repetir animación
 Ripeti animazione
 Animation wiederholen
+Rejouer l'animation
 
 O fundo da prévia simula a imagem da câmera. No OBS o fundo é transparente.
 The preview background stands in for the camera picture. In OBS the background is transparent.
 El fondo de la vista previa simula la imagen de la cámara. En OBS el fondo es transparente.
 Lo sfondo dell'anteprima simula l'immagine della camera. In OBS lo sfondo è trasparente.
 Der Hintergrund der Vorschau steht für das Kamerabild. In OBS ist der Hintergrund transparent.
+Le fond de l'aperçu remplace l'image de la caméra. Dans OBS, le fond est transparent.
 
 Idioma dos painéis
 Language of the panels
 Idioma de los paneles
 Lingua dei pannelli
 Sprache der Bedienfelder
+Langue des panneaux
 
 Mostra de novo a animação de entrada
 Plays the entrance animation again
 Muestra de nuevo la animación de entrada
 Mostra di nuovo l'animazione di entrata
 Spielt die Einblend-Animation noch einmal ab
+Rejoue l'animation d'entrée
 
 Mostra ou esconde este elemento no OBS agora
 Shows or hides this element in OBS now
 Muestra u oculta este elemento en OBS ahora
 Mostra o nasconde subito questo elemento in OBS
 Blendet dieses Element jetzt in OBS ein oder aus
+Affiche ou masque cet élément dans OBS maintenant
 
 Nomes
 Names
 Nombres
 Nomi
 Namen
+Noms
 
 Nomes e legendas (lower third)
 Names and captions (lower third)
 Nombres y rótulos (lower third)
 Nomi e didascalie (lower third)
 Namen und Untertitel (Bauchbinde)
+Noms et légendes (lower third)
 
 Superior
 Top
 Superior
 Alto
 Oben
+Haut
 
 Selo no canto da tela: logo, nome, AO VIVO, horário e recados
 Badge in a corner of the screen: logo, name, LIVE, time and messages
 Sello en una esquina de la pantalla: logo, nombre, EN VIVO, hora y avisos
 Badge in un angolo dello schermo: logo, nome, IN DIRETTA, ora e avvisi
 Badge in einer Bildecke: Logo, Name, LIVE, Uhrzeit und Hinweise
+Badge dans un coin de l'écran : logo, nom, EN DIRECT, heure et messages
 
 Inferior
 Bottom
 Inferior
 Basso
 Unten
+Bas
 
 Barra inferior: texto rolando o tempo todo
 Bottom bar: text scrolling all the time
 Barra inferior: texto desplazándose todo el tiempo
 Barra inferiore: testo che scorre continuamente
 Untere Leiste: durchlaufender Text
+Barre du bas : texte qui défile en continu
 
 Agenda
 Schedule
 Agenda
 Programma
 Programm
+Programme
 
 Dias e horários dos cultos, um dia de cada vez
 Service days and times, one day at a time
 Días y horarios de los cultos, un día a la vez
 Giorni e orari dei culti, un giorno alla volta
 Tage und Zeiten der Gottesdienste, ein Tag nach dem anderen
+Jours et horaires des cultes, un jour à la fois
 
 Redes
 Social
 Redes
 Social
 Soziale
+Réseaux
 
 Redes sociais: "Siga-nos no…"
 Social networks: "Follow us on…"
 Redes sociales: "Síganos en…"
 Social: "Seguici su…"
 Soziale Netzwerke: „Folgt uns auf…“
+Réseaux sociaux : « Suivez-nous sur… »
 
 Nome
 Name
 Nombre
 Nome
 Name
+Nom
 
 Legenda (cargo, texto)
 Caption (role, text)
 Rótulo (cargo, texto)
 Didascalia (ruolo, testo)
 Untertitel (Funktion, Text)
+Légende (fonction, texte)
 
 Mostra na tela o que está escrito, sem precisar salvar (Enter)
 Shows what is typed on screen, no need to save (Enter)
 Muestra en pantalla lo escrito, sin necesidad de guardar (Enter)
 Mostra a schermo quello che è scritto, senza salvare (Invio)
 Zeigt das Geschriebene im Bild, ohne zu speichern (Enter)
+Affiche à l'écran ce qui est tapé, sans enregistrer (Entrée)
 
 Mostrar
 Show
 Mostrar
 Mostra
 Einblenden
+Afficher
 
 Guarda na lista para mostrar depois com um clique
 Keeps it in the list to show later with one click
 Guarda en la lista para mostrar después con un clic
 Salva nella lista per mostrarlo dopo con un clic
 Legt es in der Liste ab, um es später mit einem Klick zu zeigen
+Le garde dans la liste pour l'afficher plus tard en un clic
 
 Salvar na lista
 Save to list
 Guardar en la lista
 Salva nella lista
 In Liste speichern
+Enregistrer dans la liste
 
 Sai da edição sem alterar
 Leaves editing without changing anything
 Sale de la edición sin cambiar nada
 Esce dalla modifica senza cambiare nulla
 Beendet die Bearbeitung ohne Änderung
+Quitte la modification sans rien changer
 
 Cancelar
 Cancel
 Cancelar
 Annulla
 Abbrechen
+Annuler
 
 Lista
 List
 Lista
 Lista
+Liste
 Liste
 
 Atualizar no ar
@@ -183,547 +213,639 @@ Update on air
 Actualizar al aire
 Aggiorna in onda
 Im Bild aktualisieren
+Mettre à jour à l'antenne
 
 Salvar alteração
 Save change
 Guardar cambio
 Salva modifica
 Änderung speichern
+Enregistrer la modification
 
 No ar:
 On air:
 Al aire:
 In onda:
 Im Bild:
+À l'antenne :
 
 No ar: clique para esconder
 On air: click to hide
 Al aire: clic para ocultar
 In onda: clic per nascondere
 Im Bild: zum Ausblenden klicken
+À l'antenne : cliquez pour masquer
 
 Clique para mostrar na tela
 Click to show on screen
 Clic para mostrar en pantalla
 Clic per mostrare a schermo
 Zum Einblenden klicken
+Cliquez pour afficher à l'écran
 
 Editar o texto
 Edit the text
 Editar el texto
 Modifica il testo
 Text bearbeiten
+Modifier le texte
 
 Remover da lista
 Remove from list
 Quitar de la lista
 Rimuovi dalla lista
 Aus der Liste entfernen
+Retirer de la liste
 
 Nada salvo ainda. Escreva acima e clique em "Salvar na lista".
 Nothing saved yet. Type above and click "Save to list".
 Nada guardado todavía. Escriba arriba y haga clic en "Guardar en la lista".
 Ancora niente di salvato. Scrivi sopra e fai clic su "Salva nella lista".
 Noch nichts gespeichert. Oben schreiben und auf „In Liste speichern“ klicken.
+Rien d'enregistré pour l'instant. Tapez ci-dessus et cliquez sur « Enregistrer dans la liste ».
 
 Link do QR Code: https://…
 QR code link: https://…
 Enlace del código QR: https://…
 Link del codice QR: https://…
 Link für den QR-Code: https://…
+Lien du QR code : https://…
 
 Título
 Title
 Título
 Titolo
 Titel
+Titre
 
 Texto de apoio
 Supporting text
 Texto de apoyo
 Testo di supporto
 Zusatztext
+Texte d'appui
 
 QR Code que abre um site, uma inscrição, uma rede social…
 QR code that opens a site, a sign-up form, a social network…
 Código QR que abre un sitio, una inscripción, una red social…
 Codice QR che apre un sito, un'iscrizione, un social…
 QR-Code, der eine Website, eine Anmeldung, ein soziales Netzwerk öffnet…
+QR code qui ouvre un site, un formulaire d'inscription, un réseau social…
 
 Escreva o link do QR Code.
 Type the QR code link.
 Escriba el enlace del código QR.
 Scrivi il link del codice QR.
 Bitte den Link für den QR-Code eingeben.
+Tapez le lien du QR code.
 
 Mostra o cartão com o que está escrito acima. Ele fica na tela até ser desligado.
 Shows the card with what is typed above. It stays on screen until it is switched off.
 Muestra la tarjeta con lo escrito arriba. Se queda en pantalla hasta que se apague.
 Mostra la scheda con quello che è scritto sopra. Resta a schermo finché non viene spenta.
 Zeigt die Karte mit dem oben Geschriebenen. Sie bleibt im Bild, bis sie ausgeschaltet wird.
+Affiche la carte avec ce qui est tapé ci-dessus. Elle reste à l'écran jusqu'à ce qu'on l'éteigne.
 
 Tira o cartão da tela
 Takes the card off the screen
 Quita la tarjeta de la pantalla
 Toglie la scheda dallo schermo
 Blendet die Karte aus
+Retire la carte de l'écran
 
 Esconder
 Hide
 Ocultar
 Nascondi
 Ausblenden
+Masquer
 
 Guarda este QR Code na lista
 Keeps this QR code in the list
 Guarda este código QR en la lista
 Salva questo codice QR nella lista
 Legt diesen QR-Code in der Liste ab
+Garde ce QR code dans la liste
 
 Clique para mostrar este QR Code
 Click to show this QR code
 Clic para mostrar este código QR
 Clic per mostrare questo codice QR
 Klicken, um diesen QR-Code zu zeigen
+Cliquez pour afficher ce QR code
 
 O que aparece no selo
 What shows in the badge
 Qué aparece en el sello
 Cosa appare nel badge
 Was im Badge erscheint
+Ce qui s'affiche dans le badge
 
 Mostra só este texto agora, no lugar da lista (Enter)
 Shows only this text now, instead of the list (Enter)
 Muestra solo este texto ahora, en lugar de la lista (Enter)
 Mostra solo questo testo ora, al posto della lista (Invio)
 Zeigt jetzt nur diesen Text statt der Liste (Enter)
+Affiche seulement ce texte maintenant, au lieu de la liste (Entrée)
 
 Mostrar agora
 Show now
 Mostrar ahora
 Mostra ora
 Jetzt zeigen
+Afficher maintenant
 
 Guarda este texto na lista
 Keeps this text in the list
 Guarda este texto en la lista
 Salva questo testo nella lista
 Legt diesen Text in der Liste ab
+Garde ce texte dans la liste
 
 clique: mostrar só este
 click: show only this one
 clic: mostrar solo este
 clic: mostra solo questo
 Klick: nur diesen zeigen
+clic : afficher seulement celui-ci
 
 clique: mostrar ou esconder
 click: show or hide
 clic: mostrar u ocultar
 clic: mostra o nascondi
 Klick: ein- oder ausblenden
+clic : afficher ou masquer
 
 clique: mostrar
 click: show
 clic: mostrar
 clic: mostra
 Klick: zeigen
+clic : afficher
 
 Fixo:
 Pinned:
 Fijo:
 Fisso:
 Fest:
+Épinglé :
 
 Volta a mostrar os textos da lista
 Goes back to showing the texts of the list
 Vuelve a mostrar los textos de la lista
 Torna a mostrare i testi della lista
 Zeigt wieder die Texte der Liste
+Revient à l'affichage des textes de la liste
 
 Voltar à lista
 Back to the list
 Volver a la lista
 Torna alla lista
 Zurück zur Liste
+Retour à la liste
 
 Fixo: clique para voltar à lista
 Pinned: click to go back to the list
 Fijo: clic para volver a la lista
 Fisso: clic per tornare alla lista
 Fest: klicken, um zur Liste zurückzukehren
+Épinglé : cliquez pour revenir à la liste
 
 Clique para mostrar só este texto
 Click to show only this text
 Clic para mostrar solo este texto
 Clic per mostrare solo questo testo
 Klicken, um nur diesen Text zu zeigen
+Cliquez pour afficher seulement ce texte
 
 Editar: leva o texto para o campo acima e tira da lista
 Edit: moves the text to the field above and takes it out of the list
 Editar: lleva el texto al campo de arriba y lo quita de la lista
 Modifica: porta il testo nel campo sopra e lo toglie dalla lista
 Bearbeiten: holt den Text ins Feld oben und nimmt ihn aus der Liste
+Modifier : place le texte dans le champ ci-dessus et le retire de la liste
 
 A lista está vazia.
 The list is empty.
 La lista está vacía.
 La lista è vuota.
 Die Liste ist leer.
+La liste est vide.
 
 Dia (ex.: Domingo)
 Day (e.g. Sunday)
 Día (ej.: Domingo)
 Giorno (es.: Domenica)
 Tag (z. B. Sonntag)
+Jour (ex. : dimanche)
 
 Horários, um por linha
 Times, one per line
 Horarios, uno por línea
 Orari, uno per riga
 Zeiten, eine pro Zeile
+Horaires, un par ligne
 
 Guarda este dia na agenda
 Keeps this day in the schedule
 Guarda este día en la agenda
 Salva questo giorno nel programma
 Legt diesen Tag im Programm ab
+Garde ce jour dans le programme
 
 Adicionar dia
 Add day
 Añadir día
 Aggiungi giorno
 Tag hinzufügen
+Ajouter un jour
 
 Mostra um dia de cada vez, passando para o próximo, e sai depois do último
 Shows one day at a time, moving on to the next, and leaves after the last one
 Muestra un día a la vez, pasando al siguiente, y sale después del último
 Mostra un giorno alla volta, passando al successivo, ed esce dopo l'ultimo
 Zeigt einen Tag nach dem anderen und verschwindet nach dem letzten
+Affiche un jour à la fois, passe au suivant et s'en va après le dernier
 
 Dias
 Days
 Días
 Giorni
 Tage
+Jours
 
 {n} s por dia
 {n} s per day
 {n} s por día
 {n} s per giorno
 {n} s pro Tag
+{n} s par jour
 
 repete
 repeats
 se repite
 si ripete
 wiederholt sich
+en boucle
 
 Clique para editar este dia
 Click to edit this day
 Clic para editar este día
 Clic per modificare questo giorno
 Klicken, um diesen Tag zu bearbeiten
+Cliquez pour modifier ce jour
 
 Mostrar antes
 Show earlier
 Mostrar antes
 Mostra prima
 Früher zeigen
+Afficher plus tôt
 
 Remover da agenda
 Remove from the schedule
 Quitar de la agenda
 Rimuovi dal programma
 Aus dem Programm entfernen
+Retirer du programme
 
 Adicione os dias de culto e os horários de cada um.
 Add the service days and the times of each one.
 Añada los días de culto y los horarios de cada uno.
 Aggiungi i giorni di culto e gli orari di ciascuno.
 Die Gottesdiensttage und ihre Zeiten hinzufügen.
+Ajoutez les jours de culte et les horaires de chacun.
 
 Rede social
 Social network
 Red social
 Social
 Soziales Netzwerk
+Réseau social
 
 @ da igreja ou endereço
 Church @ or address
 @ de la iglesia o dirección
 @ della chiesa o indirizzo
 @ der Gemeinde oder Adresse
+@ ou adresse de l'église
 
 Adiciona a rede aos botões (Enter)
 Adds the network to the buttons (Enter)
 Añade la red a los botones (Enter)
 Aggiunge il social ai pulsanti (Invio)
 Fügt das Netzwerk zu den Tasten hinzu (Enter)
+Ajoute le réseau aux boutons (Entrée)
 
 Adicionar rede
 Add network
 Añadir red
 Aggiungi social
 Netzwerk hinzufügen
+Ajouter un réseau
 
 Na tela aparece: "{prefix} Instagram" e o @. O texto e o modelo ficam nas configurações.
 On screen: "{prefix} Instagram" and the @. The text and the style are in the settings.
 En pantalla aparece: "{prefix} Instagram" y la @. El texto y el modelo están en los ajustes.
 A schermo appare: "{prefix} Instagram" e la @. Il testo e il modello sono nelle impostazioni.
 Im Bild steht: „{prefix} Instagram“ und das @. Text und Vorlage stehen in den Einstellungen.
+À l'écran : « {prefix} Instagram » et le @. Le texte et le style sont dans les réglages.
 
 Mostrar na tela:
 Show on screen:
 Mostrar en pantalla:
 Mostra a schermo:
 Einblenden:
+Afficher à l'écran :
 
 Rede
 Network
 Red
 Social
 Netzwerk
+Réseau
 
 Remover
 Remove
 Quitar
 Rimuovi
 Entfernen
+Retirer
 
 Adicione o Instagram, o YouTube…
 Add Instagram, YouTube…
 Añada Instagram, YouTube…
 Aggiungi Instagram, YouTube…
 Instagram, YouTube… hinzufügen
+Ajoutez Instagram, YouTube…
 
 Selo superior
 Corner badge
 Sello superior
 Badge in alto
 Eck-Badge
+Badge de coin
 
 Logo solto
 Logo alone
 Logo suelto
 Logo da solo
 Logo einzeln
+Logo seul
 
 Mostra ou esconde o logo sozinho em outro canto da tela
 Shows or hides the logo alone in another corner of the screen
 Muestra u oculta el logo solo en otra esquina de la pantalla
 Mostra o nasconde il logo da solo in un altro angolo dello schermo
 Blendet das Logo allein in einer anderen Bildecke ein oder aus
+Affiche ou masque le logo seul dans un autre coin de l'écran
 
 Ao vivo
 Live
 En vivo
 In diretta
 Live
+En direct
 
 Hora
 Time
 Hora
 Ora
 Uhrzeit
+Heure
 
 Recados
 Messages
 Avisos
 Avvisi
 Hinweise
+Messages
 
 Recado para mostrar agora
 Message to show now
 Aviso para mostrar ahora
 Avviso da mostrare ora
 Hinweis, der jetzt gezeigt wird
+Message à afficher maintenant
 
 Barra inferior
 Bottom bar
 Barra inferior
 Barra inferiore
 Untere Leiste
+Barre du bas
 
 Textos que rolam
 Scrolling texts
 Textos que se desplazan
 Testi che scorrono
 Lauftexte
+Textes qui défilent
 
 Texto para rolar agora
 Text to scroll now
 Texto para desplazar ahora
 Testo da far scorrere ora
 Text, der jetzt durchläuft
+Texte à faire défiler maintenant
 
 Clássico
 Classic
 Clásico
 Classico
 Klassisch
+Classique
 
 Vidro
 Glass
 Vidrio
 Vetro
 Glas
+Verre
 
 Faixa inclinada
 Slanted ribbon
 Franja inclinada
 Fascia inclinata
 Schräges Band
+Ruban incliné
 
 Só texto
 Text only
 Solo texto
 Solo testo
 Nur Text
+Texte seul
 
 Cápsula
 Capsule
 Cápsula
 Capsula
 Kapsel
+Capsule
 
 Bloco duplo
 Split block
 Bloque doble
 Blocco doppio
 Doppelblock
+Bloc divisé
 
 Sublinhado
 Underline
 Subrayado
 Sottolineato
 Unterstrichen
+Souligné
 
 Telejornal
 Newscast
 Noticiero
 Telegiornale
 Nachrichten
+Journal télévisé
 
 Cartões
 Cards
 Tarjetas
 Schede
 Karten
+Cartes
 
 Vidro líquido
 Liquid glass
 Vidrio líquido
 Vetro liquido
 Flüssiges Glas
+Verre liquide
 
 Barra
 Bar
 Barra
 Barra
 Leiste
+Barre
 
 Cápsulas
 Capsules
 Cápsulas
 Capsule
 Kapseln
+Capsules
 
 Cartão
 Card
 Tarjeta
 Scheda
 Karte
+Carte
 
 Faixa larga
 Wide strip
 Franja ancha
 Fascia larga
 Breites Band
+Bande large
 
 Painel central
 Center panel
 Panel central
 Pannello centrale
 Mittelfeld
+Panneau central
 
 Barra cheia
 Full bar
 Barra completa
 Barra piena
 Volle Leiste
+Barre complète
 
 Barra grande
 Large bar
 Barra grande
 Barra grande
 Große Leiste
+Barre large
 
 Barra fina
 Thin bar
 Barra fina
 Barra sottile
 Schmale Leiste
+Barre fine
 
 Flutuante
 Floating
 Flotante
 Flottante
 Schwebend
+Flottant
 
 Ilhas
 Islands
 Islas
 Isole
 Inseln
+Îlots
 
 Aba central
 Center tab
 Pestaña central
 Linguetta centrale
 Mittlerer Reiter
+Onglet central
 
 Deitado
 Horizontal
 Horizontal
 Orizzontale
 Liegend
+Horizontal
 
 Ingresso
 Ticket
 Entrada
 Biglietto
 Ticket
+Billet
 
 Moldura
 Frame
 Marco
 Cornice
 Rahmen
+Cadre
 
 Deslizar
 Slide
 Deslizar
 Scorri
 Gleiten
+Glisser
 
 Subir
 Rise
 Subir
 Sali
 Aufsteigen
+Monter
 
 Esmaecer
 Fade
 Desvanecer
 Dissolvenza
 Überblenden
+Fondu
 
 Revelar
 Reveal
 Revelar
 Rivela
 Aufdecken
+Dévoiler
 
+Zoom
 Zoom
 Zoom
 Zoom
@@ -735,155 +857,181 @@ Blur
 Desenfoque
 Sfocatura
 Unschärfe
+Flou
 
 Quicar
 Bounce
 Rebotar
 Rimbalzo
 Federn
+Rebond
 
 Girar
 Flip
 Girar
 Ruota
 Klappen
+Retourner
 
 Sem sombra
 No shadow
 Sin sombra
 Senza ombra
 Kein Schatten
+Sans ombre
 
 Suave
 Soft
 Suave
 Morbida
 Weich
+Douce
 
 Dura
 Hard
 Dura
 Netta
 Hart
+Dure
 
 Brilho
 Glow
 Brillo
 Bagliore
 Leuchten
+Lueur
 
 Visão geral
 Overview
 Resumen
 Panoramica
 Übersicht
+Vue d'ensemble
 
 O que está no ar agora e os primeiros passos.
 What is on air now and the first steps.
 Qué está al aire ahora y los primeros pasos.
 Cosa è in onda ora e i primi passi.
 Was gerade im Bild ist und die ersten Schritte.
+Ce qui est à l'antenne maintenant et les premiers pas.
 
 Igreja
 Church
 Iglesia
 Chiesa
 Gemeinde
+Église
 
 Elementos
 Elements
 Elementos
 Elementi
 Elemente
+Éléments
 
 O lower third: nome e legenda de quem está falando.
 The lower third: name and caption of whoever is speaking.
 El lower third: nombre y rótulo de quien está hablando.
 Il lower third: nome e didascalia di chi sta parlando.
 Die Bauchbinde: Name und Untertitel der sprechenden Person.
+Le lower third : nom et légende de la personne qui parle.
 
 Selo num canto da tela com logo, nome, AO VIVO e horário.
 Badge in a corner of the screen with logo, name, LIVE and time.
 Sello en una esquina de la pantalla con logo, nombre, EN VIVO y hora.
 Badge in un angolo dello schermo con logo, nome, IN DIRETTA e ora.
 Badge in einer Bildecke mit Logo, Name, LIVE und Uhrzeit.
+Badge dans un coin de l'écran avec logo, nom, EN DIRECT et heure.
 
 Texto rolando o tempo todo na parte de baixo.
 Text scrolling all the time at the bottom.
 Texto desplazándose todo el tiempo en la parte inferior.
 Testo che scorre continuamente in basso.
 Durchlaufender Text am unteren Bildrand.
+Texte qui défile en continu en bas.
 
 Dias e horários dos cultos, um dia de cada vez.
 Service days and times, one day at a time.
 Días y horarios de los cultos, un día a la vez.
 Giorni e orari dei culti, un giorno alla volta.
 Tage und Zeiten der Gottesdienste, ein Tag nach dem anderen.
+Jours et horaires des cultes, un jour à la fois.
 
 Redes sociais
 Social networks
 Redes sociales
 Social
 Soziale Netzwerke
+Réseaux sociaux
 
 "Siga-nos no…" com o @ da igreja.
 "Follow us on…" with the church's @.
 "Síganos en…" con la @ de la iglesia.
 "Seguici su…" con la @ della chiesa.
 „Folgt uns auf…“ mit dem @ der Gemeinde.
+« Suivez-nous sur… » avec le @ de l'église.
 
 O logo sozinho num canto da tela.
 The logo alone in a corner of the screen.
 El logo solo en una esquina de la pantalla.
 Il logo da solo in un angolo dello schermo.
 Das Logo allein in einer Bildecke.
+Le logo seul dans un coin de l'écran.
 
 Posições na tela
 Positions on screen
 Posiciones en pantalla
 Posizioni a schermo
 Positionen im Bild
+Positions à l'écran
 
 Tela
 Screen
 Pantalla
 Schermo
 Bild
+Écran
 
 Arraste cada elemento para o lugar e ajuste o tamanho.
 Drag each element into place and adjust its size.
 Arrastre cada elemento a su lugar y ajuste el tamaño.
 Trascina ogni elemento al suo posto e regola la dimensione.
 Jedes Element an seinen Platz ziehen und die Größe anpassen.
+Faites glisser chaque élément à sa place et réglez sa taille.
 
 OBS e atalhos
 OBS and shortcuts
 OBS y atajos
 OBS e scorciatoie
 OBS und Kurzbefehle
+OBS et raccourcis
 
 Instalação
 Setup
 Instalación
 Installazione
 Einrichtung
+Configuration
 
 Backup
 Backup
 Copia de seguridad
 Backup
 Sicherung
+Sauvegarde
 
 Leve
 Light
 Ligera
 Leggero
 Leicht
+Fin
 
 Normal
 Regular
 Normal
 Normale
+Normal
 Normal
 
 Médio
@@ -891,381 +1039,445 @@ Medium
 Media
 Medio
 Mittel
+Moyen
 
 Seminegrito
 Semibold
 Seminegrita
 Semigrassetto
 Halbfett
+Demi-gras
 
 Negrito
 Bold
 Negrita
 Grassetto
 Fett
+Gras
 
 Extra negrito
 Extra bold
 Extra negrita
 Extra grassetto
 Extrafett
+Extra-gras
 
 Preto
 Black
 Negra
 Nero
 Schwarz
+Noir
 
 Azul real
 Royal blue
 Azul real
 Blu reale
 Königsblau
+Bleu royal
 
 Vinho e ouro
 Wine and gold
 Vino y oro
 Vino e oro
 Weinrot und Gold
+Bordeaux et or
 
 Verde esperança
 Hope green
 Verde esperanza
 Verde speranza
 Hoffnungsgrün
+Vert espérance
 
 Roxo aurora
 Aurora purple
 Púrpura aurora
 Viola aurora
 Aurora-Violett
+Violet aurore
 
 Grafite
 Graphite
 Grafito
 Grafite
 Graphit
+Graphite
 
 Claro
 Light
 Claro
 Chiaro
 Hell
+Clair
 
 Pôr do sol
 Sunset
 Atardecer
 Tramonto
 Sonnenuntergang
+Coucher de soleil
 
 Oceano
 Ocean
 Océano
 Oceano
 Ozean
+Océan
 
 Céu noturno
 Night sky
 Cielo nocturno
 Cielo notturno
 Nachthimmel
+Ciel nocturne
 
 Salvando…
 Saving…
 Guardando…
 Salvataggio…
 Speichere…
+Enregistrement…
 
 Salvo
 Saved
 Guardado
 Salvato
 Gespeichert
+Enregistré
 
 Fontes do programa
 Fonts included
 Fuentes del programa
 Caratteri del programma
 Mitgelieferte Schriften
+Polices incluses
 
 Fonte do sistema
 System font
 Fuente del sistema
 Carattere di sistema
 Systemschrift
+Police du système
 
 Usar a fonte geral
 Use the general font
 Usar la fuente general
 Usa il carattere generale
 Allgemeine Schrift verwenden
+Utiliser la police générale
 
 Instaladas neste computador
 Installed on this computer
 Instaladas en este ordenador
 Installati su questo computer
 Auf diesem Computer installiert
+Installées sur cet ordinateur
 
 Primeiro as fontes que vêm com o programa; depois, todas as instaladas neste computador.
 First the fonts that come with the program; then every font installed on this computer.
 Primero las fuentes que vienen con el programa; después, todas las instaladas en este ordenador.
 Prima i caratteri inclusi nel programma; poi tutti quelli installati su questo computer.
 Zuerst die mitgelieferten Schriften, danach alle auf diesem Computer installierten.
+D'abord les polices fournies avec le programme ; ensuite toutes les polices installées sur cet ordinateur.
 
 Cor única
 Single color
 Color único
 Colore unico
 Eine Farbe
+Couleur unie
 
 Duas cores que se misturam
 Two colors that blend
 Dos colores que se mezclan
 Due colori che si fondono
 Zwei Farben, die ineinander übergehen
+Deux couleurs qui se fondent
 
 Degradê
 Gradient
 Degradado
 Sfumatura
 Verlauf
+Dégradé
 
 Cor inicial
 Start color
 Color inicial
 Colore iniziale
 Startfarbe
+Couleur de départ
 
 Cor
 Color
 Color
 Colore
 Farbe
+Couleur
 
 Cor final
 End color
 Color final
 Colore finale
 Endfarbe
+Couleur de fin
 
 Direção do degradê
 Gradient direction
 Dirección del degradado
 Direzione della sfumatura
 Richtung des Verlaufs
+Direction du dégradé
 
 Em cima, à esquerda
 Top left
 Arriba a la izquierda
 In alto a sinistra
 Oben links
+En haut à gauche
 
 Em cima, à direita
 Top right
 Arriba a la derecha
 In alto a destra
 Oben rechts
+En haut à droite
 
 Embaixo, à esquerda
 Bottom left
 Abajo a la izquierda
 In basso a sinistra
 Unten links
+En bas à gauche
 
 Embaixo, à direita
 Bottom right
 Abajo a la derecha
 In basso a destra
 Unten rechts
+En bas à droite
 
 Em cima, no centro
 Top center
 Arriba al centro
 In alto al centro
 Oben mittig
+En haut au centre
 
 Embaixo, no centro
 Bottom center
 Abajo al centro
 In basso al centro
 Unten mittig
+En bas au centre
 
 No meio, à esquerda
 Middle left
 En medio a la izquierda
 A metà a sinistra
 Mitte links
+Au milieu à gauche
 
 No meio, à direita
 Middle right
 En medio a la derecha
 A metà a destra
 Mitte rechts
+Au milieu à droite
 
 No centro da tela
 Center of the screen
 En el centro de la pantalla
 Al centro dello schermo
 In der Bildmitte
+Centre de l'écran
 
 Voltar ao lugar padrão
 Back to the default place
 Volver al lugar predeterminado
 Torna alla posizione predefinita
 Zurück zum Standardplatz
+Revenir à la place par défaut
 
 Lugar na tela
 Place on screen
 Lugar en pantalla
 Posizione a schermo
 Platz im Bild
+Place à l'écran
 
 Tamanho
 Size
 Tamaño
 Dimensione
 Größe
+Taille
 
 Distância da lateral
 Distance from the side
 Distancia del lateral
 Distanza dal lato
 Abstand zur Seite
+Distance du bord
 
 Distância de cima / de baixo
 Distance from top / bottom
 Distancia de arriba / de abajo
 Distanza dall'alto / dal basso
 Abstand nach oben / unten
+Distance du haut / du bas
 
 Cores e texto
 Colors and text
 Colores y texto
 Colori e testo
 Farben und Text
+Couleurs et texte
 
 Cor de fundo
 Background color
 Color de fondo
 Colore di sfondo
 Hintergrundfarbe
+Couleur de fond
 
 Cor de destaque
 Accent color
 Color de realce
 Colore di risalto
 Akzentfarbe
+Couleur d'accent
 
 Texto principal
 Main text
 Texto principal
 Testo principale
 Haupttext
+Texte principal
 
 Fonte
 Font
 Fuente
 Carattere
 Schrift
+Police
 
 Peso do texto
 Text weight
 Grosor del texto
 Spessore del testo
 Schriftstärke
+Graisse du texte
 
 Descer
 Move down
 Bajar
 Scendi
 Nach unten
+Descendre
 
 + Adicionar
 + Add
 + Añadir
 + Aggiungi
 + Hinzufügen
++ Ajouter
 
 Efeitos e animação
 Effects and animation
 Efectos y animación
 Effetti e animazione
 Effekte und Animation
+Effets et animation
 
 Animação de entrada e saída
 Entrance and exit animation
 Animación de entrada y salida
 Animazione di entrata e uscita
 Ein- und Ausblend-Animation
+Animation d'entrée et de sortie
 
 Duração da animação
 Animation length
 Duración de la animación
 Durata dell'animazione
 Dauer der Animation
+Durée de l'animation
 
 Sombra
 Shadow
 Sombra
 Ombra
 Schatten
+Ombre
 
 Brilho usa a cor de destaque.
 Glow uses the accent color.
 El brillo usa el color de realce.
 Il bagliore usa il colore di risalto.
 Leuchten nutzt die Akzentfarbe.
+La lueur utilise la couleur d'accent.
 
 Força da sombra
 Shadow strength
 Fuerza de la sombra
 Intensità dell'ombra
 Schattenstärke
+Intensité de l'ombre
 
 Opacidade do fundo
 Background opacity
 Opacidad del fondo
 Opacità dello sfondo
 Deckkraft des Hintergrunds
+Opacité du fond
 
 Menos de 100% deixa a imagem da câmera aparecer por trás.
 Less than 100% lets the camera picture show through.
 Menos de 100% deja ver la imagen de la cámara por detrás.
 Meno del 100% lascia intravedere l'immagine della camera.
 Unter 100 % scheint das Kamerabild durch.
+En dessous de 100 %, l'image de la caméra transparaît.
 
 Cantos arredondados
 Rounded corners
 Esquinas redondeadas
 Angoli arrotondati
 Abgerundete Ecken
+Coins arrondis
 
 O QR Code leva para
 The QR code leads to
 El código QR lleva a
 Il codice QR porta a
 Der QR-Code führt zu
+Le QR code mène à
 
 Um link (site, inscrição, redes sociais)
 A link (site, sign-up, social networks)
 Un enlace (sitio, inscripción, redes sociales)
 Un link (sito, iscrizione, social)
 Einem Link (Website, Anmeldung, soziale Netzwerke)
+Un lien (site, inscription, réseaux sociaux)
 
 Link do QR Code
 QR code link
 Enlace del código QR
 Link del codice QR
 Link für den QR-Code
+Lien du QR code
 
 Teste antes do culto: aponte o aplicativo do banco para este QR Code e confira o nome que aparece.
 Test before the service: point the bank app at this QR code and check the name it shows.
 Pruebe antes del culto: apunte la aplicación del banco a este código QR y verifique el nombre que aparece.
 Prova prima del culto: inquadra questo codice QR con l'app della banca e controlla il nome che appare.
 Vor dem Gottesdienst testen: die Banking-App auf diesen QR-Code richten und den angezeigten Namen prüfen.
+Testez avant le culte : pointez l'application de la banque vers ce QR code et vérifiez le nom qu'elle affiche.
 
 PIX copia e cola:
 PIX copy and paste:
 PIX copia y pega:
 PIX copia e incolla:
 PIX „Copia e Cola“:
+PIX copier-coller :

@@ -3,857 +3,1000 @@ On air now
 Al aire ahora
 In onda ora
 Jetzt im Bild
+À l'antenne maintenant
 
 No ar
 On air
 Al aire
 In onda
 Im Bild
+À l'antenne
 
 Fora do ar
 Off air
 Fuera del aire
 Non in onda
 Nicht im Bild
+Hors antenne
 
 Ajustar
 Adjust
 Ajustar
 Regola
 Anpassen
+Régler
 
 No dia a dia, quem mostra e esconde é o painel dentro do OBS. Aqui você confere e ajusta a aparência.
 Day to day, showing and hiding is done from the dock inside OBS. Here you check and adjust the look.
 En el día a día, quien muestra y oculta es el panel dentro de OBS. Aquí se revisa y ajusta la apariencia.
 Di solito si mostra e si nasconde dal pannello dentro OBS. Qui controlli e regoli l'aspetto.
 Im Alltag wird über das Dock in OBS ein- und ausgeblendet. Hier wird das Aussehen geprüft und angepasst.
+Au quotidien, on affiche et on masque depuis le dock dans OBS. Ici, vous vérifiez et réglez l'apparence.
 
 Primeiros passos
 First steps
 Primeros pasos
 Primi passi
 Erste Schritte
+Premiers pas
 
 Escreva o nome da igreja
 Type the church name
 Escriba el nombre de la iglesia
 Scrivi il nome della chiesa
 Namen der Gemeinde eintragen
+Tapez le nom de l'église
 
 Abrir
 Open
 Abrir
 Apri
 Öffnen
+Ouvrir
 
 Envie o logo da igreja
 Upload the church logo
 Suba el logo de la iglesia
 Carica il logo della chiesa
 Logo der Gemeinde hochladen
+Envoyez le logo de l'église
 
 Adicione as fontes e o painel no OBS
 Add the sources and the dock in OBS
 Añada las fuentes y el panel en OBS
 Aggiungi le sorgenti e il pannello in OBS
 Quellen und Dock in OBS hinzufügen
+Ajoutez les sources et le dock dans OBS
 
 Ver como
 See how
 Ver cómo
 Vedi come
 So geht's
+Voir comment
 
 Arraste os elementos para o lugar
 Drag the elements into place
 Arrastre los elementos a su lugar
 Trascina gli elementi al loro posto
 Elemente an ihren Platz ziehen
+Faites glisser les éléments à leur place
 
 Seus arquivos
 Your files
 Sus archivos
 I tuoi file
 Ihre Dateien
+Vos fichiers
 
 Abrir a pasta
 Open the folder
 Abrir la carpeta
 Apri la cartella
 Ordner öffnen
+Ouvrir le dossier
 
 Esta pasta guarda as configurações, os nomes, as imagens e os arquivos das fontes do OBS. Copie a pasta inteira para fazer backup.
 This folder keeps the settings, the names, the images and the OBS source files. Copy the whole folder to back it up.
 Esta carpeta guarda los ajustes, los nombres, las imágenes y los archivos de las fuentes de OBS. Copie la carpeta entera para hacer una copia de seguridad.
 Questa cartella contiene le impostazioni, i nomi, le immagini e i file delle sorgenti di OBS. Copia l'intera cartella per fare un backup.
 Dieser Ordner enthält die Einstellungen, die Namen, die Bilder und die OBS-Quelldateien. Für eine Sicherung den ganzen Ordner kopieren.
+Ce dossier garde les réglages, les noms, les images et les fichiers des sources d'OBS. Copiez le dossier entier pour le sauvegarder.
 
 Nome da igreja
 Church name
 Nombre de la iglesia
 Nome della chiesa
 Name der Gemeinde
+Nom de l'église
 
 Sem logo
 No logo
 Sin logo
 Nessun logo
 Kein Logo
+Aucun logo
 
 Trocar logo
 Change logo
 Cambiar logo
 Cambia logo
 Logo ändern
+Changer le logo
 
 Enviar logo
 Upload logo
 Subir logo
 Carica logo
 Logo hochladen
+Envoyer le logo
 
 PNG com fundo transparente fica melhor. Até 8 MB.
 A PNG with a transparent background looks best. Up to 8 MB.
 Un PNG con fondo transparente queda mejor. Hasta 8 MB.
 Un PNG con sfondo trasparente rende meglio. Fino a 8 MB.
 Ein PNG mit transparentem Hintergrund sieht am besten aus. Bis 8 MB.
+Un PNG à fond transparent rend mieux. Jusqu'à 8 Mo.
 
 Temas
 Themes
 Temas
 Temi
 Designs
+Thèmes
 
 Tempo na tela
 Time on screen
 Tiempo en pantalla
 Tempo a schermo
 Zeit im Bild
+Temps à l'écran
 
 Nomes, redes e comentários saem sozinhos depois de
 Names, social networks and comments leave by themselves after
 Nombres, redes y comentarios salen solos después de
 Nomi, social e commenti escono da soli dopo
 Namen, Netzwerke und Kommentare verschwinden von selbst nach
+Les noms, les réseaux sociaux et les commentaires partent d'eux-mêmes après
 
 0 = ficam na tela até você esconder. O mesmo tempo pode ser trocado no painel do OBS.
 0 = they stay on screen until you hide them. The same time can be changed in the OBS dock.
 0 = permanecen en pantalla hasta que los oculte. El mismo tiempo se puede cambiar en el panel de OBS.
 0 = restano a schermo finché non li nascondi. Lo stesso tempo si può cambiare dal pannello di OBS.
 0 = sie bleiben im Bild, bis sie ausgeblendet werden. Dieselbe Zeit lässt sich im OBS-Dock ändern.
+0 = ils restent à l'écran jusqu'à ce que vous les masquiez. Ce même temps peut être changé dans le dock d'OBS.
 
 Cores prontas
 Ready-made colors
 Colores listos
 Colori pronti
 Fertige Farben
+Couleurs toutes prêtes
 
 Como gerar o QR Code
 How to create the QR code
 Cómo generar el código QR
 Come generare il codice QR
 So entsteht der QR-Code
+Comment créer le QR code
 
 Pela chave PIX
 From the PIX key
 Con la clave PIX
 Dalla chiave PIX
 Aus dem PIX-Schlüssel
+À partir de la clé PIX
 
 Colar o "PIX copia e cola" do banco
 Paste the bank's "PIX copia e cola" code
 Pegar el "PIX copia e cola" del banco
 Incolla il "PIX copia e cola" della banca
 „PIX Copia e Cola“ der Bank einfügen
+Collez le code « PIX copia e cola » de la banque
 
 Chave PIX
 PIX key
 Clave PIX
 Chiave PIX
 PIX-Schlüssel
+Clé PIX
 
 CNPJ, e-mail, telefone ou chave aleatória
 CNPJ, e-mail, phone or random key
 CNPJ, correo, teléfono o clave aleatoria
 CNPJ, e-mail, telefono o chiave casuale
 CNPJ, E-Mail, Telefon oder Zufallsschlüssel
+CNPJ, e-mail, téléphone ou clé aléatoire
 
 Nome do recebedor
 Receiver name
 Nombre del receptor
 Nome del beneficiario
 Name des Empfängers
+Nom du bénéficiaire
 
 Como está na conta do banco, até 25 letras.
 As it is on the bank account, up to 25 characters.
 Como figura en la cuenta del banco, hasta 25 letras.
 Come risulta sul conto bancario, fino a 25 caratteri.
 Wie auf dem Bankkonto, bis 25 Zeichen.
+Tel qu'il figure sur le compte bancaire, jusqu'à 25 caractères.
 
 Cidade
 City
 Ciudad
 Città
 Stadt
+Ville
 
 Valor fixo (opcional)
 Fixed amount (optional)
 Importe fijo (opcional)
 Importo fisso (facoltativo)
 Fester Betrag (optional)
+Montant fixe (facultatif)
 
 Vazio: quem doa escolhe
 Empty: the giver chooses
 Vacío: quien dona elige
 Vuoto: sceglie chi dona
 Leer: die spendende Person wählt
+Vide : le donateur choisit
 
 Identificador (opcional)
 Identifier (optional)
 Identificador (opcional)
 Identificativo (facoltativo)
 Kennung (optional)
+Identifiant (facultatif)
 
 Ex.: OFERTA
 E.g. OFFERING
 Ej.: OFRENDA
 Es.: OFFERTA
 Z. B. SPENDE
+Ex. : OFFRANDE
 
 PIX copia e cola
 PIX copy and paste
 PIX copia y pega
 PIX copia e incolla
 PIX „Copia e Cola“
+PIX copier-coller
 
 Modelo
 Style
 Modelo
 Modello
 Vorlage
+Style
 
 Nomes e textos
 Names and texts
 Nombres y textos
 Nomi e testi
 Namen und Texte
+Noms et textes
 
 Cargo ou texto
 Role or text
 Cargo o texto
 Ruolo o testo
 Funktion oder Text
+Fonction ou texte
 
 Mostra o logo da igreja neste lower third
 Shows the church logo in this lower third
 Muestra el logo de la iglesia en este lower third
 Mostra il logo della chiesa in questo lower third
 Zeigt das Logo der Gemeinde in dieser Bauchbinde
+Affiche le logo de l'église dans ce lower third
 
 QR Code neste lower third
 QR code in this lower third
 Código QR en este lower third
 Codice QR in questo lower third
 QR-Code in dieser Bauchbinde
+QR code dans ce lower third
 
 Sem QR
 No QR
 Sin QR
 Senza QR
 Ohne QR
+Sans QR
 
 QR de link
 Link QR
 QR de enlace
 QR di un link
 Link-QR
+QR du lien
 
 Ver este na prévia
 See this one in the preview
 Ver este en la vista previa
 Vedi questo nell'anteprima
 Diesen in der Vorschau zeigen
+Voir celui-ci dans l'aperçu
 
 Ver
 View
 Ver
 Vedi
 Ansehen
+Voir
 
 Subir na lista
 Move up in the list
 Subir en la lista
 Sposta su nella lista
 In der Liste nach oben
+Monter dans la liste
 
 Descer na lista
 Move down in the list
 Bajar en la lista
 Sposta giù nella lista
 In der Liste nach unten
+Descendre dans la liste
 
 Novo nome
 New name
 Nuevo nombre
 Nuovo nome
 Neuer Name
+Nouveau nom
 
 No painel do OBS, um clique no nome mostra ou esconde. Dá para adicionar nomes por lá também.
 In the OBS dock, one click on a name shows or hides it. Names can be added there too.
 En el panel de OBS, un clic en el nombre lo muestra u oculta. También se pueden añadir nombres desde allí.
 Nel pannello di OBS, un clic sul nome lo mostra o lo nasconde. Si possono aggiungere nomi anche da lì.
 Im OBS-Dock blendet ein Klick auf den Namen ihn ein oder aus. Namen lassen sich auch dort hinzufügen.
+Dans le dock d'OBS, un clic sur un nom l'affiche ou le masque. Des noms peuvent aussi y être ajoutés.
 
 Cores
 Colors
 Colores
 Colori
 Farben
+Couleurs
 
 Cor principal (barra do nome)
 Main color (name bar)
 Color principal (barra del nombre)
 Colore principale (barra del nome)
 Hauptfarbe (Namensbalken)
+Couleur principale (barre du nom)
 
 Segunda cor (barra do cargo)
 Second color (role bar)
 Segundo color (barra del cargo)
 Secondo colore (barra del ruolo)
 Zweite Farbe (Funktionsbalken)
+Deuxième couleur (barre de la fonction)
 
 Cor de destaque (detalhes)
 Accent color (details)
 Color de realce (detalles)
 Colore di risalto (dettagli)
 Akzentfarbe (Details)
+Couleur d'accent (détails)
 
 Texto do nome
 Name text
 Texto del nombre
 Testo del nome
 Text des Namens
+Texte du nom
 
 Texto do cargo
 Role text
 Texto del cargo
 Testo del ruolo
 Text der Funktion
+Texte de la fonction
 
 Cada modelo usa as cores de um jeito: o "Só texto", por exemplo, usa só o destaque e as cores do texto.
 Each style uses the colors in its own way: "Text only", for example, uses just the accent and the text colors.
 Cada modelo usa los colores a su manera: "Solo texto", por ejemplo, usa solo el realce y los colores del texto.
 Ogni modello usa i colori a modo suo: "Solo testo", per esempio, usa solo il risalto e i colori del testo.
 Jede Vorlage nutzt die Farben anders: „Nur Text“ zum Beispiel nur die Akzent- und die Textfarben.
+Chaque style utilise les couleurs à sa manière : « Texte seul », par exemple, n'utilise que la couleur d'accent et celles du texte.
 
 Texto
 Text
 Texto
 Testo
 Text
+Texte
 
 Peso do nome
 Name weight
 Grosor del nombre
 Spessore del nome
 Stärke des Namens
+Graisse du nom
 
 Peso do cargo
 Role weight
 Grosor del cargo
 Spessore del ruolo
 Stärke der Funktion
+Graisse de la fonction
 
 Tudo em maiúsculas
 All caps
 Todo en mayúsculas
 Tutto maiuscolo
 Alles in Großbuchstaben
+Tout en majuscules
 
 Lado da tela
 Side of the screen
 Lado de la pantalla
 Lato dello schermo
 Bildseite
+Côté de l'écran
 
 Esquerda
 Left
 Izquierda
 Sinistra
 Links
+Gauche
 
 Centro
 Center
 Centro
 Centro
 Mitte
+Centre
 
 Direita
 Right
 Derecha
 Destra
 Rechts
+Droite
 
 Distância de baixo
 Distance from the bottom
 Distancia desde abajo
 Distanza dal basso
 Abstand nach unten
+Distance du bas
 
 O que aparece
 What shows
 Qué aparece
 Cosa appare
 Was erscheint
+Ce qui s'affiche
 
 Logo da igreja
 Church logo
 Logo de la iglesia
 Logo della chiesa
 Logo der Gemeinde
+Logo de l'église
 
 Selo "AO VIVO"
 "LIVE" badge
 Sello "EN VIVO"
 Badge "IN DIRETTA"
 „LIVE“-Marke
+Badge « EN DIRECT »
 
 Texto do selo
 Badge text
 Texto del sello
 Testo del badge
 Text der Marke
+Texte du badge
 
 Horário
 Time
 Hora
 Ora
 Uhrzeit
+Heure
 
 Mostrar segundos
 Show seconds
 Mostrar segundos
 Mostra i secondi
 Sekunden zeigen
+Afficher les secondes
 
 Formato 12 horas
 12-hour format
 Formato de 12 horas
 Formato 12 ore
 12-Stunden-Format
+Format 12 heures
 
 Recados (texto que se reveza)
 Messages (text that takes turns)
 Avisos (texto que se alterna)
 Avvisi (testo che si alterna)
 Hinweise (wechselnder Text)
+Messages (texte qui alterne)
 
 Cada parte liga e desliga sozinha, aqui ou na aba "Superior" do painel do OBS.
 Each part turns on and off by itself, here or in the "Top" tab of the OBS dock.
 Cada parte se activa y desactiva por separado, aquí o en la pestaña "Superior" del panel de OBS.
 Ogni parte si attiva e disattiva da sola, qui o nella scheda "Alto" del pannello di OBS.
 Jeder Teil lässt sich einzeln ein- und ausschalten, hier oder im Reiter „Oben“ des OBS-Docks.
+Chaque partie s'allume et s'éteint d'elle-même, ici ou dans l'onglet « Haut » du dock d'OBS.
 
 Ordem
 Order
 Orden
 Ordine
 Reihenfolge
+Ordre
 
 Na sequência
 In sequence
 En secuencia
 In sequenza
 Der Reihe nach
+Dans l'ordre
 
 Aleatória
 Random
 Aleatorio
 Casuale
 Zufällig
+Aléatoire
 
 Trocar a cada
 Change every
 Cambiar cada
 Cambia ogni
 Wechsel alle
+Changer toutes les
 
 Recados (um por linha)
 Messages (one per line)
 Avisos (uno por línea)
 Avvisi (uno per riga)
 Hinweise (einer pro Zeile)
+Messages (un par ligne)
 
 Cor do selo
 Badge color
 Color del sello
 Colore del badge
 Farbe des Badges
+Couleur du badge
 
 Nome e horário
 Name and time
 Nombre y hora
 Nome e ora
 Name und Uhrzeit
+Nom et heure
 
 Recados e data
 Messages and date
 Avisos y fecha
 Avvisi e data
 Hinweise und Datum
+Messages et date
 
 Conteúdo
 Content
 Contenido
 Contenuto
 Inhalt
+Contenu
 
 Mostrar a chave (ou o link) por escrito
 Show the key (or the link) in writing
 Mostrar la clave (o el enlace) por escrito
 Mostra la chiave (o il link) per iscritto
 Schlüssel (oder Link) als Text zeigen
+Afficher la clé (ou le lien) par écrit
 
 QR Code com pontos arredondados
 QR code with rounded dots
 Código QR con puntos redondeados
 Codice QR con punti arrotondati
 QR-Code mit runden Punkten
+QR code à points arrondis
 
 Cor do cartão
 Card color
 Color de la tarjeta
 Colore della scheda
 Farbe der Karte
+Couleur de la carte
 
 Peso do título
 Title weight
 Grosor del título
 Spessore del titolo
 Stärke des Titels
+Graisse du titre
 
 Textos (um por linha)
 Texts (one per line)
 Textos (uno por línea)
 Testi (uno per riga)
 Texte (einer pro Zeile)
+Textes (un par ligne)
 
 Velocidade
 Speed
 Velocidad
 Velocità
 Geschwindigkeit
+Vitesse
 
 Separador entre os textos
 Separator between the texts
 Separador entre los textos
 Separatore tra i testi
 Trennzeichen zwischen den Texten
+Séparateur entre les textes
 
 Etiqueta à esquerda
 Label on the left
 Etiqueta a la izquierda
 Etichetta a sinistra
 Etikett links
+Étiquette à gauche
 
 Texto da etiqueta
 Label text
 Texto de la etiqueta
 Testo dell'etichetta
 Text des Etiketts
+Texte de l'étiquette
 
 Relógio à direita
 Clock on the right
 Reloj a la derecha
 Orologio a destra
 Uhr rechts
+Horloge à droite
 
 Com a barra inferior no ar, os nomes e o que estiver embaixo sobem sozinhos para não ficar por cima dela.
 While the bottom bar is on air, the names and whatever sits at the bottom move up by themselves so they do not cover it.
 Con la barra inferior al aire, los nombres y lo que esté abajo suben solos para no quedar encima de ella.
 Con la barra inferiore in onda, i nomi e ciò che sta in basso salgono da soli per non coprirla.
 Solange die untere Leiste im Bild ist, rücken Namen und alles Untere von selbst nach oben, um sie nicht zu verdecken.
+Tant que la barre du bas est à l'antenne, les noms et ce qui se trouve en bas remontent d'eux-mêmes pour ne pas la couvrir.
 
 Cor da barra
 Bar color
 Color de la barra
 Colore della barra
 Farbe der Leiste
+Couleur de la barre
 
 Distância das bordas
 Distance from the edges
 Distancia de los bordes
 Distanza dai bordi
 Abstand zu den Rändern
+Distance des bords
 
 Vale para os modelos Flutuante e Vidro líquido.
 Applies to the Floating and Liquid glass styles.
 Se aplica a los modelos Flotante y Vidrio líquido.
 Vale per i modelli Flottante e Vetro liquido.
 Gilt für die Vorlagen Schwebend und Flüssiges Glas.
+S'applique aux styles Flottant et Verre liquide.
 
 Dias e horários
 Days and times
 Días y horarios
 Giorni e orari
 Tage und Zeiten
+Jours et horaires
 
 Novo dia
 New day
 Nuevo día
 Nuovo giorno
 Neuer Tag
+Nouveau jour
 
 Cada dia fica na tela por
 Each day stays on screen for
 Cada día permanece en pantalla
 Ogni giorno resta a schermo per
 Jeder Tag bleibt im Bild für
+Chaque jour reste à l'écran pendant
 
 Repetir até eu esconder
 Repeat until I hide it
 Repetir hasta que la oculte
 Ripeti finché non lo nascondo
 Wiederholen, bis ich ausblende
+Répéter jusqu'à ce que je le masque
 
 Desligado: a agenda sai da tela depois do último dia.
 Off: the schedule leaves the screen after the last day.
 Desactivado: la agenda sale de la pantalla después del último día.
 Disattivato: il programma esce dallo schermo dopo l'ultimo giorno.
 Aus: das Programm verschwindet nach dem letzten Tag.
+Désactivé : le programme quitte l'écran après le dernier jour.
 
 Dia
 Day
 Día
 Giorno
 Tag
+Jour
 
 Horários
 Times
 Horarios
 Orari
 Zeiten
+Horaires
 
 Nome da rede
 Network name
 Nombre de la red
 Nome del social
 Name des Netzwerks
+Nom du réseau
 
 @ ou endereço
 @ or address
 @ o dirección
 @ o indirizzo
 @ oder Adresse
+@ ou adresse
 
 Enviar uma imagem para usar como ícone desta rede
 Upload an image to use as this network's icon
 Subir una imagen para usar como icono de esta red
 Carica un'immagine da usare come icona di questo social
 Bild als Symbol für dieses Netzwerk hochladen
+Envoyez une image à utiliser comme icône de ce réseau
 
 Ícone…
 Icon…
 Icono…
 Icona…
 Symbol…
+Icône…
 
 Voltar ao ícone do programa
 Back to the program's icon
 Volver al icono del programa
 Torna all'icona del programma
 Zurück zum Symbol des Programms
+Revenir à l'icône du programme
 
 Tirar ícone
 Remove icon
 Quitar icono
 Togli icona
 Symbol entfernen
+Retirer l'icône
 
 Texto antes do nome da rede
 Text before the network name
 Texto antes del nombre de la red
 Testo prima del nome del social
 Text vor dem Namen des Netzwerks
+Texte avant le nom du réseau
 
 Siga-nos no
 Follow us on
 Síganos en
 Seguici su
 Folgt uns auf
+Suivez-nous sur
 
 Os ícones do programa são genéricos (câmera, play, pessoas…), não os logotipos oficiais das redes. Para usar o ícone oficial, envie a imagem em "Ícone…".
 The program's icons are generic (camera, play, people…), not the networks' official logos. To use the official icon, upload the image in "Icon…".
 Los iconos del programa son genéricos (cámara, play, personas…), no los logotipos oficiales de las redes. Para usar el icono oficial, suba la imagen en "Icono…".
 Le icone del programma sono generiche (fotocamera, play, persone…), non i loghi ufficiali dei social. Per usare l'icona ufficiale, carica l'immagine in "Icona…".
 Die Symbole des Programms sind allgemein gehalten (Kamera, Play, Personen…), nicht die offiziellen Logos der Netzwerke. Für das offizielle Symbol das Bild unter „Symbol…“ hochladen.
+Les icônes du programme sont génériques (caméra, lecture, personnes…), pas les logos officiels des réseaux. Pour utiliser l'icône officielle, envoyez l'image dans « Icône… ».
 
 Texto de cima
 Top text
 Texto de arriba
 Testo sopra
 Text oben
+Texte du haut
 
 Logo no canto da tela
 Logo in a corner of the screen
 Logo en una esquina de la pantalla
 Logo in un angolo dello schermo
 Logo in einer Bildecke
+Logo dans un coin de l'écran
 
 Canto
 Corner
 Esquina
 Angolo
 Ecke
+Coin
 
 Largura
 Width
 Ancho
 Larghezza
 Breite
+Largeur
 
 Opacidade
 Opacity
 Opacidad
 Opacità
 Deckkraft
+Opacité
 
 Arraste para posicionar
 Drag to position
 Arrastre para posicionar
 Trascina per posizionare
 Zum Platzieren ziehen
+Faites glisser pour positionner
 
 Cada formato guarda as próprias posições.
 Each format keeps its own positions.
 Cada formato guarda sus propias posiciones.
 Ogni formato conserva le proprie posizioni.
 Jedes Format merkt sich eigene Positionen.
+Chaque format garde ses propres positions.
 
 Editor de posições
 Position editor
 Editor de posiciones
 Editor delle posizioni
 Positions-Editor
+Éditeur de positions
 
 Arraste cada elemento para onde ele deve aparecer. Para aumentar ou diminuir, arraste o quadradinho azul do canto. A posição vale na hora, também no OBS.
 Drag each element to where it should appear. To make it bigger or smaller, drag the small blue square at its corner. The position applies at once, in OBS too.
 Arrastre cada elemento adonde debe aparecer. Para agrandar o reducir, arrastre el cuadradito azul de la esquina. La posición se aplica al instante, también en OBS.
 Trascina ogni elemento dove deve apparire. Per ingrandire o ridurre, trascina il quadratino blu nell'angolo. La posizione vale subito, anche in OBS.
 Jedes Element dorthin ziehen, wo es erscheinen soll. Zum Vergrößern oder Verkleinern das blaue Quadrat an der Ecke ziehen. Die Position gilt sofort, auch in OBS.
+Faites glisser chaque élément là où il doit apparaître. Pour l'agrandir ou le réduire, faites glisser le petit carré bleu à son coin. La position s'applique tout de suite, dans OBS aussi.
 
 A barra inferior e os modelos de largura total (Telejornal, Faixa larga e Painel central) não se movem.
 The bottom bar and the full-width styles (Newscast, Wide strip and Center panel) do not move.
 La barra inferior y los modelos de ancho completo (Noticiero, Franja ancha y Panel central) no se mueven.
 La barra inferiore e i modelli a tutta larghezza (Telegiornale, Fascia larga e Pannello centrale) non si spostano.
 Die untere Leiste und die Vorlagen in voller Breite (Nachrichten, Breites Band und Mittelfeld) lassen sich nicht verschieben.
+La barre du bas et les styles pleine largeur (Journal télévisé, Bande large et Panneau central) ne se déplacent pas.
 
 Voltar ao lugar padrão:
 Back to the default place:
 Volver al lugar predeterminado:
 Torna alla posizione predefinita:
 Zurück zum Standardplatz:
+Revenir à la place par défaut :
 
 Nenhum elemento foi movido ainda.
 No element has been moved yet.
 Ningún elemento se ha movido todavía.
 Nessun elemento è stato ancora spostato.
 Noch kein Element wurde verschoben.
+Aucun élément n'a encore été déplacé.
 
 Copiar
 Copy
 Copiar
 Copia
 Kopieren
+Copier
 
 Todos os elementos
 All elements
 Todos los elementos
 Tutti gli elementi
 Alle Elemente
+Tous les éléments
 
 Tamanho das fontes no OBS
 Size of the sources in OBS
 Tamaño de las fuentes en OBS
 Dimensione delle sorgenti in OBS
 Größe der Quellen in OBS
+Taille des sources dans OBS
 
 Vídeo horizontal (16:9)
 Horizontal video (16:9)
 Vídeo horizontal (16:9)
 Video orizzontale (16:9)
 Querformat (16:9)
+Vidéo horizontale (16:9)
 
 Vídeo vertical (9:16)
 Vertical video (9:16)
 Vídeo vertical (9:16)
 Video verticale (9:16)
 Hochformat (9:16)
+Vidéo verticale (9:16)
 
 Use o mesmo tamanho do vídeo do seu OBS. Os gráficos se ajustam sozinhos: tudo o que você configurou fica igual em qualquer um deles.
 Use the same size as the video in your OBS. The graphics adjust by themselves: everything you set up looks the same at any of them.
 Use el mismo tamaño que el vídeo de su OBS. Los gráficos se ajustan solos: todo lo configurado queda igual en cualquiera de ellos.
 Usa la stessa dimensione del video del tuo OBS. La grafica si adatta da sola: tutto ciò che hai impostato resta uguale in ognuna.
 Dieselbe Größe wie das Video in OBS verwenden. Die Grafiken passen sich selbst an: alles Eingestellte sieht in jeder Größe gleich aus.
+Utilisez la même taille que la vidéo de votre OBS. Les graphismes s'ajustent d'eux-mêmes : tout ce que vous réglez a le même aspect dans chacune.
 
 Horizontal
 Horizontal
 Horizontal
 Orizzontale
 Querformat
+Horizontal
 
 Vertical
 Vertical
 Vertical
 Verticale
 Hochformat
+Vertical
 
 No OBS, em Fontes, clique em + e escolha Navegador.
 In OBS, under Sources, click + and choose Browser.
 En OBS, en Fuentes, haga clic en + y elija Navegador.
 In OBS, in Sorgenti, fai clic su + e scegli Browser.
 In OBS unter Quellen auf + klicken und Browser wählen.
+Dans OBS, sous Sources, cliquez sur + et choisissez Navigateur.
 
 Marque "Arquivo local" e escolha um dos arquivos abaixo. Se preferir, deixe desmarcado e cole o endereço.
 Check "Local file" and choose one of the files below. If you prefer, leave it unchecked and paste the address.
 Marque "Archivo local" y elija uno de los archivos de abajo. Si lo prefiere, déjelo sin marcar y pegue la dirección.
 Seleziona "File locale" e scegli uno dei file qui sotto. Se preferisci, lascialo deselezionato e incolla l'indirizzo.
 „Lokale Datei“ ankreuzen und eine der Dateien unten wählen. Alternativ nicht ankreuzen und die Adresse einfügen.
+Cochez « Fichier local » et choisissez l'un des fichiers ci-dessous. Si vous préférez, laissez la case décochée et collez l'adresse.
 
 Preencha largura {w} e altura {h}.
 Set width {w} and height {h}.
 Indique ancho {w} y alto {h}.
 Imposta larghezza {w} e altezza {h}.
 Breite {w} und Höhe {h} eintragen.
+Indiquez la largeur {w} et la hauteur {h}.
 
 Deixe a fonte por cima das câmeras.
 Keep the source above the cameras.
 Deje la fuente por encima de las cámaras.
 Tieni la sorgente sopra le camere.
 Die Quelle über den Kameras anordnen.
+Gardez la source au-dessus des caméras.
 
 Abre a pasta dos arquivos no computador
 Opens the files folder on the computer
 Abre la carpeta de los archivos en el ordenador
 Apre la cartella dei file sul computer
 Öffnet den Dateiordner auf dem Computer
+Ouvre le dossier des fichiers sur l'ordinateur
 
 Elemento
 Element
 Elemento
 Elemento
 Element
+Élément
 
 Arquivo
 File
 Archivo
 File
 Datei
+Fichier
 
 Endereço
 Address
 Dirección
 Indirizzo
+Adresse
 Adresse
 
 "All Elements" mostra tudo numa fonte só. Os outros arquivos mostram um elemento cada, para você separar por cena. Não use os dois na mesma cena: o elemento apareceria duas vezes.
@@ -861,259 +1004,303 @@ Adresse
 "All Elements" muestra todo en una sola fuente. Los otros archivos muestran un elemento cada uno, para separarlos por escena. No use los dos en la misma escena: el elemento aparecería dos veces.
 "All Elements" mostra tutto in un'unica sorgente. Gli altri file mostrano un elemento ciascuno, per separarli per scena. Non usare entrambi nella stessa scena: l'elemento apparirebbe due volte.
 „All Elements“ zeigt alles in einer Quelle. Die anderen Dateien zeigen je ein Element, um sie nach Szenen zu trennen. Nicht beides in derselben Szene nutzen: das Element erschiene doppelt.
+« All Elements » affiche tout dans une seule source. Les autres fichiers affichent chacun un élément, pour les répartir par scène. N'utilisez pas les deux dans la même scène : l'élément apparaîtrait deux fois.
 
 No OBS, abra o menu Docks → Docks de navegador personalizados.
 In OBS, open the Docks menu → Custom Browser Docks.
 En OBS, abra el menú Paneles → Paneles de navegador personalizados.
 In OBS, apri il menu Pannelli → Pannelli browser personalizzati.
 In OBS das Menü Docks → Benutzerdefinierte Browser-Docks öffnen.
+Dans OBS, ouvrez le menu Docks → Docks de navigateur personnalisés.
 
 Dê o nome "Church Lower Thirds" e cole o endereço abaixo.
 Name it "Church Lower Thirds" and paste the address below.
 Póngale el nombre "Church Lower Thirds" y pegue la dirección de abajo.
 Chiamalo "Church Lower Thirds" e incolla l'indirizzo qui sotto.
 „Church Lower Thirds“ nennen und die Adresse unten einfügen.
+Nommez-le « Church Lower Thirds » et collez l'adresse ci-dessous.
 
 Encaixe o painel onde preferir: ele se ajusta a um espaço alto ou largo. A engrenagem dele abre esta página.
 Dock the panel wherever you like: it adapts to a tall or a wide space. Its gear opens this page.
 Acople el panel donde prefiera: se adapta a un espacio alto o ancho. Su engranaje abre esta página.
 Aggancia il pannello dove preferisci: si adatta a uno spazio alto o largo. Il suo ingranaggio apre questa pagina.
 Das Dock beliebig andocken: es passt sich hohem oder breitem Platz an. Sein Zahnrad öffnet diese Seite.
+Placez le panneau où vous voulez : il s'adapte à un espace haut ou large. Son engrenage ouvre cette page.
 
 Stream Deck, Companion e outros
 Stream Deck, Companion and others
 Stream Deck, Companion y otros
 Stream Deck, Companion e altri
 Stream Deck, Companion und andere
+Stream Deck, Companion et autres
 
 Estes endereços mostram e escondem os elementos sem plugin. No Stream Deck, use a ação "Site" com "Acessar em segundo plano".
 These addresses show and hide the elements without a plugin. On the Stream Deck, use the "Website" action with "Access in background".
 Estas direcciones muestran y ocultan los elementos sin plugin. En el Stream Deck, use la acción "Sitio web" con "Acceder en segundo plano".
 Questi indirizzi mostrano e nascondono gli elementi senza plugin. Sullo Stream Deck, usa l'azione "Sito web" con "Accedi in background".
 Diese Adressen blenden die Elemente ohne Plugin ein und aus. Am Stream Deck die Aktion „Website“ mit „Im Hintergrund aufrufen“ nutzen.
+Ces adresses affichent et masquent les éléments sans plugin. Sur le Stream Deck, utilisez l'action « Website » avec « Access in background ».
 
 Mostrar / esconder um nome (1 = primeiro da lista)
 Show / hide a name (1 = first in the list)
 Mostrar / ocultar un nombre (1 = primero de la lista)
 Mostra / nascondi un nome (1 = primo della lista)
 Einen Namen ein- / ausblenden (1 = erster der Liste)
+Afficher / masquer un nom (1 = le premier de la liste)
 
 Próximo nome da lista
 Next name in the list
 Siguiente nombre de la lista
 Nome successivo della lista
 Nächster Name der Liste
+Nom suivant de la liste
 
 Esconder o nome
 Hide the name
 Ocultar el nombre
 Nascondi il nome
 Namen ausblenden
+Masquer le nom
 
 Rede social (1 = primeira)
 Social network (1 = first)
 Red social (1 = primera)
 Social (1 = primo)
 Soziales Netzwerk (1 = erstes)
+Réseau social (1 = le premier)
 
 Troque "toggle" por "show" ou "hide" para só mostrar ou só esconder.
 Replace "toggle" with "show" or "hide" to only show or only hide.
 Cambie "toggle" por "show" o "hide" para solo mostrar o solo ocultar.
 Sostituisci "toggle" con "show" o "hide" per mostrare soltanto o nascondere soltanto.
 „toggle“ durch „show“ oder „hide“ ersetzen, um nur ein- oder nur auszublenden.
+Remplacez « toggle » par « show » ou « hide » pour seulement afficher ou seulement masquer.
 
 O arquivo guarda todas as configurações, os nomes e o logo. Serve para levar tudo para outro computador.
 The file keeps every setting, the names and the logo. Use it to take everything to another computer.
 El archivo guarda todos los ajustes, los nombres y el logo. Sirve para llevar todo a otro ordenador.
 Il file contiene tutte le impostazioni, i nomi e il logo. Serve per portare tutto su un altro computer.
 Die Datei enthält alle Einstellungen, die Namen und das Logo. Damit lässt sich alles auf einen anderen Computer mitnehmen.
+Le fichier garde tous les réglages, les noms et le logo. Utilisez-le pour tout emporter sur un autre ordinateur.
 
 Salvar backup
 Save backup
 Guardar copia
 Salva backup
 Sicherung speichern
+Enregistrer la sauvegarde
 
 Esse arquivo não é um backup do Church Lower Thirds.
 This file is not a Church Lower Thirds backup.
 Ese archivo no es una copia de seguridad de Church Lower Thirds.
 Questo file non è un backup di Church Lower Thirds.
 Diese Datei ist keine Sicherung von Church Lower Thirds.
+Ce fichier n'est pas une sauvegarde de Church Lower Thirds.
 
 Backup restaurado.
 Backup restored.
 Copia restaurada.
 Backup ripristinato.
 Sicherung wiederhergestellt.
+Sauvegarde restaurée.
 
 Restaurar de um arquivo
 Restore from a file
 Restaurar desde un archivo
 Ripristina da un file
 Aus einer Datei wiederherstellen
+Restaurer depuis un fichier
 
 Prévia da fonte vertical (9:16), para Shorts, Reels e TikTok
 Preview of the vertical source (9:16), for Shorts, Reels and TikTok
 Vista previa de la fuente vertical (9:16), para Shorts, Reels y TikTok
 Anteprima della sorgente verticale (9:16), per Shorts, Reels e TikTok
 Vorschau der Hochformat-Quelle (9:16), für Shorts, Reels und TikTok
+Aperçu de la source verticale (9:16), pour Shorts, Reels et TikTok
 
 Prévia da fonte horizontal (16:9)
 Preview of the horizontal source (16:9)
 Vista previa de la fuente horizontal (16:9)
 Anteprima della sorgente orizzontale (16:9)
 Vorschau der Querformat-Quelle (16:9)
+Aperçu de la source horizontale (16:9)
 
 No ar: esconder
 On air: hide
 Al aire: ocultar
 In onda: nascondi
 Im Bild: ausblenden
+À l'antenne : masquer
 
 Mostrar no OBS
 Show in OBS
 Mostrar en OBS
 Mostra in OBS
 In OBS zeigen
+Afficher dans OBS
 
 Programa ativo
 Program running
 Programa activo
 Programma attivo
 Programm läuft
+Programme en marche
 
 Sem conexão com o programa
 No connection to the program
 Sin conexión con el programa
 Nessuna connessione al programma
 Keine Verbindung zum Programm
+Pas de connexion au programme
 
 O programa não está respondendo. Abra o Church Lower Thirds de novo.
 The program is not responding. Open Church Lower Thirds again.
 El programa no responde. Abra Church Lower Thirds de nuevo.
 Il programma non risponde. Apri di nuovo Church Lower Thirds.
 Das Programm antwortet nicht. Church Lower Thirds bitte erneut öffnen.
+Le programme ne répond pas. Ouvrez de nouveau Church Lower Thirds.
 
 Preencha a chave PIX nas configurações.
 Fill in the PIX key in the settings.
 Complete la clave PIX en los ajustes.
 Inserisci la chiave PIX nelle impostazioni.
 PIX-Schlüssel in den Einstellungen eintragen.
+Renseignez la clé PIX dans les réglages.
 
 A chave PIX é longa demais.
 The PIX key is too long.
 La clave PIX es demasiado larga.
 La chiave PIX è troppo lunga.
 Der PIX-Schlüssel ist zu lang.
+La clé PIX est trop longue.
 
 Valor do PIX inválido.
 Invalid PIX amount.
 Importe de PIX no válido.
 Importo PIX non valido.
 Ungültiger PIX-Betrag.
+Montant PIX invalide.
 
 Código PIX inválido: copie de novo o "PIX copia e cola" do aplicativo do banco.
 Invalid PIX code: copy the "PIX copia e cola" again from the bank app.
 Código PIX no válido: copie de nuevo el "PIX copia e cola" de la aplicación del banco.
 Codice PIX non valido: copia di nuovo il "PIX copia e cola" dall'app della banca.
 Ungültiger PIX-Code: „PIX Copia e Cola“ erneut aus der Banking-App kopieren.
+Code PIX invalide : copiez de nouveau le « PIX copia e cola » depuis l'application de la banque.
 
 Digite um nome ou um texto.
 Type a name or a text.
 Escriba un nombre o un texto.
 Scrivi un nome o un testo.
 Bitte einen Namen oder Text eingeben.
+Tapez un nom ou un texte.
 
 Esse nome não existe mais.
 That name no longer exists.
 Ese nombre ya no existe.
 Quel nome non esiste più.
 Diesen Namen gibt es nicht mehr.
+Ce nom n'existe plus.
 
 Use uma imagem PNG, JPG, WebP, GIF ou SVG.
 Use a PNG, JPG, WebP, GIF or SVG image.
 Use una imagen PNG, JPG, WebP, GIF o SVG.
 Usa un'immagine PNG, JPG, WebP, GIF o SVG.
 Bitte ein PNG-, JPG-, WebP-, GIF- oder SVG-Bild verwenden.
+Utilisez une image PNG, JPG, WebP, GIF ou SVG.
 
 O texto do QR Code é longo demais.
 The QR code text is too long.
 El texto del código QR es demasiado largo.
 Il testo del codice QR è troppo lungo.
 Der Text für den QR-Code ist zu lang.
+Le texte du QR code est trop long.
 
 O QR Code está sem texto.
 The QR code has no text.
 El código QR no tiene texto.
 Il codice QR è senza testo.
 Der QR-Code hat keinen Text.
+Le QR code n'a pas de texte.
 
 A agenda está vazia: adicione um dia.
 The schedule is empty: add a day.
 La agenda está vacía: añada un día.
 Il programma è vuoto: aggiungi un giorno.
 Das Programm ist leer: bitte einen Tag hinzufügen.
+Le programme est vide : ajoutez un jour.
 
 Esta versão do painel não combina com o programa: recarregue o painel.
 This version of the panel does not match the program: reload the panel.
 Esta versión del panel no coincide con el programa: recargue el panel.
 Questa versione del pannello non corrisponde al programma: ricarica il pannello.
 Diese Version des Bedienfelds passt nicht zum Programm: bitte neu laden.
+Cette version du panneau ne correspond pas au programme : rechargez le panneau.
 
 Arquivo grande demais (máximo de 8 MB).
 File too large (8 MB maximum).
 Archivo demasiado grande (máximo 8 MB).
 File troppo grande (massimo 8 MB).
 Datei zu groß (höchstens 8 MB).
+Fichier trop volumineux (8 Mo maximum).
 
 Site
 Website
 Sitio web
 Sito
 Website
+Site web
 
 Outra
 Other
 Otra
 Altro
 Anderes
+Autre
 
 Modernas
 Modern
 Modernas
 Moderni
 Modern
+Moderne
 
 Impacto
 Impact
 Impacto
 Impatto
 Plakativ
+Impact
 
 Clássicas
 Classic
 Clásicas
 Classici
 Klassisch
+Classique
 
 Manuscritas
 Handwritten
 Manuscritas
 Calligrafici
 Handschrift
+Manuscrite
 
 Automático
 Automatic
 Automático
 Automatico
 Automatisch
+Automatique
 
 Link
 Link
 Enlace
 Link
 Link
+Lien
 
+Logo
 Logo
 Logo
 Logo

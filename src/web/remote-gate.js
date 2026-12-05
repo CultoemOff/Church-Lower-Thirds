@@ -75,13 +75,25 @@ const T = {
       'Keine Verbindung zum Computer. Prüfe, ob du im selben Netzwerk bist und das Programm läuft.',
     by: 'Entwickelt von',
   },
+  fr: {
+    text: "Tapez le code d'accès affiché dans les réglages de Church Lower Thirds, dans OBS et raccourcis.",
+    password: 'Ce panneau demande un mot de passe.',
+    passwordField: 'Mot de passe',
+    enter: 'Ouvrir le panneau',
+    code: 'Code incorrect. Vérifiez-le dans les réglages du programme.',
+    wrong: 'Mot de passe incorrect. Réessayez.',
+    wait: 'Trop de tentatives erronées. Attendez quelques minutes et réessayez.',
+    offline:
+      "Pas de connexion à l'ordinateur. Vérifiez que vous êtes sur le même réseau et que le programme est ouvert.",
+    by: 'Développé par',
+  },
 };
 const mine = (navigator.language || 'pt-BR').toLowerCase();
 const lang = mine.startsWith('pt')
   ? mine === 'pt-pt'
     ? 'pt-PT'
     : 'pt-BR'
-  : ['es', 'en', 'it', 'de'].find((l) => mine.startsWith(l)) || 'en';
+  : ['es', 'en', 'it', 'de', 'fr'].find((l) => mine.startsWith(l)) || 'en';
 const tr = (k) => T[lang][k];
 document.documentElement.lang = lang;
 $('#text').textContent = tr('text');

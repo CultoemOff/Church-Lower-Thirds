@@ -170,7 +170,7 @@ const PLACES = [...CORNERS, 'top-center', 'bottom-center', 'center-left', 'cente
 
 /** Free placement: where the element was dragged to (top-left corner, 1920x1080 stage). */
 const free = () => ({ free: false, x: 0, y: 0, vfree: false, vx: 0, vy: 0 });
-export const LANGUAGES = ['pt-BR', 'pt-PT', 'es', 'en', 'it', 'de'];
+export const LANGUAGES = ['pt-BR', 'pt-PT', 'es', 'en', 'it', 'de', 'fr'];
 const RESOLUTIONS = ['1280x720', '1920x1080', '2560x1440', '3840x2160'];
 const VERTICAL_RESOLUTIONS = ['720x1280', '1080x1920', '1440x2560', '2160x3840'];
 
@@ -1340,6 +1340,28 @@ const SAMPLES: Record<string, Record<string, unknown>> = {
     social: 'Folgt uns auf',
     handle: '@eure_gemeinde',
   },
+  fr: {
+    church: "Nom de l'Église",
+    person: ['Past. Jean Martin', 'Pasteur principal'],
+    giving: ['Dîmes et offrandes', "Pointez l'appareil photo du téléphone vers le QR code"],
+    top: ['Bienvenue !', 'Culte en direct', 'Abonnez-vous à la chaîne'],
+    live: 'EN DIRECT',
+    card: ['Dîmes et offrandes', "Pointez l'appareil photo du téléphone"],
+    ticker: [
+      'Culte de célébration le dimanche à 18 h',
+      'Étude biblique le mercredi à 19 h 30',
+      "Suivez l'église sur les réseaux sociaux",
+    ],
+    label: 'Annonces',
+    agenda: 'Programme',
+    days: [
+      ['Dimanche', '9 h · École du dimanche\n18 h · Culte de célébration'],
+      ['Mercredi', '19 h 30 · Étude biblique'],
+      ['Samedi', '19 h 30 · Culte des jeunes'],
+    ],
+    social: 'Suivez-nous sur',
+    handle: '@votreeglise',
+  },
 };
 
 /** The configuration of a first run: defaults with the sample texts in `language`. */
@@ -1353,6 +1375,7 @@ const LOCAL_GIVING: Record<string, { method: string; app: string }> = {
   es: { method: 'app', app: 'Bizum' },
   it: { method: 'app', app: 'BANCOMAT Pay' },
   de: { method: 'sepa', app: 'Wero' },
+  fr: { method: 'app', app: 'Wero' },
   en: { method: 'link', app: 'Zelle' },
 };
 export const firstConfig = (language: string): Config => withProfiles(sampleConfig(language));

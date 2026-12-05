@@ -1,6 +1,6 @@
-**Church Lower Thirds 1.3** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
+**Church Lower Thirds 1.4** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
 
-Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.3: a raffle that draws names from a list or numbers from a range, all at once or one at a time, on a large card.
+Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.4: the program is now also in French (Français), from the installer to the panels.
 
 ### Download
 
@@ -13,6 +13,11 @@ Free lower thirds & overlays for church live streams in OBS Studio, for **Window
 
 - **Windows:** se o SmartScreen avisar, clique em **Mais informações › Executar assim mesmo**.
 - **macOS:** o pacote ainda não é assinado pela Apple. No macOS 15 ou mais novo, abra **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; no 13 e no 14, clique no arquivo com o botão direito e escolha **Abrir**.
+
+### Novidades da 1.4
+
+- **Francês.** O programa agora também fala francês: instalador (Windows e macOS), configurações, painel do OBS, página de acesso pela rede e os textos de exemplo de uma instalação nova. Para trocar, use o seletor de idioma no topo das configurações.
+- Na barra lateral das configurações, "Roteiro do culto" agora fica junto de "Posições na tela", no grupo Tela.
 
 ### Novidades da 1.3
 

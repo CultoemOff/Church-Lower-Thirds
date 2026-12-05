@@ -3,67 +3,79 @@ Youth
 Jóvenes
 Giovani
 Jugend
+Jeunesse
 
 Kids
 Kids
 Niños
 Bambini
 Kinder
+Enfants
 
 Feminino
 Women
 Femenino
 Femminile
 Frauen
+Femmes
 
 Gota d’água
 Water drop
 Gota de agua
 Goccia d’acqua
 Wassertropfen
+Goutte d'eau
 
 Linha que se abre
 Opening line
 Línea que se abre
 Linea che si apre
 Sich öffnende Linie
+Ligne d'ouverture
 
 Deslize com rastro
 Glide with trail
 Deslizar con estela
 Scivolata con scia
 Gleiten mit Schweif
+Glissé avec traînée
 
 Vermelho e marinho
 Red and navy
 Rojo y azul marino
 Rosso e blu navy
 Rot und Marineblau
+Rouge et marine
 
 Preto e ouro
 Black and gold
 Negro y oro
 Nero e oro
 Schwarz und Gold
+Noir et or
 
 Preto e branco
 Black and white
 Blanco y negro
 Bianco e nero
 Schwarz-Weiß
+Noir et blanc
 
 Preto e limão
 Black and lime
 Negro y lima
 Nero e lime
 Schwarz und Limette
+Noir et citron vert
 
 Colorido
 Colorful
 Colorido
 Colorato
 Bunt
+Coloré
 
+Rosé
 Rosé
 Rosé
 Rosé
@@ -75,521 +87,608 @@ Orchid
 Orquídea
 Orchidea
 Orchidee
+Orchidée
 
 Vidro claro
 Clear glass
 Vidrio claro
 Vetro chiaro
 Klarglas
+Verre transparent
 
 Institucional
 Institutional
 Institucional
 Istituzionale
 Institutionell
+Institutionnel
 
 Barra do nome com fio de destaque: o visual clássico de transmissão
 Name bar with an accent stripe: the classic broadcast look
 Barra del nombre con una línea de acento: el aspecto clásico de transmisión
 Barra del nome con un filo di accento: il classico aspetto da trasmissione
 Namensleiste mit Akzentstreifen: der klassische Sendelook
+Barre du nom avec une bande d'accent : le look classique de la télévision
 
 Placas
 Plaques
 Placas
 Targhe
 Tafeln
+Plaques
 
 Placas de borda fina: QR Code no alto à esquerda e avisos em sequência embaixo
 Fine-rimmed plaques: QR code at the top left and notices in sequence at the bottom
 Placas de borde fino: código QR arriba a la izquierda y avisos en secuencia abajo
 Targhe dal bordo sottile: codice QR in alto a sinistra e avvisi in sequenza in basso
 Tafeln mit feinem Rand: QR-Code oben links und Hinweise nacheinander unten
+Plaques à fin contour : QR code en haut à gauche et annonces à la suite en bas
 
 Vidro fosco
 Frosted glass
 Vidrio esmerilado
 Vetro satinato
 Milchglas
+Verre dépoli
 
 Painéis translúcidos e bem arredondados, que deixam a imagem aparecer
 Translucent, well-rounded panels that let the picture show through
 Paneles translúcidos y muy redondeados, que dejan ver la imagen
 Pannelli traslucidi e ben arrotondati, che lasciano vedere l’immagine
 Durchscheinende, stark abgerundete Flächen, die das Bild durchscheinen lassen
+Panneaux translucides et bien arrondis qui laissent transparaître l'image
 
 Vidro claro com brilho nas bordas, que entra como uma gota d’água
 Clear glass with shining edges, which comes in like a drop of water
 Vidrio claro con brillo en los bordes, que entra como una gota de agua
 Vetro chiaro con bordi luminosi, che entra come una goccia d’acqua
 Klares Glas mit leuchtenden Rändern, das wie ein Wassertropfen erscheint
+Verre transparent aux bords brillants, qui entre comme une goutte d'eau
 
 Blocos retos e fortes, de ponta a ponta, como nos noticiários
 Straight, strong blocks from edge to edge, as on the news
 Bloques rectos y fuertes, de lado a lado, como en los noticieros
 Blocchi dritti e decisi, da un lato all’altro, come nei telegiornali
 Gerade, kräftige Blöcke von Rand zu Rand, wie in den Nachrichten
+Blocs droits et forts d'un bord à l'autre, comme au journal télévisé
 
 Solene
 Solemn
 Solemne
 Solenne
 Feierlich
+Solennel
 
 Fonte serifada, bloco duplo e moldura: para cultos tradicionais
 Serif font, split block and frame: for traditional services
 Fuente con serifa, bloque doble y marco: para cultos tradicionales
 Carattere con grazie, blocco doppio e cornice: per culti tradizionali
 Serifenschrift, Doppelblock und Rahmen: für traditionelle Gottesdienste
+Police à empattements, bloc divisé et cadre : pour les cultes traditionnels
 
 Cerimonial
 Ceremonial
 Ceremonial
 Cerimoniale
 Zeremoniell
+Cérémonial
 
 Letras de inscrição em barras clássicas: festivo e solene
 Inscription lettering on classic bars: festive and solemn
 Letras de inscripción en barras clásicas: festivo y solemne
 Lettere da iscrizione su barre classiche: festoso e solenne
 Inschriften-Buchstaben auf klassischen Leisten: festlich und feierlich
+Lettres d'inscription sur des barres classiques : festif et solennel
 
 Formas bem arredondadas e leves, com o logo num anel
 Light, well-rounded shapes, with the logo in a ring
 Formas ligeras y muy redondeadas, con el logo en un anillo
 Forme leggere e ben arrotondate, con il logo in un anello
 Leichte, stark abgerundete Formen, mit dem Logo in einem Ring
+Formes claires et bien arrondies, avec le logo dans un anneau
 
 Contorno luminoso sobre fundo escuro: tecnológico
 Glowing outline on a dark background: high-tech
 Contorno luminoso sobre fondo oscuro: tecnológico
 Contorno luminoso su sfondo scuro: tecnologico
 Leuchtender Umriss auf dunklem Grund: technisch
+Contour lumineux sur fond sombre : high-tech
 
 Faixa inclinada e letras altas, no estilo das transmissões esportivas
 Slanted ribbon and tall letters, in the style of sports broadcasts
 Franja inclinada y letras altas, al estilo de las transmisiones deportivas
 Fascia inclinata e lettere alte, nello stile delle trasmissioni sportive
 Schräges Band und hohe Buchstaben, im Stil von Sportübertragungen
+Ruban incliné et lettres hautes, dans le style des retransmissions sportives
 
 Cartões sobrepostos, com fonte serifada suave
 Overlapping cards, with a soft serif font
 Tarjetas superpuestas, con una fuente con serifa suave
 Schede sovrapposte, con un carattere con grazie morbido
 Überlappende Karten, mit weicher Serifenschrift
+Cartes superposées, avec une douce police à empattements
 
 Moderno
 Modern
 Moderno
 Moderno
 Modern
+Moderne
 
 Bloco duplo com cápsulas: atual e vibrante
 Split block with capsules: current and vibrant
 Bloque doble con cápsulas: actual y vibrante
 Blocco doppio con capsule: attuale e vivace
 Doppelblock mit Kapseln: zeitgemäß und lebendig
+Bloc divisé avec capsules : actuel et vibrant
 
 Sóbrio
 Sober
 Sobrio
 Sobrio
 Schlicht
+Sobre
 
 Só o texto e um toque de cor: combina com qualquer logo
 Just the text and a touch of color: goes with any logo
 Solo el texto y un toque de color: combina con cualquier logo
 Solo il testo e un tocco di colore: si abbina a qualsiasi logo
 Nur der Text und ein Farbtupfer: passt zu jedem Logo
+Juste le texte et une touche de couleur : va avec n'importe quel logo
 
 Blocos escuros com corte inclinado, faixas e etiqueta: para o ministério de jovens
 Dark blocks with a slanted cut, stripes and a tag: for the youth ministry
 Bloques oscuros con corte inclinado, franjas y etiqueta: para el ministerio de jóvenes
 Blocchi scuri con taglio inclinato, strisce ed etichetta: per il ministero dei giovani
 Dunkle Blöcke mit schrägem Schnitt, Streifen und Etikett: für die Jugendarbeit
+Blocs sombres à coupe inclinée, bandes et étiquette : pour le ministère de la jeunesse
 
 Adesivos coloridos com balão e estrelas: para o ministério infantil
 Colorful stickers with a bubble and stars: for the children’s ministry
 Pegatinas de colores con globo y estrellas: para el ministerio infantil
 Adesivi colorati con fumetto e stelle: per il ministero dei bambini
 Bunte Aufkleber mit Sprechblase und Sternen: für die Kinderarbeit
+Autocollants colorés avec une bulle et des étoiles : pour le ministère des enfants
 
 Placas suaves com moldura fina e flores: para o ministério de mulheres
 Soft plaques with a fine frame and flowers: for the women’s ministry
 Placas suaves con marco fino y flores: para el ministerio de mujeres
 Targhe delicate con cornice sottile e fiori: per il ministero delle donne
 Sanfte Tafeln mit feinem Rahmen und Blumen: für die Frauenarbeit
+Plaques douces avec un fin cadre et des fleurs : pour le ministère des femmes
 
 Troca só as cores, sem mexer no modelo
 Changes only the colors, without touching the style
 Cambia solo los colores, sin tocar el modelo
 Cambia solo i colori, senza toccare il modello
 Ändert nur die Farben, ohne die Vorlage zu verändern
+Change seulement les couleurs, sans toucher au style
 
 Sugerida para este modelo
 Suggested for this style
 Sugerida para este modelo
 Suggerita per questo modello
 Für diese Vorlage empfohlen
+Suggéré pour ce style
 
 Modelo "{name}" aplicado, com as cores "{colors}".
 Style "{name}" applied, with the "{colors}" colors.
 Modelo "{name}" aplicado, con los colores "{colors}".
 Modello "{name}" applicato, con i colori "{colors}".
 Vorlage „{name}“ angewendet, mit den Farben „{colors}“.
+Style « {name} » appliqué, avec les couleurs « {colors} ».
 
 Cores "{name}" aplicadas ao tema global.
 "{name}" colors applied to the global theme.
 Colores "{name}" aplicados al tema global.
 Colori "{name}" applicati al tema globale.
 Farben „{name}“ auf das globale Design angewendet.
+Couleurs « {name} » appliquées au thème global.
 
 Modelos
 Styles
 Modelos
 Modelli
 Vorlagen
+Styles
 
 Troca só as cores, sem mexer no modelo. Depois, se quiser, ajuste cada cor abaixo.
 Changes only the colors, without touching the style. Then, if you like, adjust each color below.
 Cambia solo los colores, sin tocar el modelo. Después, si quiere, ajuste cada color abajo.
 Cambia solo i colori, senza toccare il modello. Poi, se vuoi, regola ogni colore qui sotto.
 Ändert nur die Farben, ohne die Vorlage zu verändern. Danach können Sie jede Farbe unten anpassen.
+Change seulement les couleurs, sans toucher au style. Ensuite, si vous le souhaitez, ajustez chaque couleur ci-dessous.
 
 Personalizar as cores
 Customize the colors
 Personalizar los colores
 Personalizza i colori
 Farben anpassen
+Personnaliser les couleurs
 
 Escolha um modelo e todos os elementos já ficam prontos, com as cores que mais combinam. Se preferir outras cores, troque logo abaixo.
 Pick a style and every element is ready, with the colors that suit it best. If you prefer other colors, change them right below.
 Elija un modelo y todos los elementos quedan listos, con los colores que mejor combinan. Si prefiere otros colores, cámbielos justo abajo.
 Scegli un modello e tutti gli elementi sono pronti, con i colori più adatti. Se preferisci altri colori, cambiali qui sotto.
 Wählen Sie eine Vorlage und alle Elemente sind fertig, mit den passendsten Farben. Wenn Sie andere Farben möchten, ändern Sie sie gleich darunter.
+Choisissez un style et tous les éléments sont prêts, avec les couleurs qui lui vont le mieux. Si vous préférez d'autres couleurs, changez-les juste en dessous.
 
 Cada cor pode ser ajustada depois, em "Tema global".
 Each color can be adjusted later, in "Global theme".
 Cada color se puede ajustar después, en "Tema global".
 Ogni colore può essere regolato dopo, in "Tema globale".
 Jede Farbe kann später unter „Globales Design“ angepasst werden.
+Chaque couleur peut être ajustée plus tard, dans « Thème global ».
 
 Divertidas
 Playful
 Divertidas
 Divertenti
 Verspielt
+Ludique
 
 Urbano
 Urban
 Urbano
 Urbano
 Urban
+Urbain
 
 Adesivo
 Sticker
 Pegatina
 Adesivo
 Aufkleber
+Autocollant
 
 Delicado
 Delicate
 Delicado
 Delicato
 Zart
+Délicat
 
 Flores
 Flowers
 Flores
 Fiori
 Blumen
+Fleurs
 
 Estrelas
 Stars
 Estrellas
 Stelle
 Sterne
+Étoiles
 
 Faísca
 Spark
 Chispa
 Scintilla
 Funke
+Étincelle
 
 Notas musicais
 Musical notes
 Notas musicales
 Note musicali
 Musiknoten
+Notes de musique
 
 Barras de som
 Sound bars
 Barras de sonido
 Barre del suono
 Klangbalken
+Barres de son
 
 Natal: estrela de Belém
 Christmas: star of Bethlehem
 Navidad: estrella de Belén
 Natale: stella di Betlemme
 Weihnachten: Stern von Bethlehem
+Noël : étoile de Bethléem
 
 Natal: manjedoura e estrela
 Christmas: manger and star
 Navidad: pesebre y estrella
 Natale: mangiatoia e stella
 Weihnachten: Krippe und Stern
+Noël : crèche et étoile
 
 Páscoa: lírios e cruz
 Easter: lilies and cross
 Pascua: lirios y cruz
 Pasqua: gigli e croce
 Ostern: Lilien und Kreuz
+Pâques : lys et croix
 
 Páscoa: túmulo vazio
 Easter: empty tomb
 Pascua: sepulcro vacío
 Pasqua: sepolcro vuoto
 Ostern: leeres Grab
+Pâques : tombeau vide
 
 Modelos temáticos
 Themed styles
 Modelos temáticos
 Modelli a tema
 Themenvorlagen
+Styles thématiques
 
 Para ministérios e datas especiais: jovens, crianças, mulheres, coral, banda, Natal e Páscoa. O desenho pode ser trocado em "Fonte e forma".
 For ministries and special dates: youth, children, women, choir, band, Christmas and Easter. The drawing can be changed in "Font and shape".
 Para ministerios y fechas especiales: jóvenes, niños, mujeres, coro, banda, Navidad y Pascua. El dibujo se puede cambiar en "Fuente y forma".
 Per ministeri e date speciali: giovani, bambini, donne, coro, band, Natale e Pasqua. Il disegno si può cambiare in "Carattere e forma".
 Für Dienste und besondere Anlässe: Jugend, Kinder, Frauen, Chor, Band, Weihnachten und Ostern. Die Zeichnung lässt sich unter „Schrift und Form“ ändern.
+Pour les ministères et les dates spéciales : jeunesse, enfants, femmes, chorale, groupe, Noël et Pâques. Le dessin peut être changé dans « Police et forme ».
 
 Desenho dos modelos temáticos
 Drawing of the themed styles
 Dibujo de los modelos temáticos
 Disegno dei modelli a tema
 Zeichnung der Themenvorlagen
+Dessin des styles thématiques
 
 O do próprio modelo
 The style's own
 El del propio modelo
 Quello del modello
 Die der Vorlage
+Celui du style
 
 Sem desenho
 No drawing
 Sin dibujo
 Nessun disegno
 Ohne Zeichnung
+Sans dessin
 
 Aparece nos modelos Urbano, Adesivo e Delicado dos elementos.
 Shown by the Urban, Sticker and Delicate styles of the elements.
 Aparece en los modelos Urbano, Pegatina y Delicado de los elementos.
 Compare nei modelli Urbano, Adesivo e Delicato degli elementi.
 Erscheint bei den Vorlagen Urban, Aufkleber und Zart der Elemente.
+Affiché par les styles Urbain, Autocollant et Délicat des éléments.
 
 Para ministérios e datas especiais.
 For ministries and special dates.
 Para ministerios y fechas especiales.
 Per ministeri e date speciali.
 Für Dienste und besondere Anlässe.
+Pour les ministères et les dates spéciales.
 
 Púrpura e ouro
 Purple and gold
 Púrpura y oro
 Porpora e oro
 Purpur und Gold
+Violet et or
 
 Palco
 Stage
 Escenario
 Palco
 Bühne
+Scène
 
 Natal
 Christmas
 Navidad
 Natale
 Weihnachten
+Noël
 
 Natal colorido
 Colorful Christmas
 Navidad colorida
 Natale colorato
 Buntes Weihnachten
+Noël coloré
 
 Páscoa
 Easter
 Pascua
 Pasqua
 Ostern
+Pâques
 
 Páscoa colorida
 Colorful Easter
 Pascua colorida
 Pasqua colorata
 Buntes Ostern
+Pâques coloré
 
 Coral
 Choir
 Coro
 Coro
 Chor
+Chorale
 
 Placas suaves com moldura fina, pauta e notas musicais: para o coral
 Soft plaques with a fine frame, a staff and musical notes: for the choir
 Placas suaves con marco fino, pentagrama y notas musicales: para el coro
 Targhe delicate con cornice sottile, pentagramma e note musicali: per il coro
 Sanfte Tafeln mit feinem Rahmen, Notenlinien und Noten: für den Chor
+Plaques douces avec un fin cadre, une portée et des notes de musique : pour la chorale
 
 Banda
 Band
 Banda
 Band
 Band
+Groupe
 
 Blocos escuros com corte inclinado e barras de som: para o louvor e a banda
 Dark blocks with a slanted cut and sound bars: for worship and the band
 Bloques oscuros con corte inclinado y barras de sonido: para la alabanza y la banda
 Blocchi scuri con taglio inclinato e barre del suono: per la lode e la band
 Dunkle Blöcke mit schrägem Schnitt und Klangbalken: für Lobpreis und Band
+Blocs sombres à coupe inclinée et barres de son : pour la louange et le groupe
 
 Verde-escuro e dourado, com a estrela de Belém e a manjedoura: sóbrio, para os cultos de Natal
 Dark green and gold, with the star of Bethlehem and the manger: sober, for the Christmas services
 Verde oscuro y dorado, con la estrella de Belén y el pesebre: sobrio, para los cultos de Navidad
 Verde scuro e oro, con la stella di Betlemme e la mangiatoia: sobrio, per i culti di Natale
 Dunkelgrün und Gold, mit dem Stern von Bethlehem und der Krippe: schlicht, für die Weihnachtsgottesdienste
+Vert foncé et or, avec l'étoile de Bethléem et la crèche : sobre, pour les cultes de Noël
 
 Natal Kids
 Christmas Kids
 Navidad Niños
 Natale Bambini
 Weihnachten Kinder
+Noël Enfants
 
 Adesivos em vermelho e verde, com a manjedoura e a estrela: para o Natal das crianças
 Stickers in red and green, with the manger and the star: for the children's Christmas
 Pegatinas en rojo y verde, con el pesebre y la estrella: para la Navidad de los niños
 Adesivi in rosso e verde, con la mangiatoia e la stella: per il Natale dei bambini
 Aufkleber in Rot und Grün, mit Krippe und Stern: für das Weihnachtsfest der Kinder
+Autocollants rouges et verts, avec la crèche et l'étoile : pour le Noël des enfants
 
 Branco e lilás, com lírios e a cruz vazia: sóbrio, para os cultos de Páscoa
 White and lilac, with lilies and the empty cross: sober, for the Easter services
 Blanco y lila, con lirios y la cruz vacía: sobrio, para los cultos de Pascua
 Bianco e lilla, con gigli e la croce vuota: sobrio, per i culti di Pasqua
 Weiß und Flieder, mit Lilien und dem leeren Kreuz: schlicht, für die Ostergottesdienste
+Blanc et lilas, avec des lys et la croix vide : sobre, pour les cultes de Pâques
 
 Páscoa Kids
 Easter Kids
 Pascua Niños
 Pasqua Bambini
 Ostern Kinder
+Pâques Enfants
 
 Adesivos em tons alegres, com o túmulo vazio e a pedra removida: para a Páscoa das crianças
 Stickers in cheerful colors, with the empty tomb and the stone rolled away: for the children's Easter
 Pegatinas en tonos alegres, con el sepulcro vacío y la piedra removida: para la Pascua de los niños
 Adesivi in toni allegri, con il sepolcro vuoto e la pietra rotolata via: per la Pasqua dei bambini
 Aufkleber in fröhlichen Farben, mit dem leeren Grab und dem weggerollten Stein: für das Osterfest der Kinder
+Autocollants aux couleurs joyeuses, avec le tombeau vide et la pierre roulée : pour les Pâques des enfants
 
 Natal no Egito
 Christmas in Egypt
 Navidad en Egipto
 Natale in Egitto
 Weihnachten in Ägypten
+Noël en Égypte
 
 Natal no Egito: sol e pirâmides
 Christmas in Egypt: sun and pyramids
 Navidad en Egipto: sol y pirámides
 Natale in Egitto: sole e piramidi
 Weihnachten in Ägypten: Sonne und Pyramiden
+Noël en Égypte : soleil et pyramides
 
 Deserto
 Desert
 Desierto
 Deserto
 Wüste
+Désert
 
 Noite no deserto
 Desert night
 Noche en el desierto
 Notte nel deserto
 Wüstennacht
+Nuit dans le désert
 
 Tons de areia e marrom com o logo da cantata: o sol, as pirâmides e o letreiro
 Sand and brown tones with the logo of the cantata: the sun, the pyramids and the lettering
 Tonos de arena y marrón con el logo de la cantata: el sol, las pirámides y el letrero
 Toni di sabbia e marrone con il logo della cantata: il sole, le piramidi e la scritta
 Sand- und Brauntöne mit dem Logo der Kantate: Sonne, Pyramiden und Schriftzug
+Tons de sable et de brun avec le logo de la cantate : le soleil, les pyramides et le lettrage
 
 Dia da semana
 Day of the week
 Día de la semana
 Giorno della settimana
 Wochentag
+Jour de la semaine
 
 Como a data aparece
 How the date is shown
 Cómo aparece la fecha
 Come appare la data
 So erscheint das Datum
+Comment la date est affichée
 
 Curta
 Short
 Corta
 Breve
 Kurz
+Courte
 
 Por extenso
 In full
 Completa
 Per esteso
 Ausgeschrieben
+En toutes lettres
 
 Em números
 In numbers
 En números
 In numeri
 In Zahlen
+En chiffres
 
 Com o horário ligado, a data fica embaixo dele; sozinha, fica no lugar dele.
 With the time on, the date goes under it; by itself, it takes its place.
 Con la hora activada, la fecha queda debajo; sola, ocupa su lugar.
 Con l’orario attivo, la data sta sotto; da sola, ne prende il posto.
 Bei eingeschalteter Uhrzeit steht das Datum darunter; allein nimmt es deren Platz ein.
+Avec l'heure activée, la date se place en dessous ; seule, elle prend sa place.
 
 Data
 Date
 Fecha
 Data
 Datum
+Date
 
 O Windows não deixou abrir o instalador. Baixe a nova versão pelo botão ao lado.
 Windows did not let the installer open. Download the new version with the button beside it.
 Windows no dejó abrir el instalador. Descargue la nueva versión con el botón de al lado.
 Windows non ha lasciato aprire l’installer. Scarica la nuova versione con il pulsante accanto.
 Windows hat das Installationsprogramm nicht öffnen lassen. Laden Sie die neue Version über die Schaltfläche daneben herunter.
+Windows n'a pas laissé l'installateur s'ouvrir. Téléchargez la nouvelle version avec le bouton à côté.
 
 Baixar o instalador
 Download the installer
 Descargar el instalador
 Scarica l’installer
 Installationsprogramm herunterladen
+Télécharger l'installateur
 
 O Windows deste computador não deixou o programa abrir o instalador sozinho (é comum em computadores de empresa). Baixe o instalador e abra-o você mesmo: as configurações são mantidas.
 Windows on this computer did not let the program open the installer by itself (common on company computers). Download the installer and open it yourself: the settings are kept.
 El Windows de este equipo no dejó que el programa abriera el instalador por sí solo (es común en equipos de empresa). Descargue el instalador y ábralo usted mismo: la configuración se mantiene.
 Windows su questo computer non ha lasciato che il programma aprisse l’installer da solo (è comune sui computer aziendali). Scarica l’installer e aprilo tu stesso: le impostazioni vengono mantenute.
 Windows hat auf diesem Computer nicht zugelassen, dass das Programm das Installationsprogramm selbst öffnet (auf Firmencomputern üblich). Laden Sie es herunter und öffnen Sie es selbst: Die Einstellungen bleiben erhalten.
+Windows sur cet ordinateur n'a pas laissé le programme ouvrir l'installateur tout seul (fréquent sur les ordinateurs d'entreprise). Téléchargez l'installateur et ouvrez-le vous-même : les réglages sont conservés.
 
 Culto padrão
 Regular service
 Culto habitual
 Culto abituale
 Normaler Gottesdienst
+Culte habituel
 
 Perfil
 Profile
 Perfil
 Profilo
+Profil
 Profil
 
 Perfil: troca de uma vez tudo o que é de uma igreja ou de um evento (nome, logo, aparência, nomes e textos). Crie e ajuste os perfis nas configurações.
@@ -597,383 +696,447 @@ Profile: changes at once everything that belongs to a church or an event (name, 
 Perfil: cambia de una vez todo lo que es de una iglesia o de un evento (nombre, logo, apariencia, nombres y textos). Cree y ajuste los perfiles en los ajustes.
 Profilo: cambia in una volta tutto ciò che appartiene a una chiesa o a un evento (nome, logo, aspetto, nomi e testi). Crea e regola i profili nelle impostazioni.
 Profil: wechselt auf einmal alles, was zu einer Gemeinde oder Veranstaltung gehört (Name, Logo, Aussehen, Namen und Texte). Profile legen Sie in den Einstellungen an.
+Profil : change d'un coup tout ce qui appartient à une église ou à un événement (nom, logo, apparence, noms et textes). Créez et réglez les profils dans les réglages.
 
 Perfil de culto: troca de uma vez o modelo, as cores, as fontes e o logo
 Service profile: changes the style, the colors, the fonts and the logo at once
 Perfil de culto: cambia de una vez el modelo, los colores, las fuentes y el logo
 Profilo del culto: cambia in una volta il modello, i colori, i caratteri e il logo
 Gottesdienst-Profil: wechselt Vorlage, Farben, Schriften und Logo auf einmal
+Profil de culte : change d'un coup le style, les couleurs, les polices et le logo
 
 Comece pelo modelo: ele define o formato, a fonte e a animação de todos os elementos e já traz as cores que mais combinam. As cores que a igreja já escolheu continuam ao trocar de modelo. As figuras mostram cada modelo como ele vai ficar, com o nome e o logo da igreja; a animação de entrada aparece na prévia grande.
 Start with the style: it sets the shape, the font and the animation of every element and already brings the colors that suit it best. Colors the church has already chosen stay when the style changes. The pictures show each style as it will look, with the church's name and logo; the entrance animation is shown in the big preview.
 Empiece por el modelo: define la forma, la fuente y la animación de todos los elementos y ya trae los colores que mejor combinan. Los colores que la iglesia ya eligió se mantienen al cambiar de modelo. Las figuras muestran cada modelo tal como quedará, con el nombre y el logo de la iglesia; la animación de entrada aparece en la vista previa grande.
 Inizia dal modello: definisce la forma, il carattere e l’animazione di tutti gli elementi e porta già i colori più adatti. I colori che la chiesa ha già scelto restano quando si cambia modello. Le figure mostrano ogni modello come apparirà, con il nome e il logo della chiesa; l’animazione d’entrata appare nell’anteprima grande.
 Beginnen Sie mit der Vorlage: Sie bestimmt Form, Schrift und Animation aller Elemente und bringt die passendsten Farben gleich mit. Farben, die die Gemeinde schon gewählt hat, bleiben beim Wechsel der Vorlage erhalten. Die Bilder zeigen jede Vorlage so, wie sie aussehen wird, mit Namen und Logo der Gemeinde; die Einstiegsanimation zeigt die große Vorschau.
+Commencez par le style : il définit la forme, la police et l'animation de tous les éléments et apporte déjà les couleurs qui lui vont le mieux. Les couleurs que l'église a déjà choisies restent quand le style change. Les images montrent chaque style tel qu'il sera, avec le nom et le logo de l'église ; l'animation d'entrée est montrée dans le grand aperçu.
 
 Trocar de perfil de culto (pelo nome)
 Change the service profile (by name)
 Cambiar de perfil de culto (por el nombre)
 Cambia profilo del culto (per nome)
 Gottesdienst-Profil wechseln (nach Name)
+Changer de profil de culte (par nom)
 
 Nome do novo perfil (ex.: Culto de mulheres, Natal)
 Name of the new profile (e.g. Women's service, Christmas)
 Nombre del nuevo perfil (p. ej.: Culto de mujeres, Navidad)
 Nome del nuovo profilo (es.: Culto delle donne, Natale)
 Name des neuen Profils (z. B. Frauengottesdienst, Weihnachten)
+Nom du nouveau profil (ex. : Culte des femmes, Noël)
 
 Perfil "{name}" criado como cópia do atual.
 Profile "{name}" created as a copy of the current one.
 Perfil "{name}" creado como copia del actual.
 Profilo "{name}" creato come copia di quello attuale.
 Profil „{name}“ als Kopie des aktuellen angelegt.
+Profil « {name} » créé comme copie de l'actuel.
 
 Perfis de culto
 Service profiles
 Perfiles de culto
 Profili del culto
 Gottesdienst-Profile
+Profils de culte
 
 Cada perfil guarda uma aparência completa: modelo, cores, fontes, logo, posições e o que o selo mostra. Troque de perfil aqui, no alto desta página ou no painel do OBS. Os nomes, avisos, agenda e contribuições são os mesmos em todos.
 Each profile keeps a complete look: style, colors, fonts, logo, positions and what the badge shows. Change the profile here, at the top of this page or in the OBS dock. Names, notices, schedule and giving are the same in all of them.
 Cada perfil guarda una apariencia completa: modelo, colores, fuentes, logo, posiciones y lo que muestra el sello. Cambie de perfil aquí, en la parte superior de esta página o en el panel de OBS. Los nombres, avisos, agenda y contribuciones son los mismos en todos.
 Ogni profilo conserva un aspetto completo: modello, colori, caratteri, logo, posizioni e ciò che mostra il sigillo. Cambia profilo qui, in alto in questa pagina o nel pannello di OBS. Nomi, avvisi, agenda e contributi sono gli stessi in tutti.
 Jedes Profil bewahrt ein vollständiges Aussehen: Vorlage, Farben, Schriften, Logo, Positionen und was das Eck-Emblem zeigt. Wechseln Sie das Profil hier, oben auf dieser Seite oder im OBS-Dock. Namen, Hinweise, Programm und Spenden sind in allen gleich.
+Chaque profil garde une apparence complète : style, couleurs, polices, logo, positions et ce que montre le badge. Changez de profil ici, en haut de cette page ou dans le dock d'OBS. Les noms, les annonces, le programme et les dons sont les mêmes dans tous.
 
 Nome do perfil
 Profile name
 Nombre del perfil
 Nome del profilo
 Profilname
+Nom du profil
 
 Em uso
 In use
 En uso
 In uso
 In Verwendung
+Utilisé
 
 Usar
 Use
 Usar
 Usa
 Verwenden
+Utiliser
 
 Apaga este perfil. Os nomes, avisos e contribuições não são apagados.
 Deletes this profile. Names, notices and giving are not deleted.
 Borra este perfil. Los nombres, avisos y contribuciones no se borran.
 Elimina questo profilo. Nomi, avvisi e contributi non vengono eliminati.
 Löscht dieses Profil. Namen, Hinweise und Spenden werden nicht gelöscht.
+Supprime ce profil. Les noms, les annonces et les dons ne sont pas supprimés.
 
 Apagar o perfil "{name}"?
 Delete the profile "{name}"?
 ¿Borrar el perfil "{name}"?
 Eliminare il profilo "{name}"?
 Profil „{name}“ löschen?
+Supprimer le profil « {name} » ?
 
 Apagar
 Delete
 Borrar
 Elimina
 Löschen
+Supprimer
 
 Cria um perfil como cópia de tudo o que está em uso agora e passa a usá-lo
 Creates a profile as a copy of everything in use now and starts using it
 Crea un perfil como copia de todo lo que está en uso ahora y pasa a usarlo
 Crea un profilo come copia di tutto ciò che è in uso ora e inizia a usarlo
 Legt ein Profil als Kopie von allem aktuell Verwendeten an und verwendet es
+Crée un profil comme copie de tout ce qui est utilisé maintenant et commence à l'utiliser
 
 Salvar como novo perfil
 Save as a new profile
 Guardar como perfil nuevo
 Salva come nuovo profilo
 Als neues Profil speichern
+Enregistrer comme nouveau profil
 
 Para um perfil novo: salve com um nome e depois troque o que for diferente nele (nome da igreja, logo, nomes, cores).
 For a new profile: save it with a name and then change what is different in it (church name, logo, names, colors).
 Para un perfil nuevo: guárdelo con un nombre y después cambie lo que sea distinto en él (nombre de la iglesia, logo, nombres, colores).
 Per un nuovo profilo: salvalo con un nome e poi cambia ciò che è diverso (nome della chiesa, logo, nomi, colori).
 Für ein neues Profil: unter einem Namen speichern und dann ändern, was darin anders ist (Gemeindename, Logo, Namen, Farben).
+Pour un nouveau profil : enregistrez-le avec un nom puis changez ce qui y est différent (nom de l'église, logo, noms, couleurs).
 
 Esse perfil não existe mais.
 That profile no longer exists.
 Ese perfil ya no existe.
 Quel profilo non esiste più.
 Dieses Profil gibt es nicht mehr.
+Ce profil n'existe plus.
 
 Escreva um nome para o perfil.
 Type a name for the profile.
 Escriba un nombre para el perfil.
 Scrivi un nome per il profilo.
 Geben Sie einen Namen für das Profil ein.
+Tapez un nom pour le profil.
 
 O último perfil não pode ser apagado.
 The last profile cannot be deleted.
 El último perfil no se puede borrar.
 L’ultimo profilo non può essere eliminato.
 Das letzte Profil kann nicht gelöscht werden.
+Le dernier profil ne peut pas être supprimé.
 
 Há perfis demais: apague algum antes de criar outro.
 There are too many profiles: delete one before creating another.
 Hay demasiados perfiles: borre alguno antes de crear otro.
 Ci sono troppi profili: eliminane uno prima di crearne un altro.
 Es gibt zu viele Profile: Löschen Sie eines, bevor Sie ein neues anlegen.
+Il y a trop de profils : supprimez-en un avant d'en créer un autre.
 
 Tempo
 Time
 Tiempo
 Tempo
 Zeit
+Temps
 
 sem limite
 no limit
 sin límite
 senza limite
 ohne Limit
+sans limite
 
 Fixar: o que for mostrado nesta aba fica na tela até esconder, mesmo quando o tempo acabar
 Pin: what is shown from this tab stays on screen until hidden, even when the time ends
 Fijar: lo que se muestre en esta pestaña queda en pantalla hasta ocultarlo, aunque el tiempo termine
 Blocca: ciò che viene mostrato da questa scheda resta sullo schermo finché non lo nascondi, anche a tempo scaduto
 Fixieren: Was in diesem Tab gezeigt wird, bleibt bis zum Ausblenden auf dem Bildschirm, auch wenn die Zeit abläuft
+Épingler : ce qui est affiché depuis cet onglet reste à l'écran jusqu'à ce qu'on le masque, même à la fin du temps
 
 Ofertas e Dízimos
 Offerings & Tithes
 Ofrendas y Diezmos
 Offerte e Decime
 Opfer und Zehnten
+Offrandes & Dîmes
 
 Cartão com QR Code: ofertas, dízimos, missões, um link…
 Card with a QR code: offerings, tithes, missions, a link…
 Tarjeta con código QR: ofrendas, diezmos, misiones, un enlace…
 Scheda con codice QR: offerte, decime, missioni, un link…
 Karte mit QR-Code: Opfer, Zehnten, Mission, ein Link…
+Carte avec un QR code : offrandes, dîmes, missions, un lien…
 
 Comentários
 Comments
 Comentarios
 Commenti
 Kommentare
+Commentaires
 
 Um comentário digitado na hora: quem escreveu e o que disse
 A comment typed on the spot: who wrote it and what it says
 Un comentario escrito en el momento: quién lo escribió y qué dijo
 Un commento scritto al momento: chi l’ha scritto e cosa dice
 Ein direkt eingetippter Kommentar: wer ihn schrieb und was er sagt
+Un commentaire tapé sur le moment : qui l'a écrit et ce qu'il dit
 
 Escreva a chave PIX desta oferta.
 Type the PIX key of this offering.
 Escriba la clave PIX de esta ofrenda.
 Scrivi la chiave PIX di questa offerta.
 Geben Sie den PIX-Schlüssel dieser Gabe ein.
+Tapez la clé PIX de cette offrande.
 
 Principal
 Main
 Principal
 Principale
 Haupt
+Principal
 
 QR Code da contribuição principal da igreja: PIX, transferência, link ou imagem (escolha nas configurações)
 QR code of the church's main way of giving: PIX, transfer, link or image (chosen in the settings)
 Código QR de la contribución principal de la iglesia: PIX, transferencia, enlace o imagen (se elige en la configuración)
 Codice QR del contributo principale della chiesa: PIX, bonifico, link o immagine (si sceglie nelle impostazioni)
 QR-Code der Hauptspende der Gemeinde: PIX, Überweisung, Link oder Bild (in den Einstellungen wählbar)
+QR code de la façon principale de donner à l'église : PIX, virement, lien ou image (choisie dans les réglages)
 
 Outra chave PIX
 Another PIX key
 Otra clave PIX
 Un’altra chiave PIX
 Anderer PIX-Schlüssel
+Autre clé PIX
 
 QR Code de PIX com outra chave, para uma oferta específica
 PIX QR code with another key, for a specific offering
 Código QR de PIX con otra clave, para una ofrenda específica
 Codice QR PIX con un’altra chiave, per un’offerta specifica
 PIX-QR-Code mit einem anderen Schlüssel, für eine bestimmte Gabe
+QR code PIX avec une autre clé, pour une offrande spécifique
 
 Chave PIX desta oferta
 PIX key of this offering
 Clave PIX de esta ofrenda
 Chiave PIX di questa offerta
 PIX-Schlüssel dieser Gabe
+Clé PIX de cette offrande
 
 Ofertas salvas
 Saved offerings
 Ofrendas guardadas
 Offerte salvate
 Gespeicherte Gaben
+Offrandes enregistrées
 
 Contribuição principal
 Main way of giving
 Contribución principal
 Contributo principale
 Hauptspende
+Façon principale de donner
 
 Salve aqui cada oferta: dízimos, missões, uma campanha, um link…
 Save each offering here: tithes, missions, a campaign, a link…
 Guarde aquí cada ofrenda: diezmos, misiones, una campaña, un enlace…
 Salva qui ogni offerta: decime, missioni, una campagna, un link…
 Speichern Sie hier jede Gabe: Zehnten, Mission, eine Aktion, einen Link…
+Enregistrez ici chaque offrande : dîmes, missions, une campagne, un lien…
 
 Quem escreveu (nome ou @usuário)
 Who wrote it (name or @user)
 Quién lo escribió (nombre o @usuario)
 Chi l’ha scritto (nome o @utente)
 Wer es schrieb (Name oder @Benutzer)
+Qui l'a écrit (nom ou @utilisateur)
 
 O comentário
 The comment
 El comentario
 Il commento
 Der Kommentar
+Le commentaire
 
 Mostra na tela o comentário escrito acima (Enter)
 Shows the comment written above on screen (Enter)
 Muestra en pantalla el comentario escrito arriba (Enter)
 Mostra sullo schermo il commento scritto sopra (Invio)
 Zeigt den oben geschriebenen Kommentar auf dem Bildschirm (Enter)
+Affiche à l'écran le commentaire écrit ci-dessus (Entrée)
 
 Guarda este comentário na lista para mostrar depois
 Keeps this comment in the list to show later
 Guarda este comentario en la lista para mostrarlo después
 Conserva questo commento nell’elenco per mostrarlo dopo
 Legt diesen Kommentar in die Liste, um ihn später zu zeigen
+Garde ce commentaire dans la liste pour l'afficher plus tard
 
 Comentários salvos
 Saved comments
 Comentarios guardados
 Commenti salvati
 Gespeicherte Kommentare
+Commentaires enregistrés
 
 Clique para mostrar este comentário
 Click to show this comment
 Haga clic para mostrar este comentario
 Clicca per mostrare questo commento
 Klicken, um diesen Kommentar zu zeigen
+Cliquez pour afficher ce commentaire
 
 Escreva o comentário acima e mostre na hora, ou salve para depois.
 Type the comment above and show it at once, or save it for later.
 Escriba el comentario arriba y muéstrelo al momento, o guárdelo para después.
 Scrivi il commento qui sopra e mostralo subito, oppure salvalo per dopo.
 Schreiben Sie den Kommentar oben und zeigen Sie ihn sofort, oder speichern Sie ihn für später.
+Tapez le commentaire ci-dessus et affichez-le tout de suite, ou enregistrez-le pour plus tard.
 
 Balão
 Speech balloon
 Globo
 Fumetto
 Sprechblase
+Bulle de dialogue
 
 Cartão com QR Code: ofertas, dízimos, missões, uma campanha ou um link.
 Card with a QR code: offerings, tithes, missions, a campaign or a link.
 Tarjeta con código QR: ofrendas, diezmos, misiones, una campaña o un enlace.
 Scheda con codice QR: offerte, decime, missioni, una campagna o un link.
 Karte mit QR-Code: Opfer, Zehnten, Mission, eine Aktion oder ein Link.
+Carte avec un QR code : offrandes, dîmes, missions, une campagne ou un lien.
 
 Um comentário digitado na hora, com o nome de quem escreveu.
 A comment typed on the spot, with the name of who wrote it.
 Un comentario escrito en el momento, con el nombre de quien lo escribió.
 Un commento scritto al momento, con il nome di chi l’ha scritto.
 Ein direkt eingetippter Kommentar, mit dem Namen des Verfassers.
+Un commentaire tapé sur le moment, avec le nom de qui l'a écrit.
 
 Contribuição principal da igreja
 The church's main way of giving
 Contribución principal de la iglesia
 Contributo principale della chiesa
 Hauptspende der Gemeinde
+La façon principale de donner à l'église
 
 Outra chave PIX (uma oferta específica)
 Another PIX key (a specific offering)
 Otra clave PIX (una ofrenda específica)
 Un’altra chiave PIX (un’offerta specifica)
 Anderer PIX-Schlüssel (eine bestimmte Gabe)
+Autre clé PIX (une offrande spécifique)
 
 Cada oferta tem o seu título e o seu QR Code: dízimos e ofertas, missões, uma campanha, uma inscrição. No painel do OBS, na aba "Ofertas e Dízimos", um clique mostra a que você escolher.
 Each offering has its own title and QR code: tithes and offerings, missions, a campaign, a sign-up. In the OBS dock, on the "Offerings & Tithes" tab, one click shows the one you choose.
 Cada ofrenda tiene su título y su código QR: diezmos y ofrendas, misiones, una campaña, una inscripción. En el panel de OBS, en la pestaña "Ofrendas y Diezmos", un clic muestra la que elija.
 Ogni offerta ha il suo titolo e il suo codice QR: decime e offerte, missioni, una campagna, un’iscrizione. Nel pannello di OBS, nella scheda "Offerte e Decime", un clic mostra quella che scegli.
 Jede Gabe hat ihren Titel und ihren QR-Code: Zehnten und Opfer, Mission, eine Aktion, eine Anmeldung. Im OBS-Dock zeigt im Tab „Opfer und Zehnten“ ein Klick die gewählte.
+Chaque offrande a son propre titre et son propre QR code : dîmes et offrandes, missions, une campagne, une inscription. Dans le dock d'OBS, dans l'onglet « Offrandes & Dîmes », un clic affiche celle que vous choisissez.
 
 Nova oferta
 New offering
 Nueva ofrenda
 Nuova offerta
 Neue Gabe
+Nouvelle offrande
 
 Título (ex.: Missões)
 Title (e.g. Missions)
 Título (p. ej.: Misiones)
 Titolo (es.: Missioni)
 Titel (z. B. Mission)
+Titre (ex. : Missions)
 
 De onde vem o QR Code desta oferta
 Where the QR code of this offering comes from
 De dónde viene el código QR de esta ofrenda
 Da dove viene il codice QR di questa offerta
 Woher der QR-Code dieser Gabe kommt
+D'où vient le QR code de cette offrande
 
 Comentário
 Comment
 Comentario
 Commento
 Kommentar
+Commentaire
 
 O comentário é escrito no painel do OBS, na aba "Comentários": o nome de quem escreveu e o que disse. Ele sai sozinho depois do tempo escolhido no painel, a não ser que esteja fixado. Aqui, enquanto nada foi escrito, a prévia mostra um exemplo.
 The comment is typed in the OBS dock, on the "Comments" tab: the name of who wrote it and what it says. It leaves by itself after the time chosen in the dock, unless it is pinned. Here, while nothing has been typed, the preview shows an example.
 El comentario se escribe en el panel de OBS, en la pestaña "Comentarios": el nombre de quien lo escribió y lo que dijo. Sale solo después del tiempo elegido en el panel, a menos que esté fijado. Aquí, mientras no se haya escrito nada, la vista previa muestra un ejemplo.
 Il commento si scrive nel pannello di OBS, nella scheda "Commenti": il nome di chi l’ha scritto e cosa dice. Esce da solo dopo il tempo scelto nel pannello, a meno che non sia bloccato. Qui, finché non è stato scritto nulla, l’anteprima mostra un esempio.
 Der Kommentar wird im OBS-Dock im Tab „Kommentare“ eingetippt: der Name des Verfassers und der Text. Er verschwindet von selbst nach der im Dock gewählten Zeit, außer er ist fixiert. Solange nichts eingetippt wurde, zeigt die Vorschau hier ein Beispiel.
+Le commentaire se tape dans le dock d'OBS, dans l'onglet « Commentaires » : le nom de qui l'a écrit et ce qu'il dit. Il part de lui-même après le temps choisi dans le dock, sauf s'il est épinglé. Ici, tant que rien n'a été tapé, l'aperçu montre un exemple.
 
 Mostrar o balão ao lado do texto
 Show the balloon beside the text
 Mostrar el globo al lado del texto
 Mostra il fumetto accanto al testo
 Sprechblase neben dem Text zeigen
+Afficher la bulle à côté du texte
 
 Comentário (o último escrito)
 Comment (the last one typed)
 Comentario (el último escrito)
 Commento (l’ultimo scritto)
 Kommentar (der zuletzt eingetippte)
+Commentaire (le dernier tapé)
 
 Escreva o comentário antes de mostrar.
 Type the comment before showing it.
 Escriba el comentario antes de mostrarlo.
 Scrivi il commento prima di mostrarlo.
 Schreiben Sie den Kommentar, bevor Sie ihn zeigen.
+Tapez le commentaire avant de l'afficher.
 
 Modelo "{name}" aplicado. As cores escolhidas foram mantidas.
 Style "{name}" applied. The chosen colors were kept.
 Modelo "{name}" aplicado. Se mantuvieron los colores elegidos.
 Modello "{name}" applicato. I colori scelti sono stati mantenuti.
 Vorlage „{name}“ angewendet. Die gewählten Farben wurden beibehalten.
+Style « {name} » appliqué. Les couleurs choisies ont été conservées.
 
 Ao trocar de modelo, as cores escolhidas e os elementos com aparência própria continuam como estão.
 When the style changes, the chosen colors and the elements with their own look stay as they are.
 Al cambiar de modelo, los colores elegidos y los elementos con apariencia propia siguen como están.
 Quando si cambia modello, i colori scelti e gli elementi con aspetto proprio restano come sono.
 Beim Wechsel der Vorlage bleiben die gewählten Farben und die Elemente mit eigenem Aussehen, wie sie sind.
+Quand le style change, les couleurs choisies et les éléments à l'apparence propre restent tels quels.
 
 Ao trocar de modelo, as cores escolhidas continuam como estão.
 When the style changes, the chosen colors stay as they are.
 Al cambiar de modelo, los colores elegidos siguen como están.
 Quando si cambia modello, i colori scelti restano come sono.
 Beim Wechsel der Vorlage bleiben die gewählten Farben, wie sie sind.
+Quand le style change, les couleurs choisies restent telles quelles.
 
 Usar as cores do modelo ({colors})
 Use the style's colors ({colors})
 Usar los colores del modelo ({colors})
 Usa i colori del modello ({colors})
 Farben der Vorlage verwenden ({colors})
+Utiliser les couleurs du style ({colors})
 
 Enquanto ele estiver fixo, os recados da lista não se revezam.
 While it is fixed, the messages of the list do not take turns.
 Mientras esté fijo, los avisos de la lista no se alternan.
 Finché resta fisso, i messaggi dell’elenco non si alternano.
 Solange er fixiert ist, wechseln die Hinweise der Liste nicht.
+Tant qu'il est fixé, les messages de la liste n'alternent pas.
 
 Perfil 1
 Profile 1
 Perfil 1
 Profilo 1
+Profil 1
 Profil 1
 
 Perfil {n}
@@ -981,417 +1144,487 @@ Profile {n}
 Perfil {n}
 Profilo {n}
 Profil {n}
+Profil {n}
 
 Perfil: troca de uma vez tudo o que é de uma igreja ou de um evento (nome, logo, aparência, nomes e textos). Aqui também se cria, renomeia e exclui.
 Profile: changes at once everything that belongs to a church or an event (name, logo, look, names and texts). This is also where profiles are created, renamed and deleted.
 Perfil: cambia de una vez todo lo que es de una iglesia o de un evento (nombre, logo, apariencia, nombres y textos). Aquí también se crean, renombran y eliminan.
 Profilo: cambia in una volta tutto ciò che appartiene a una chiesa o a un evento (nome, logo, aspetto, nomi e testi). Qui si creano, rinominano ed eliminano anche i profili.
 Profil: wechselt auf einmal alles, was zu einer Gemeinde oder Veranstaltung gehört (Name, Logo, Aussehen, Namen und Texte). Hier werden Profile auch angelegt, umbenannt und gelöscht.
+Profil : change d'un coup tout ce qui appartient à une église ou à un événement (nom, logo, apparence, noms et textes). C'est aussi ici que les profils sont créés, renommés et supprimés.
 
 Perfil em uso
 Profile in use
 Perfil en uso
 Profilo in uso
 Profil in Verwendung
+Profil utilisé
 
 Usar este perfil
 Use this profile
 Usar este perfil
 Usa questo profilo
 Dieses Profil verwenden
+Utiliser ce profil
 
 Renomear
 Rename
 Renombrar
 Rinomina
 Umbenennen
+Renommer
 
 Excluir
 Delete
 Eliminar
 Elimina
 Löschen
+Supprimer
 
 O último perfil não pode ser excluído
 The last profile cannot be deleted
 El último perfil no se puede eliminar
 L’ultimo profilo non può essere eliminato
 Das letzte Profil kann nicht gelöscht werden
+Le dernier profil ne peut pas être supprimé
 
 Excluir este perfil, com os nomes, textos e contribuições que ele guarda.
 Deletes this profile, with the names, texts and giving it holds.
 Elimina este perfil, con los nombres, textos y contribuciones que guarda.
 Elimina questo profilo, con i nomi, i testi e i contributi che contiene.
 Löscht dieses Profil samt seinen Namen, Texten und Spendenangaben.
+Supprime ce profil, avec les noms, les textes et les dons qu'il contient.
 
 Excluir o perfil "{name}"? Os nomes e textos dele também são apagados.
 Delete the profile "{name}"? Its names and texts are deleted too.
 ¿Eliminar el perfil "{name}"? Sus nombres y textos también se borran.
 Eliminare il profilo "{name}"? Anche i suoi nomi e testi vengono eliminati.
 Profil „{name}“ löschen? Seine Namen und Texte werden ebenfalls gelöscht.
+Supprimer le profil « {name} » ? Ses noms et ses textes sont supprimés aussi.
 
 Novo perfil
 New profile
 Nuevo perfil
 Nuovo profilo
 Neues Profil
+Nouveau profil
 
 Cada perfil guarda tudo separado: nome da igreja, logo, aparência, nomes, ofertas e textos.
 Each profile keeps everything apart: church name, logo, look, names, offerings and texts.
 Cada perfil guarda todo por separado: nombre de la iglesia, logo, apariencia, nombres, ofrendas y textos.
 Ogni profilo conserva tutto separatamente: nome della chiesa, logo, aspetto, nomi, offerte e testi.
 Jedes Profil hält alles getrennt: Gemeindename, Logo, Aussehen, Namen, Spenden und Texte.
+Chaque profil garde tout à part : nom de l'église, logo, apparence, noms, offrandes et textes.
 
 Perfil criado como cópia do atual. Dê um nome a ele.
 Profile created as a copy of the current one. Give it a name.
 Perfil creado como copia del actual. Póngale un nombre.
 Profilo creato come copia di quello attuale. Dagli un nome.
 Profil als Kopie des aktuellen angelegt. Geben Sie ihm einen Namen.
+Profil créé comme copie de l'actuel. Donnez-lui un nom.
 
 Cada perfil é um conjunto completo e separado: nome da igreja, logo, modelo, cores, nomes, ofertas, avisos, agenda, redes, contribuição e roteiro. Um perfil novo nasce como cópia do que está em uso. Troque, crie, renomeie e exclua perfis no seletor do alto desta página; a troca também está no painel do OBS. O idioma e os modelos próprios valem para todos.
 Each profile is a complete, separate set: church name, logo, style, colors, names, offerings, notices, schedule, networks, giving and rundown. A new profile starts as a copy of what is in use. Change, create, rename and delete profiles in the selector at the top of this page; changing is also in the OBS panel. The language and the custom styles are the same for all.
 Cada perfil es un conjunto completo y separado: nombre de la iglesia, logo, modelo, colores, nombres, ofrendas, avisos, agenda, redes, contribución y guion. Un perfil nuevo nace como copia de lo que está en uso. Cambie, cree, renombre y elimine perfiles en el selector de la parte superior de esta página; el cambio también está en el panel de OBS. El idioma y los modelos propios valen para todos.
 Ogni profilo è un insieme completo e separato: nome della chiesa, logo, modello, colori, nomi, offerte, avvisi, agenda, social, contributi e scaletta. Un nuovo profilo nasce come copia di ciò che è in uso. Cambia, crea, rinomina ed elimina i profili nel selettore in alto in questa pagina; il cambio è anche nel pannello di OBS. La lingua e i modelli personali valgono per tutti.
 Jedes Profil ist ein vollständiger, eigener Satz: Gemeindename, Logo, Vorlage, Farben, Namen, Spenden, Hinweise, Termine, Netzwerke, Spendenweg und Ablauf. Ein neues Profil beginnt als Kopie des Verwendeten. Profile wechseln, anlegen, umbenennen und löschen Sie in der Auswahl oben auf dieser Seite; der Wechsel ist auch im OBS-Panel möglich. Sprache und eigene Vorlagen gelten für alle.
+Chaque profil est un ensemble complet et séparé : nom de l'église, logo, style, couleurs, noms, offrandes, annonces, programme, réseaux, dons et déroulé. Un nouveau profil commence comme copie de celui qui est utilisé. Changez, créez, renommez et supprimez les profils dans le sélecteur en haut de cette page ; le changement se fait aussi dans le panneau d'OBS. La langue et les styles personnalisés sont les mêmes pour tous.
 
 Sobre
 About
 Acerca de
 Informazioni
 Über
+À propos
 
 Quem faz o Church Lower Thirds e onde encontrar o Culto em Off.
 Who makes Church Lower Thirds and where to find Culto em Off.
 Quién hace Church Lower Thirds y dónde encontrar Culto em Off.
 Chi realizza Church Lower Thirds e dove trovare Culto em Off.
 Wer Church Lower Thirds macht und wo Culto em Off zu finden ist.
+Qui fait Church Lower Thirds et où trouver Culto em Off.
 
 Projeto criado por Jonas Silva, criador do Culto em Off: um projeto voltado a compartilhar conhecimento, ferramentas e soluções para áudio, vídeo, transmissão e tecnologia em igrejas.
 A project created by Jonas Silva, creator of Culto em Off: a project focused on sharing knowledge, tools and solutions for audio, video, streaming and church technology.
 Proyecto creado por Jonas Silva, creador de Culto em Off: un proyecto enfocado en compartir conocimientos, herramientas y soluciones de audio, video, transmisión y tecnología para iglesias.
 Progetto creato da Jonas Silva, fondatore di Culto em Off: un progetto dedicato a condividere conoscenze, strumenti e soluzioni per audio, video, streaming e tecnologia nelle chiese.
 Ein Projekt von Jonas Silva, dem Gründer von Culto em Off: einem Projekt zum Teilen von Wissen, Werkzeugen und Lösungen für Audio, Video, Streaming und Kirchentechnik.
+Un projet créé par Jonas Silva, créateur de Culto em Off : un projet consacré au partage de connaissances, d'outils et de solutions pour l'audio, la vidéo, la diffusion en direct et la technologie dans l'église.
 
 Versão instalada:
 Installed version:
 Versión instalada:
 Versione installata:
 Installierte Version:
+Version installée :
 
 Se o Church Lower Thirds foi útil, compartilhe o programa com outras pessoas e ajude o projeto a alcançar mais voluntários e equipes técnicas.
 If Church Lower Thirds helped you, share the program with others and help the project reach more volunteers and technical teams.
 Si Church Lower Thirds le ayudó, comparta el programa con otras personas y ayude al proyecto a llegar a más voluntarios y equipos técnicos.
 Se Church Lower Thirds ti è stato utile, condividi il programma con altre persone e aiuta il progetto a raggiungere più volontari e team tecnici.
 Wenn Church Lower Thirds hilfreich war, teilen Sie das Programm und helfen Sie dem Projekt, mehr Freiwillige und Technikteams zu erreichen.
+Si Church Lower Thirds vous a aidé, partagez le programme et aidez le projet à atteindre plus de bénévoles et d'équipes techniques.
 
 Curso de OBS Studio
 OBS Studio course
 Curso de OBS Studio
 Corso di OBS Studio
 OBS-Studio-Kurs
+Cours d'OBS Studio
 
 Compartilhar o programa
 Share the program
 Compartir el programa
 Condividi il programma
 Programm teilen
+Partager le programme
 
 Link copiado.
 Link copied.
 Enlace copiado.
 Link copiato.
 Link kopiert.
+Lien copié.
 
 A atualização foi baixada. Abriu uma janela do Church Lower Thirds neste computador (pode estar atrás desta): clique em OK nela e depois autorize a instalação quando o Windows pedir.
 The update has been downloaded. A Church Lower Thirds window has opened on this computer (it may be behind this one): click OK in it and then allow the installation when Windows asks.
 La actualización se descargó. Se abrió una ventana de Church Lower Thirds en este ordenador (puede estar detrás de esta): haga clic en Aceptar y luego autorice la instalación cuando Windows lo pida.
 L’aggiornamento è stato scaricato. Su questo computer si è aperta una finestra di Church Lower Thirds (può essere dietro a questa): fai clic su OK e poi autorizza l’installazione quando Windows lo chiede.
 Die Aktualisierung wurde geladen. Auf diesem Computer hat sich ein Fenster von Church Lower Thirds geöffnet (es kann hinter diesem liegen): Klicken Sie dort auf OK und erlauben Sie dann die Installation, wenn Windows fragt.
+La mise à jour a été téléchargée. Une fenêtre de Church Lower Thirds s'est ouverte sur cet ordinateur (elle est peut-être derrière celle-ci) : cliquez sur OK puis autorisez l'installation quand Windows le demande.
 
 A nova versão do Church Lower Thirds está pronta para instalar. Clique em OK e, em seguida, autorize a instalação quando o Windows pedir.
 The new version of Church Lower Thirds is ready to install. Click OK and then allow the installation when Windows asks.
 La nueva versión de Church Lower Thirds está lista para instalar. Haga clic en Aceptar y, a continuación, autorice la instalación cuando Windows lo pida.
 La nuova versione di Church Lower Thirds è pronta per l’installazione. Fai clic su OK e poi autorizza l’installazione quando Windows lo chiede.
 Die neue Version von Church Lower Thirds ist bereit zur Installation. Klicken Sie auf OK und erlauben Sie anschließend die Installation, wenn Windows fragt.
+La nouvelle version de Church Lower Thirds est prête à être installée. Cliquez sur OK puis autorisez l'installation quand Windows le demande.
 
 Instalando: se o Windows pedir permissão, autorize. Esta página volta sozinha quando terminar.
 Installing: if Windows asks for permission, allow it. This page comes back by itself when it is done.
 Instalando: si Windows pide permiso, autorícelo. Esta página vuelve sola al terminar.
 Installazione in corso: se Windows chiede l’autorizzazione, concedila. Questa pagina torna da sola al termine.
 Installation läuft: Wenn Windows um Erlaubnis fragt, erlauben Sie sie. Diese Seite kommt von selbst zurück, wenn es fertig ist.
+Installation : si Windows demande l'autorisation, accordez-la. Cette page revient d'elle-même à la fin.
 
 A instalação ainda não terminou. Veja se há um pedido de permissão do Windows piscando na barra de tarefas (o ícone de um escudo) e autorize.
 The installation has not finished yet. Check whether a Windows permission request is blinking on the taskbar (a shield icon) and allow it.
 La instalación aún no ha terminado. Compruebe si hay una solicitud de permiso de Windows parpadeando en la barra de tareas (el icono de un escudo) y autorícela.
 L’installazione non è ancora terminata. Controlla se c’è una richiesta di autorizzazione di Windows che lampeggia sulla barra delle applicazioni (l’icona di uno scudo) e autorizzala.
 Die Installation ist noch nicht fertig. Prüfen Sie, ob in der Taskleiste eine Berechtigungsanfrage von Windows blinkt (ein Schildsymbol), und erlauben Sie sie.
+L'installation n'est pas encore terminée. Regardez si une demande d'autorisation de Windows clignote dans la barre des tâches (une icône de bouclier) et accordez-la.
 
 Tentar de novo
 Try again
 Intentar de nuevo
 Riprova
 Erneut versuchen
+Réessayer
 
 Abre a pasta com o instalador que o programa já baixou e conferiu
 Opens the folder with the installer the program has already downloaded and checked
 Abre la carpeta con el instalador que el programa ya descargó y comprobó
 Apre la cartella con il programma di installazione che il programma ha già scaricato e verificato
 Öffnet den Ordner mit dem Installationsprogramm, das das Programm bereits geladen und geprüft hat
+Ouvre le dossier avec l'installateur que le programme a déjà téléchargé et vérifié
 
 Mostrar o instalador
 Show the installer
 Mostrar el instalador
 Mostra il programma di installazione
 Installationsprogramm anzeigen
+Afficher l'installateur
 
 O Windows deste computador não deixou o programa abrir o instalador sozinho. Ele já foi baixado e conferido: clique em "Mostrar o instalador" e abra o arquivo com dois cliques. As configurações são mantidas.
 Windows on this computer did not let the program open the installer by itself. It has already been downloaded and checked: click "Show the installer" and open the file with a double click. Your settings are kept.
 Windows en este ordenador no dejó que el programa abriera el instalador por sí solo. Ya se descargó y se comprobó: haga clic en "Mostrar el instalador" y abra el archivo con doble clic. Los ajustes se mantienen.
 Windows su questo computer non ha permesso al programma di aprire da solo il programma di installazione. È già stato scaricato e verificato: fai clic su "Mostra il programma di installazione" e apri il file con un doppio clic. Le impostazioni vengono mantenute.
 Windows hat auf diesem Computer nicht zugelassen, dass das Programm das Installationsprogramm selbst öffnet. Es wurde bereits geladen und geprüft: Klicken Sie auf „Installationsprogramm anzeigen“ und öffnen Sie die Datei per Doppelklick. Die Einstellungen bleiben erhalten.
+Windows sur cet ordinateur n'a pas laissé le programme ouvrir l'installateur tout seul. Il est déjà téléchargé et vérifié : cliquez sur « Afficher l'installateur » et ouvrez le fichier d'un double-clic. Vos réglages sont conservés.
 
 Se o pedido de permissão não aparecer, clique em "Mostrar o instalador" e abra o arquivo com dois cliques. As configurações são mantidas.
 If the permission request does not appear, click "Show the installer" and open the file with a double click. Your settings are kept.
 Si la solicitud de permiso no aparece, haga clic en "Mostrar el instalador" y abra el archivo con doble clic. Los ajustes se mantienen.
 Se la richiesta di autorizzazione non compare, fai clic su "Mostra il programma di installazione" e apri il file con un doppio clic. Le impostazioni vengono mantenute.
 Wenn die Berechtigungsanfrage nicht erscheint, klicken Sie auf „Installationsprogramm anzeigen“ und öffnen Sie die Datei per Doppelklick. Die Einstellungen bleiben erhalten.
+Si la demande d'autorisation n'apparaît pas, cliquez sur « Afficher l'installateur » et ouvrez le fichier d'un double-clic. Vos réglages sont conservés.
 
 O Windows não deixou abrir o instalador. Ele já foi baixado: use "Mostrar o instalador".
 Windows did not let the installer open. It has already been downloaded: use "Show the installer".
 Windows no dejó abrir el instalador. Ya se descargó: use "Mostrar el instalador".
 Windows non ha permesso di aprire il programma di installazione. È già stato scaricato: usa "Mostra il programma di installazione".
 Windows hat das Öffnen des Installationsprogramms nicht zugelassen. Es wurde bereits geladen: Verwenden Sie „Installationsprogramm anzeigen“.
+Windows n'a pas laissé l'installateur s'ouvrir. Il est déjà téléchargé : utilisez « Afficher l'installateur ».
 
 Atualização cancelada.
 Update cancelled.
 Actualización cancelada.
 Aggiornamento annullato.
 Aktualisierung abgebrochen.
+Mise à jour annulée.
 
 Próprio
 Custom
 Propio
 Personale
 Eigene
+Personnalisé
 
 Clique para ver os modelos temáticos
 Click to see the themed styles
 Haga clic para ver los modelos temáticos
 Fai clic per vedere i modelli tematici
 Klicken, um die Themenvorlagen zu sehen
+Cliquez pour voir les styles thématiques
 
 Para ministérios e datas especiais: jovens, crianças, mulheres, casais, coral, banda, Natal e Páscoa.
 For ministries and special dates: youth, kids, women, couples, choir, band, Christmas and Easter.
 Para ministerios y fechas especiales: jóvenes, niños, mujeres, matrimonios, coro, banda, Navidad y Pascua.
 Per ministeri e date speciali: giovani, bambini, donne, coppie, coro, band, Natale e Pasqua.
 Für Dienste und besondere Anlässe: Jugend, Kinder, Frauen, Ehepaare, Chor, Band, Weihnachten und Ostern.
+Pour les ministères et les dates spéciales : jeunesse, enfants, femmes, couples, chorale, groupe, Noël et Pâques.
 
 O desenho pode ser trocado em "Fonte e forma".
 The drawing can be changed in "Font and shape".
 El dibujo se puede cambiar en "Fuente y forma".
 Il disegno si può cambiare in "Carattere e forma".
 Die Zeichnung lässt sich unter „Schrift und Form“ ändern.
+Le dessin peut être changé dans « Police et forme ».
 
 Cole aqui o código que a IA escreveu: o programa confere na hora.
 Paste here the code the AI wrote: the program checks it at once.
 Pegue aquí el código que escribió la IA: el programa lo revisa al instante.
 Incolla qui il codice scritto dall’IA: il programma lo controlla subito.
 Fügen Sie hier den Code der KI ein: Das Programm prüft ihn sofort.
+Collez ici le code que l'IA a écrit : le programme le vérifie tout de suite.
 
 Regras aceitas: {n}. Desenha: {list}.
 Rules accepted: {n}. Draws: {list}.
 Reglas aceptadas: {n}. Dibuja: {list}.
 Regole accettate: {n}. Disegna: {list}.
 Akzeptierte Regeln: {n}. Gestaltet: {list}.
+Règles acceptées : {n}. Dessine : {list}.
 
 Nenhuma regra pôde ser usada. Confira se colou só o código CSS.
 No rule could be used. Check that only the CSS code was pasted.
 No se pudo usar ninguna regla. Compruebe que pegó solo el código CSS.
 Nessuna regola utilizzabile. Controlla di aver incollato solo il codice CSS.
 Keine Regel konnte verwendet werden. Prüfen Sie, ob nur der CSS-Code eingefügt wurde.
+Aucune règle n'a pu être utilisée. Vérifiez que seul le code CSS a été collé.
 
 Seletores ignorados ({n}): cada um precisa começar pelo nome de um elemento (.lower, .top, .ticker, .card, .agenda, .social, .comment, .countdown).
 Selectors ignored ({n}): each one must start with the name of an element (.lower, .top, .ticker, .card, .agenda, .social, .comment, .countdown).
 Selectores ignorados ({n}): cada uno debe empezar por el nombre de un elemento (.lower, .top, .ticker, .card, .agenda, .social, .comment, .countdown).
 Selettori ignorati ({n}): ognuno deve iniziare con il nome di un elemento (.lower, .top, .ticker, .card, .agenda, .social, .comment, .countdown).
 Ignorierte Selektoren ({n}): Jeder muss mit dem Namen eines Elements beginnen (.lower, .top, .ticker, .card, .agenda, .social, .comment, .countdown).
+Sélecteurs ignorés ({n}) : chacun doit commencer par le nom d'un élément (.lower, .top, .ticker, .card, .agenda, .social, .comment, .countdown).
 
 Linhas ignoradas ({n}): o modelo não pode buscar nada na internet.
 Lines ignored ({n}): the style cannot fetch anything from the internet.
 Líneas ignoradas ({n}): el modelo no puede traer nada de internet.
 Righe ignorate ({n}): il modello non può caricare nulla da internet.
 Ignorierte Zeilen ({n}): Die Vorlage darf nichts aus dem Internet laden.
+Lignes ignorées ({n}) : le style ne peut rien chercher sur Internet.
 
 Trechos ignorados ({n}): só CSS simples é aceito.
 Parts ignored ({n}): only plain CSS is accepted.
 Partes ignoradas ({n}): solo se acepta CSS simple.
 Parti ignorate ({n}): è accettato solo CSS semplice.
 Ignorierte Teile ({n}): Nur einfaches CSS wird akzeptiert.
+Parties ignorées ({n}) : seul le CSS simple est accepté.
 
 Dê um nome ao modelo.
 Give the style a name.
 Póngale un nombre al modelo.
 Dai un nome al modello.
 Geben Sie der Vorlage einen Namen.
+Donnez un nom au style.
 
 Há modelos demais: exclua um antes de criar outro.
 Too many styles: delete one before creating another.
 Hay demasiados modelos: elimine uno antes de crear otro.
 Ci sono troppi modelli: eliminane uno prima di crearne un altro.
 Zu viele Vorlagen: Löschen Sie eine, bevor Sie eine neue anlegen.
+Trop de styles : supprimez-en un avant d'en créer un autre.
 
 Modelo "{name}" aplicado em: {list}.
 Style "{name}" applied to: {list}.
 Modelo "{name}" aplicado en: {list}.
 Modello "{name}" applicato a: {list}.
 Vorlage „{name}“ angewendet auf: {list}.
+Style « {name} » appliqué à : {list}.
 
 Excluir o modelo "{name}"?
 Delete the style "{name}"?
 ¿Eliminar el modelo "{name}"?
 Eliminare il modello "{name}"?
 Vorlage „{name}“ löschen?
+Supprimer le style « {name} » ?
 
 Prompt copiado. Cole em uma IA e traga de volta o código que ela escrever.
 Prompt copied. Paste it into an AI and bring back the code it writes.
 Prompt copiado. Péguelo en una IA y traiga de vuelta el código que escriba.
 Prompt copiato. Incollalo in un’IA e riporta qui il codice che scrive.
 Prompt kopiert. Fügen Sie ihn in eine KI ein und bringen Sie den Code zurück, den sie schreibt.
+Prompt copié. Collez-le dans une IA et rapportez le code qu'elle écrit.
 
 Usar este modelo
 Use this style
 Usar este modelo
 Usa questo modello
 Diese Vorlage verwenden
+Utiliser ce style
 
 Nome do modelo
 Name of the style
 Nombre del modelo
 Nome del modello
 Name der Vorlage
+Nom du style
 
 Ex.: Faixas chanfradas
 E.g. Chamfered bars
 Ej.: Franjas biseladas
 Es.: Fasce smussate
 z. B. Abgeschrägte Balken
+Ex. : Barres chanfreinées
 
 Código que a IA escreveu (CSS)
 Code the AI wrote (CSS)
 Código que escribió la IA (CSS)
 Codice scritto dall’IA (CSS)
 Code der KI (CSS)
+Code que l'IA a écrit (CSS)
 
 Mostra na prévia grande, sem salvar. A prévia mostra nomes, selo, barra e ofertas; os outros elementos aparecem nas páginas deles depois de salvar.
 Shows it in the big preview, without saving. The preview shows names, badge, bar and giving; the other elements appear on their own pages after saving.
 Lo muestra en la vista previa grande, sin guardar. La vista previa muestra nombres, sello, barra y ofrendas; los demás elementos aparecen en sus páginas después de guardar.
 Lo mostra nell’anteprima grande, senza salvare. L’anteprima mostra nomi, badge, barra e offerte; gli altri elementi appaiono nelle loro pagine dopo il salvataggio.
 Zeigt es in der großen Vorschau, ohne zu speichern. Die Vorschau zeigt Namen, Emblem, Leiste und Spenden; die anderen Elemente erscheinen nach dem Speichern auf ihren Seiten.
+L'affiche dans le grand aperçu, sans enregistrer. L'aperçu montre les noms, le badge, la barre et les dons ; les autres éléments apparaissent sur leurs propres pages après l'enregistrement.
 
 Ver na prévia
 Show in preview
 Ver en la vista previa
 Mostra in anteprima
 In Vorschau zeigen
+Afficher dans l'aperçu
 
 Salvar e usar
 Save and use
 Guardar y usar
 Salva e usa
 Speichern und verwenden
+Enregistrer et utiliser
 
 Modelos próprios
 Custom styles
 Modelos propios
 Modelli personali
 Eigene Vorlagen
+Styles personnalisés
 
 Crie o seu próprio modelo com a ajuda de uma IA: formatos, bordas, transparências. O programa entrega um prompt com tudo o que a IA precisa saber; ela devolve um código, que é colado aqui. As cores continuam sendo as do tema, e os textos, posições e animações de entrada continuam por conta do programa.
 Create your own style with the help of an AI: shapes, borders, transparency. The program hands out a prompt with everything the AI needs to know; it returns a code, which is pasted here. The colors are still the ones of the theme, and texts, positions and entrance animations stay with the program.
 Cree su propio modelo con la ayuda de una IA: formas, bordes, transparencias. El programa entrega un prompt con todo lo que la IA necesita saber; ella devuelve un código, que se pega aquí. Los colores siguen siendo los del tema, y los textos, posiciones y animaciones de entrada siguen a cargo del programa.
 Crea il tuo modello con l’aiuto di un’IA: forme, bordi, trasparenze. Il programma fornisce un prompt con tutto ciò che l’IA deve sapere; lei restituisce un codice, da incollare qui. I colori restano quelli del tema, e testi, posizioni e animazioni d’entrata restano a carico del programma.
 Erstellen Sie mit Hilfe einer KI eine eigene Vorlage: Formen, Ränder, Transparenz. Das Programm liefert einen Prompt mit allem, was die KI wissen muss; sie gibt einen Code zurück, der hier eingefügt wird. Die Farben bleiben die des Themas, und Texte, Positionen und Einstiegsanimationen bleiben Sache des Programms.
+Créez votre propre style avec l'aide d'une IA : formes, bordures, transparence. Le programme fournit un prompt avec tout ce que l'IA doit savoir ; elle renvoie un code, qui se colle ici. Les couleurs restent celles du thème, et les textes, les positions et les animations d'entrée restent gérés par le programme.
 
 Descreva o estilo e copie o prompt
 Describe the style and copy the prompt
 Describa el estilo y copie el prompt
 Descrivi lo stile e copia il prompt
 Stil beschreiben und Prompt kopieren
+Décrivez le style et copiez le prompt
 
 Ex.: faixas com o canto direito chanfrado, uma linha fina de destaque em cima e fundo levemente transparente
 E.g. bars with a chamfered right corner, a thin highlight line on top and a slightly transparent background
 Ej.: franjas con la esquina derecha biselada, una línea fina de realce arriba y fondo ligeramente transparente
 Es.: fasce con l’angolo destro smussato, una linea sottile in risalto in alto e sfondo leggermente trasparente
 z. B. Balken mit abgeschrägter rechter Ecke, einer feinen Akzentlinie oben und leicht transparentem Hintergrund
+Ex. : barres avec le coin droit chanfreiné, une fine ligne de lumière en haut et un fond légèrement transparent
 
 Elementos que a IA vai desenhar. Os outros ficam no modelo em uso.
 Elements the AI will draw. The others stay on the style in use.
 Elementos que la IA va a dibujar. Los demás quedan en el modelo en uso.
 Elementi che l’IA disegnerà. Gli altri restano sul modello in uso.
 Elemente, die die KI gestaltet. Die anderen bleiben bei der verwendeten Vorlage.
+Éléments que l'IA dessinera. Les autres restent sur le style utilisé.
 
 Copiar prompt para a IA
 Copy prompt for the AI
 Copiar prompt para la IA
 Copia il prompt per l’IA
 Prompt für die KI kopieren
+Copier le prompt pour l'IA
 
 Cole o prompt em uma IA (ChatGPT, Claude, Gemini ou outra)
 Paste the prompt into an AI (ChatGPT, Claude, Gemini or another)
 Pegue el prompt en una IA (ChatGPT, Claude, Gemini u otra)
 Incolla il prompt in un’IA (ChatGPT, Claude, Gemini o un’altra)
 Prompt in eine KI einfügen (ChatGPT, Claude, Gemini oder eine andere)
+Collez le prompt dans une IA (ChatGPT, Claude, Gemini ou une autre)
 
 Se o resultado não agradar, peça ajustes na mesma conversa e traga o código novo.
 If the result is not right, ask for changes in the same conversation and bring the new code.
 Si el resultado no convence, pida ajustes en la misma conversación y traiga el código nuevo.
 Se il risultato non convince, chiedi modifiche nella stessa conversazione e riporta il nuovo codice.
 Wenn das Ergebnis nicht gefällt, bitten Sie im selben Gespräch um Änderungen und bringen Sie den neuen Code mit.
+Si le résultat ne convient pas, demandez des changements dans la même conversation et rapportez le nouveau code.
 
 Cole aqui o código que ela escreveu
 Paste here the code it wrote
 Pegue aquí el código que escribió
 Incolla qui il codice che ha scritto
 Hier den Code einfügen, den sie geschrieben hat
+Collez ici le code qu'elle a écrit
 
 Novo modelo
 New style
 Nuevo modelo
 Nuovo modello
 Neue Vorlage
+Nouveau style
 
 Placas transparentes, que desfocam a imagem atrás, em qualquer modelo
 Clear plates that blur the picture behind them, on any style
 Placas transparentes, que desenfocan la imagen de atrás, en cualquier modelo
 Lastre trasparenti, che sfocano l’immagine dietro, su qualsiasi modello
 Durchsichtige Flächen, die das Bild dahinter weichzeichnen, bei jeder Vorlage
+Plaques transparentes qui floutent l'image derrière elles, sur n'importe quel style
 
 Efeito de vidro em qualquer modelo
 Glass effect on any style
 Efecto de vidrio en cualquier modelo
 Effetto vetro su qualsiasi modello
 Glaseffekt bei jeder Vorlage
+Effet verre sur n'importe quel style
 
 Efeito de vidro (liquid glass)
 Glass effect (liquid glass)
 Efecto de vidrio (liquid glass)
 Effetto vetro (liquid glass)
 Glaseffekt (Liquid Glass)
+Effet verre (verre liquide)
 
 As placas ficam transparentes, desfocam a imagem atrás e ganham um brilho na borda. Funciona em qualquer modelo; fica melhor com cores claras e texto branco.
 The plates become clear, blur the picture behind them and get a bright rim. Works on any style; looks best with light colors and white text.
 Las placas quedan transparentes, desenfocan la imagen de atrás y ganan un brillo en el borde. Funciona en cualquier modelo; queda mejor con colores claros y texto blanco.
 Le lastre diventano trasparenti, sfocano l’immagine dietro e hanno un bordo luminoso. Funziona con qualsiasi modello; rende meglio con colori chiari e testo bianco.
 Die Flächen werden durchsichtig, zeichnen das Bild dahinter weich und erhalten einen hellen Rand. Funktioniert mit jeder Vorlage; am besten mit hellen Farben und weißem Text.
+Les plaques deviennent transparentes, floutent l'image derrière elles et reçoivent un bord brillant. Fonctionne sur n'importe quel style ; rend mieux avec des couleurs claires et un texte blanc.
 
 Clique para ver e criar modelos próprios
 Click to see and create custom styles
 Haga clic para ver y crear modelos propios
 Fai clic per vedere e creare modelli personali
 Klicken, um eigene Vorlagen zu sehen und anzulegen
+Cliquez pour voir et créer des styles personnalisés
 
 Crie o seu próprio modelo com a ajuda de uma IA.
 Create your own style with the help of an AI.
 Cree su propio modelo con la ayuda de una IA.
 Crea il tuo modello con l’aiuto di un’IA.
 Erstellen Sie mit Hilfe einer KI eine eigene Vorlage.
+Créez votre propre style avec l'aide d'une IA.

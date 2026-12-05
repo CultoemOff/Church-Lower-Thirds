@@ -7,6 +7,7 @@ import es from './i18n/es.js';
 import en from './i18n/en.js';
 import it from './i18n/it.js';
 import de from './i18n/de.js';
+import fr from './i18n/fr.js';
 
 export const LANGUAGES = [
   ['auto', 'Automático'],
@@ -14,17 +15,18 @@ export const LANGUAGES = [
   ['pt-PT', 'Português (Portugal)'],
   ['es', 'Español'],
   ['en', 'English'],
+  ['fr', 'Français'],
   ['it', 'Italiano'],
   ['de', 'Deutsch'],
 ];
-const DICTS = { 'pt-PT': ptPT, es, en, it, de };
+const DICTS = { 'pt-PT': ptPT, es, en, it, de, fr };
 
 /** 'auto' follows the computer: Portuguese of Portugal or Brazil, or English as a fallback. */
 function resolveLanguage(choice, browser = navigator.language || 'pt-BR') {
   if (choice && choice !== 'auto' && (choice === 'pt-BR' || DICTS[choice])) return choice;
   const b = browser.toLowerCase();
   if (b.startsWith('pt')) return b === 'pt-pt' ? 'pt-PT' : 'pt-BR';
-  for (const l of ['es', 'en', 'it', 'de']) if (b.startsWith(l)) return l;
+  for (const l of ['es', 'en', 'it', 'de', 'fr']) if (b.startsWith(l)) return l;
   return 'en';
 }
 
