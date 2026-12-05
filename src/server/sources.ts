@@ -17,6 +17,7 @@ export const SOURCES = [
   { slug: 'social', file: 'Social', element: 'social' },
   { slug: 'comments', file: 'Comments', element: 'comment' },
   { slug: 'countdown', file: 'Countdown', element: 'countdown' },
+  { slug: 'raffle', file: 'Raffle', element: 'raffle' },
   { slug: 'logo', file: 'Logo', element: 'bug' },
 ] as const;
 

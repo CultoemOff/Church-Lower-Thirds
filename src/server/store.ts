@@ -1,4 +1,4 @@
-import { randomBytes } from 'node:crypto';
+import { randomBytes, randomInt } from 'node:crypto';
 
 /** A color for a shape: one color, or a two-color gradient at an angle. */
 export interface Fill {
@@ -64,6 +64,7 @@ export const TICKER_TEMPLATES = ['full', 'floating', 'minimal', 'liquid'];
 export const AGENDA_TEMPLATES = ['card', 'banner', 'center', 'liquid'];
 export const COMMENT_TEMPLATES = ['bubble', 'card', 'liquid', 'youth', 'kids', 'floral'];
 export const COUNTDOWN_TEMPLATES = ['card', 'bar', 'big', 'liquid'];
+export const RAFFLE_TEMPLATES = ['card', 'liquid'];
 export const SOCIAL_TEMPLATES = ['pill', 'card', 'liquid', 'plaque', 'youth', 'kids', 'floral'];
 export const NETWORKS = [
   'instagram',
@@ -221,6 +222,8 @@ export function defaults() {
       social: true,
       comment: true,
       countdown: true,
+      /** The raffle is for special occasions: it starts switched off. */
+      raffle: false,
       bug: true,
       /** The order of service is not an element: switched off, only its tab leaves the dock. */
       rundown: true,
@@ -592,6 +595,43 @@ export function defaults() {
       /** Leaves by itself a few seconds after reaching zero */
       hideAtEnd: true,
     },
+    /** A raffle: names drawn from a list, or numbers from a range, shown on a large card. */
+    raffle: {
+      /** false = follows the global theme; true = uses the colors, font and effects below */
+      custom: false,
+      template: 'card',
+      fill: fill('#0f172a', '#1e293b', 160),
+      accent: fill('#fbbf24', '#f59e0b', 180),
+      text: '#ffffff',
+      text2: '#cbd5e1',
+      font: '',
+      weight: 800,
+      size: 100,
+      radius: 28,
+      opacity: 96,
+      shadow: 'soft',
+      shadowStrength: 60,
+      animation: 'rise',
+      duration: 600,
+      position: 'center',
+      marginX: 90,
+      marginY: 90,
+      ...free(),
+      showLogo: true,
+      title: 'Sorteio',
+      /** names = from the list below; numbers = whole numbers from `min` to `max` */
+      mode: 'names',
+      /** One name per line. The same name on two lines has two chances. */
+      names: '',
+      min: 1,
+      max: 100,
+      /** How many are drawn. */
+      count: 1,
+      /** all = every one of them at once; one = one more at each draw */
+      reveal: 'all',
+      /** Seconds the names run before each one stops (0 = shown at once) */
+      spin: 3,
+    },
     /** The order of service: steps the operator walks through with "Next" in the dock. */
     rundown: [] as RundownStep[],
     bug: {
@@ -633,7 +673,16 @@ export interface Profile {
 }
 export type Config = ReturnType<typeof defaults>;
 export type ElementName =
-  'lower' | 'top' | 'card' | 'bug' | 'ticker' | 'agenda' | 'social' | 'comment' | 'countdown';
+  | 'lower'
+  | 'top'
+  | 'card'
+  | 'bug'
+  | 'ticker'
+  | 'agenda'
+  | 'social'
+  | 'comment'
+  | 'countdown'
+  | 'raffle';
 export const ELEMENTS: ElementName[] = [
   'lower',
   'top',
@@ -644,6 +693,7 @@ export const ELEMENTS: ElementName[] = [
   'social',
   'comment',
   'countdown',
+  'raffle',
 ];
 
 export interface Live {
@@ -659,6 +709,11 @@ export interface Live {
   comment: { on: boolean; pin: boolean };
   /** until: when it reaches zero (ms since 1970), set at the moment it is shown */
   countdown: { on: boolean; until: number };
+  /**
+   * winners: who was drawn so far, in order; fresh: how many of the last ones came in the
+   * latest draw (they are the ones that run and stop on screen); at: when that draw was made
+   */
+  raffle: { on: boolean; winners: string[]; fresh: number; at: number };
   /** The step of the order of service that was run last ('' = none yet). */
   step: string;
 }
@@ -674,9 +729,13 @@ export const liveDefaults = (): Live => ({
   social: { on: false, item: '', pin: false },
   comment: { on: false, pin: false },
   countdown: { on: false, until: 0 },
+  raffle: { on: false, winners: [], fresh: 0, at: 0 },
   step: '',
 });
 
+/** The most winners of one raffle, and the most lines of its list. */
+export const RAFFLE_MOST = 50;
+const RAFFLE_LINES = 3000;
 const HEX = /^#[0-9a-f]{6}$/i;
 const MEDIA = /^\/media\/[a-f0-9]{16}\.(png|jpe?g|webp|gif|svg)$/;
 const id = (v: unknown) => (typeof v === 'string' && /^[a-z0-9]{4,20}$/i.test(v) ? v : newId());
@@ -716,6 +775,10 @@ const RANGES: Record<string, [number, number]> = {
   weight2: [100, 900],
   angle: [0, 360],
   minutes: [1, 600],
+  count: [1, RAFFLE_MOST],
+  spin: [0, 10],
+  min: [-999999, 999999],
+  max: [-999999, 999999],
 };
 const CHOICES: Record<string, string[]> = {
   'lower.template': [...LOWER_TEMPLATES, CUSTOM],
@@ -729,6 +792,10 @@ const CHOICES: Record<string, string[]> = {
   'countdown.template': [...COUNTDOWN_TEMPLATES, CUSTOM],
   'countdown.position': PLACES,
   'countdown.mode': ['duration', 'clock'],
+  'raffle.template': RAFFLE_TEMPLATES,
+  'raffle.position': PLACES,
+  'raffle.mode': ['names', 'numbers'],
+  'raffle.reveal': ['all', 'one'],
   'card.qr': ['giving', 'pixkey', 'url'],
   animation: ANIMATIONS,
   shadow: SHADOWS,
@@ -862,6 +929,15 @@ function clean(def: unknown, raw: unknown, path: string, key: string): unknown {
       .slice(0, 60)
       .map((m) => text(m, 200).trim())
       .filter(Boolean);
+  if (path === 'raffle.names')
+    return String(typeof raw === 'string' ? raw : def)
+      .replace(/[\u0000-\u0008\u000b-\u001f]/g, '')
+      .slice(0, 200_000)
+      .split(/\r?\n/)
+      .map((l) => l.trim().slice(0, 80))
+      .filter(Boolean)
+      .slice(0, RAFFLE_LINES)
+      .join('\n');
   if (def && typeof def === 'object') {
     const out: Record<string, unknown> = {},
       r = raw && typeof raw === 'object' ? (raw as Record<string, unknown>) : {};
@@ -982,6 +1058,7 @@ const CONTENT: Record<ElementName, string[]> = {
   social: ['items', 'prefix'],
   comment: ['user', 'said', 'saved'],
   countdown: ['title', 'mode', 'minutes', 'time', 'endText', 'hideAtEnd'],
+  raffle: ['title', 'mode', 'names', 'min', 'max', 'count', 'reveal', 'spin'],
   bug: [],
 };
 /** The look of a configuration: logo, font, theme and the appearance of every element. */
@@ -1117,6 +1194,17 @@ export function cleanLive(raw: unknown, config: Config): Live {
       on: ok.countdown && !!r.countdown?.on,
       until: Number.isFinite(r.countdown?.until) ? Number(r.countdown?.until) : 0,
     },
+    raffle: (() => {
+      const winners = (Array.isArray(r.raffle?.winners) ? r.raffle.winners : [])
+        .slice(0, RAFFLE_MOST)
+        .map((w) => text(w, 80));
+      return {
+        on: ok.raffle && !!r.raffle?.on,
+        winners,
+        fresh: Math.min(winners.length, Math.max(0, Math.round(Number(r.raffle?.fresh) || 0))),
+        at: Number.isFinite(r.raffle?.at) ? Number(r.raffle?.at) : 0,
+      };
+    })(),
     step: config.rundown.some((x) => x.id === r.step) ? String(r.step) : '',
   };
 }
@@ -1305,6 +1393,61 @@ export function countdownEnd(c: Config['countdown'], now = new Date()) {
   const at = new Date(now);
   at.setHours(Math.min(23, Number(m[1])), Math.min(59, Number(m[2])), 0, 0);
   return Math.max(at.getTime(), now.getTime());
+}
+
+// ---- Raffle ----
+/** The names of the list, one per line as they are kept. */
+export const raffleNames = (c: Config['raffle']) => (c.names ? c.names.split('\n') : []);
+/** How many can be drawn at all: the lines of the list, or the numbers of the range. */
+export function rafflePool(c: Config['raffle']) {
+  return c.mode === 'numbers' ? Math.abs(c.max - c.min) + 1 : raffleNames(c).length;
+}
+/** How many this raffle ends with: what was asked, as far as the list or the range goes. */
+export const raffleTotal = (c: Config['raffle']) => Math.min(c.count, rafflePool(c));
+/**
+ * One draw. "All at once" draws everyone again; "one at a time" adds one to those already
+ * drawn. Nobody is drawn twice in the same raffle: a name leaves the list once for each time
+ * it was drawn (a name written on two lines has two chances, and can win twice), and a
+ * number comes out once. `pick(n)` gives a whole number from 0 to n - 1.
+ */
+export function raffleDraw(
+  c: Config['raffle'],
+  already: string[],
+  pick: (n: number) => number = randomInt,
+): { winners: string[]; fresh: number } {
+  const total = raffleTotal(c);
+  if (!total)
+    throw new Error(
+      c.mode === 'numbers' ? 'The raffle has no numbers' : 'The raffle list is empty',
+    );
+  const before = c.reveal === 'one' ? already.slice(0, total) : [];
+  if (c.reveal === 'one' && before.length >= total) throw new Error('Everyone was already drawn');
+  const want = c.reveal === 'one' ? 1 : total,
+    drawn: string[] = [];
+  if (c.mode === 'numbers') {
+    const low = Math.min(c.min, c.max),
+      size = Math.abs(c.max - c.min) + 1,
+      // The numbers left are counted, not written down (the range may be a million).
+      taken = [...new Set(before.map(Number))].filter(
+        (n) => Number.isInteger(n) && n >= low && n < low + size,
+      );
+    for (let i = 0; i < want; i++) {
+      // The k-th number still free, in order: skip over the ones already out.
+      let n = low + pick(size - taken.length);
+      for (const t of [...taken].sort((a, b) => a - b)) if (t <= n) n++;
+      taken.push(n);
+      drawn.push(String(n));
+    }
+  } else {
+    const left = raffleNames(c);
+    for (const name of before) {
+      const at = left.indexOf(name);
+      if (at >= 0) left.splice(at, 1);
+    }
+    for (let i = 0; i < want && left.length; i++) drawn.push(left.splice(pick(left.length), 1)[0]);
+    if (!drawn.length) throw new Error('Everyone was already drawn');
+  }
+  return { winners: [...before, ...drawn], fresh: drawn.length };
 }
 
 /** What a step of the order of service shows, for the lists of the dock and the settings. */

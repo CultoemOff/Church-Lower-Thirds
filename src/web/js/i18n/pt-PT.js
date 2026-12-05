@@ -105,6 +105,9 @@ export default {
   'No celular, aponte a câmera para o QR Code: ele já leva o código.':
     'No telemóvel, aponte a câmara para o código QR: já leva o código.',
   'Salvar senha': 'Guardar palavra-passe',
+  'Sorteia agora e mostra o resultado na tela': 'Sorteia agora e mostra o resultado no ecrã',
+  'O sorteio é feito no painel do OBS (aba "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.':
+    'O sorteio é feito no painel do OBS (separador "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.',
   'Seus arquivos': 'Os seus ficheiros',
   'Esta pasta guarda as configurações, os nomes, as imagens e os arquivos das fontes do OBS. Copie a pasta inteira para fazer backup.':
     'Esta pasta guarda as definições, os nomes, as imagens e os ficheiros das fontes do OBS. Copie a pasta inteira para fazer backup.',
@@ -317,4 +320,8 @@ export default {
     'Quem já abriu o painel noutro dispositivo perde o acesso e tem de introduzir o novo código. Continuar?',
   'Se a página não abrir no outro aparelho, permita o Church Lower Thirds no firewall deste computador.':
     'Se a página não abrir no outro dispositivo, permita o Church Lower Thirds na firewall deste computador.',
+  'Por quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece na hora.':
+    'Durante quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece de imediato.',
+  'Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.':
+    'Cada linha é uma participação: um nome escrito em duas linhas tem duas hipóteses e pode sair duas vezes. A lista também pode ser colada no painel do OBS.',
 };

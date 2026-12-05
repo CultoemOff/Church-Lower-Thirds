@@ -129,6 +129,11 @@ const ERRORS = [
   ],
   [/category is disabled/, 'Esta categoria está desativada nas configurações.'],
   [/Agenda is empty/, 'A agenda está vazia: adicione um dia.'],
+  [/The raffle list is empty/, 'A lista do sorteio está vazia: escreva os nomes, um por linha.'],
+  [
+    /Everyone was already drawn/,
+    'Todos já foram sorteados. Clique em "Novo sorteio" para começar de novo.',
+  ],
   [/Comment is empty/, 'Escreva o comentário antes de mostrar.'],
   [/Unknown setting/, 'Esta versão do painel não combina com o programa: recarregue o painel.'],
   [/HTTP 413|too large/i, 'Arquivo grande demais (máximo de 8 MB).'],

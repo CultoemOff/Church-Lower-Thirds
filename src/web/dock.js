@@ -44,6 +44,7 @@ const TABS = [
   ['social', 'Redes', 'Redes sociais: "Siga-nos no…"'],
   ['comment', 'Comentários', 'Um comentário digitado na hora: quem escreveu e o que disse'],
   ['countdown', 'Contagem', 'Contagem regressiva: "O culto começa em 05:00"'],
+  ['raffle', 'Sorteio', 'Sorteador: nomes de uma lista ou números de um intervalo'],
 ];
 // What leaves by itself when the time ends, and so can be pinned. The QR card is not one of
 // them: it stays on air until it is switched off.
@@ -1118,6 +1119,148 @@ function buildCountdown() {
   };
 }
 
+// ---------- Raffle ----------
+// The list (or the range of numbers), how many come out and how; "Sortear" asks the program
+// to draw and shows the card. The program draws: every source shows the same result.
+function buildRaffle() {
+  const names = h('textarea', { class: 'raffleNames', placeholder: 'Um nome por linha', rows: 4 }),
+    min = h('input', { type: 'number', step: 1, title: 'Menor número' }),
+    max = h('input', { type: 'number', step: 1, title: 'Maior número' }),
+    count = h('input', {
+      type: 'number',
+      min: 1,
+      max: 50,
+      step: 1,
+      title: 'Quantos serão sorteados',
+    }),
+    what = h('div', { class: 'seg' }),
+    how = h('div', { class: 'seg' }),
+    info = h('div', { class: 'note' }),
+    result = h('div', { class: 'raffleResult' });
+  const whole = (field, fallback) => {
+    const n = Math.round(Number(field.value));
+    return field.value !== '' && Number.isFinite(n) ? n : fallback;
+  };
+  // What is in the fields now, whether or not it was saved yet.
+  const typed = () => ({
+    'raffle.names': names.value,
+    'raffle.min': whole(min, config.raffle.min),
+    'raffle.max': whole(max, config.raffle.max),
+    'raffle.count': Math.max(1, whole(count, config.raffle.count)),
+  });
+  for (const field of [names, min, max, count]) field.onchange = () => patch(typed());
+  const draw = h(
+    'button',
+    {
+      class: 'primary',
+      title: 'Sorteia agora e mostra o resultado na tela',
+      onclick: async () => {
+        // What was just typed is saved first, so that the draw is made with it.
+        const r = await patch(typed());
+        if (!r?.error) command('/api/live/raffle/draw');
+      },
+    },
+    'Sortear',
+  );
+  return {
+    pane: [
+      h(
+        'div',
+        { class: 'editor raffle' },
+        what,
+        names,
+        h(
+          'div',
+          { class: 'raffleRow raffleRange' },
+          h('span', {}, 'De'),
+          min,
+          h('span', {}, 'até'),
+          max,
+        ),
+        h('div', { class: 'raffleRow raffleCount' }, h('span', {}, 'Sorteados'), count, how),
+        info,
+        h(
+          'div',
+          { class: 'actions' },
+          draw,
+          h(
+            'button',
+            {
+              title: 'Esquece quem foi sorteado e começa de novo',
+              onclick: () => command('/api/live/raffle/reset'),
+            },
+            'Novo sorteio',
+          ),
+        ),
+      ),
+      h('div', { class: 'listWrap' }, result),
+    ],
+    refresh(root) {
+      const c = config.raffle,
+        numbers = c.mode === 'numbers',
+        winners = live.raffle.winners,
+        list = c.names ? c.names.split('\n') : [],
+        pool = numbers ? Math.abs(c.max - c.min) + 1 : list.length,
+        total = Math.min(c.count, pool),
+        one = c.reveal === 'one';
+      if (document.activeElement !== names) names.value = c.names;
+      if (document.activeElement !== min) min.value = c.min;
+      if (document.activeElement !== max) max.value = c.max;
+      if (document.activeElement !== count) count.value = c.count;
+      const seg = (box, path, options) =>
+        box.replaceChildren(
+          ...options.map(([id, label, title]) =>
+            h(
+              'button',
+              {
+                class: get(path) === id ? 'active' : '',
+                title,
+                onclick: () => patch({ [path]: id }),
+              },
+              label,
+            ),
+          ),
+        );
+      const get = (path) => c[path.split('.')[1]];
+      seg(what, 'raffle.mode', [
+        ['names', 'Nomes', 'Sorteia nomes da lista abaixo'],
+        ['numbers', 'Números', 'Sorteia números de um intervalo'],
+      ]);
+      seg(how, 'raffle.reveal', [
+        ['all', 'Todos de uma vez', 'Cada clique em "Sortear" sorteia todos de novo'],
+        ['one', 'Um de cada vez', 'Cada clique em "Sortear" revela mais um'],
+      ]);
+      names.classList.toggle('hidden', numbers);
+      root.querySelector('.raffleRange').classList.toggle('hidden', !numbers);
+      info.textContent = numbers
+        ? t('{n} números no intervalo', { n: pool })
+        : t('{n} nomes na lista', { n: pool });
+      // One at a time: the button says there is another one to come, until all are out.
+      const done = one && total > 0 && winners.length >= total;
+      draw.textContent = t(one && winners.length && !done ? 'Sortear o próximo' : 'Sortear');
+      draw.disabled = done;
+      result.replaceChildren(
+        ...(winners.length
+          ? [
+              h(
+                'b',
+                {},
+                one && total > 1
+                  ? `${t('Sorteados')} ${winners.length} / ${total}`
+                  : t('Sorteados'),
+              ),
+              h(
+                'ol',
+                { 'data-raw': '' },
+                winners.map((w) => h('li', { 'data-raw': '' }, w)),
+              ),
+            ]
+          : []),
+      );
+    },
+  };
+}
+
 // ---------- Order of service ----------
 function buildRundown() {
   const go = (action, query = '') => command(`/api/rundown/${action}${query}`);
@@ -1234,6 +1377,7 @@ function buildRundown() {
 const BUILD = {
   rundown: buildRundown,
   countdown: buildCountdown,
+  raffle: buildRaffle,
   lower: buildLower,
   comment: buildComment,
   card: buildCard,

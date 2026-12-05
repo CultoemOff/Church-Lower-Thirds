@@ -1,6 +1,6 @@
-**Church Lower Thirds 1.2** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
+**Church Lower Thirds 1.3** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
 
-Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.2: the control panel can be opened on another computer, tablet or phone of the same network, with an access code (and a QR code that carries it) and an optional password.
+Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.3: a raffle that draws names from a list or numbers from a range, all at once or one at a time, on a large card.
 
 ### Download
 
@@ -13,6 +13,14 @@ Free lower thirds & overlays for church live streams in OBS Studio, for **Window
 
 - **Windows:** se o SmartScreen avisar, clique em **Mais informações › Executar assim mesmo**.
 - **macOS:** o pacote ainda não é assinado pela Apple. No macOS 15 ou mais novo, abra **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; no 13 e no 14, clique no arquivo com o botão direito e escolha **Abrir**.
+
+### Novidades da 1.3
+
+- **Sorteador.** Um elemento novo, grande como o cartão de ofertas e dízimos: sorteia **nomes de uma lista** (um por linha) ou **números de um intervalo** (de 1 a 500, por exemplo).
+- **Quantos e como.** Escolha quantos serão sorteados e se aparecem **todos de uma vez** ou **um de cada vez**, a cada clique em "Sortear". A mesma linha da lista não sai duas vezes no mesmo sorteio; "Novo sorteio" começa de novo.
+- **Suspense.** Os nomes correm por alguns segundos antes de parar (o tempo é ajustável, e em 0 o resultado aparece na hora).
+- **Vem desativado.** Para usar, ligue "Sorteio" nas configurações (o olho ao lado do nome): a aba "Sorteio" aparece no painel do OBS. A fonte nova do OBS se chama "Raffle"; quem usa "All Elements" não precisa adicionar nada.
+- **Stream Deck:** há endereços para sortear, começar um novo sorteio e mostrar ou esconder o cartão, em **Configurações › OBS e atalhos**.
 
 ### Novidades da 1.2
 

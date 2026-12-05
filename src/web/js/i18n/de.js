@@ -491,6 +491,53 @@ export default {
     'Wer das Bedienfeld schon auf einem anderen Gerät geöffnet hat, verliert den Zugriff und muss den neuen Code eingeben. Fortfahren?',
   'Copia o endereço para abrir no outro computador':
     'Kopiert die Adresse zum Öffnen auf dem anderen Computer',
+  Sorteio: 'Verlosung',
+  'Sorteador: nomes de uma lista ou números de um intervalo':
+    'Verlosung: Namen aus einer Liste oder Zahlen aus einem Bereich',
+  'Um nome por linha': 'Ein Name pro Zeile',
+  'Menor número': 'Kleinste Zahl',
+  'Maior número': 'Größte Zahl',
+  'Quantos serão sorteados': 'Wie viele gezogen werden',
+  'Sorteia agora e mostra o resultado na tela':
+    'Zieht jetzt und zeigt das Ergebnis auf dem Bildschirm',
+  Sortear: 'Ziehen',
+  De: 'Von',
+  até: 'bis',
+  Sorteados: 'Gezogen',
+  'Esquece quem foi sorteado e começa de novo': 'Vergisst, wer gezogen wurde, und beginnt von vorn',
+  'Novo sorteio': 'Neue Verlosung',
+  'Sorteia nomes da lista abaixo': 'Zieht Namen aus der Liste unten',
+  'Sorteia números de um intervalo': 'Zieht Zahlen aus einem Bereich',
+  'Todos de uma vez': 'Alle auf einmal',
+  'Cada clique em "Sortear" sorteia todos de novo': 'Jeder Klick auf "Ziehen" zieht alle neu',
+  'Um de cada vez': 'Einzeln',
+  'Cada clique em "Sortear" revela mais um': 'Jeder Klick auf "Ziehen" deckt einen weiteren auf',
+  '{n} números no intervalo': '{n} Zahlen im Bereich',
+  '{n} nomes na lista': '{n} Namen in der Liste',
+  'Sortear o próximo': 'Nächsten ziehen',
+  'Sorteador de nomes ou de números, num cartão grande.':
+    'Verlosung von Namen oder Zahlen auf einer großen Karte.',
+  'O sorteio é feito no painel do OBS (aba "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.':
+    'Die Verlosung wird im OBS-Bedienfeld (Tab "Verlosung") oder mit einer Stream-Deck-Taste ausgelöst. Das Programm zieht, und alle Quellen zeigen dasselbe Ergebnis. Jede Zeile der Liste wird in derselben Verlosung nur einmal gezogen.',
+  'O que sortear': 'Was gezogen wird',
+  'Nomes de uma lista': 'Namen aus einer Liste',
+  'Números de um intervalo': 'Zahlen aus einem Bereich',
+  'Quantos sorteados': 'Wie viele Gewinner',
+  'Como revelar': 'Wie aufgedeckt wird',
+  'Um de cada vez, a cada clique em "Sortear"': 'Einzeln, bei jedem Klick auf "Ziehen"',
+  'Suspense antes de revelar': 'Spannung vor dem Aufdecken',
+  'Por quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece na hora.':
+    'Wie viele Sekunden die Namen laufen, bevor sie anhalten. Bei 0 erscheint das Ergebnis sofort.',
+  'Lista de nomes (um por linha)': 'Namensliste (einer pro Zeile)',
+  'Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.':
+    'Jede Zeile ist ein Los: Ein Name, der in zwei Zeilen steht, hat zwei Chancen und kann zweimal gezogen werden. Die Liste kann auch im OBS-Bedienfeld eingefügt werden.',
+  'Sorteio: sortear': 'Verlosung: ziehen',
+  'Sorteio: novo sorteio': 'Verlosung: neue Verlosung',
+  'Sorteio: mostrar / esconder o cartão': 'Verlosung: Karte ein- / ausblenden',
+  'A lista do sorteio está vazia: escreva os nomes, um por linha.':
+    'Die Liste der Verlosung ist leer: Schreiben Sie die Namen, einen pro Zeile.',
+  'Todos já foram sorteados. Clique em "Novo sorteio" para começar de novo.':
+    'Es wurden schon alle gezogen. Klicken Sie auf "Neue Verlosung", um von vorn zu beginnen.',
   'No ar agora': 'Jetzt im Bild',
   'No ar': 'Im Bild',
   'Fora do ar': 'Nicht im Bild',

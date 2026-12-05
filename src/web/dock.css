@@ -872,3 +872,53 @@ footer {
 .remote .localOnly {
   display: none !important;
 }
+
+/* Raffle */
+.editor.raffle textarea.raffleNames {
+  min-height: 62px;
+  resize: vertical;
+  line-height: 1.35;
+}
+.raffleRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.raffleRow > span {
+  flex: none;
+  font-size: 11px;
+  color: var(--muted);
+}
+.raffleRow input {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.raffleCount input {
+  flex: 0 0 54px;
+}
+.raffleCount .seg {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.raffleCount .seg button {
+  padding: 6px 4px;
+  white-space: nowrap;
+}
+.raffleResult {
+  min-height: 0;
+  overflow-y: auto;
+}
+.raffleResult b {
+  display: block;
+  margin: 0 0 3px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.raffleResult ol {
+  margin: 0;
+  padding-left: 24px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.5;
+}
