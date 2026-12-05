@@ -47,6 +47,7 @@ Name: "es"; MessagesFile: "compiler:Languages\Spanish.isl"
 Name: "en"; MessagesFile: "compiler:Default.isl"
 Name: "it"; MessagesFile: "compiler:Languages\Italian.isl"
 Name: "de"; MessagesFile: "compiler:Languages\German.isl"
+Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
 
 [CustomMessages]
 ptbr.FolderTitle=Pasta dos seus arquivos
@@ -85,6 +86,12 @@ de.FolderHelp=Church Lower Thirds legt in diesem Ordner Ihre Einstellungen, die 
 de.Shortcuts=Verknüpfungen:
 de.DesktopIcon=Desktop-Verknüpfung erstellen
 de.OpenSettings=Church Lower Thirds öffnen (mit der Schritt-für-Schritt-Anleitung für OBS)
+fr.FolderTitle=Dossier de vos fichiers
+fr.FolderSub=Où garder les réglages et les fichiers pour OBS Studio ?
+fr.FolderHelp=Church Lower Thirds garde dans ce dossier vos réglages, les noms, les images et les fichiers que vous ajoutez comme source dans OBS Studio.%n%nL'idéal est de choisir un endroit facile à retrouver au moment de l'indiquer dans OBS et qui fait partie de vos sauvegardes, comme Documents ou un dossier synchronisé (OneDrive, Google Drive).%n%nChaque utilisateur de Windows a son propre dossier et ses propres réglages : l'un ne modifie pas ceux de l'autre.
+fr.Shortcuts=Raccourcis :
+fr.DesktopIcon=Créer un raccourci sur le bureau
+fr.OpenSettings=Ouvrir Church Lower Thirds (avec le pas à pas d'OBS)
 
 [Files]
 Source: "..\package\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs

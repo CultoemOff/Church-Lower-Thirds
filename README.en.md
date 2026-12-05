@@ -105,7 +105,7 @@ During the service the operator only uses the panel, without leaving OBS.
 
 ![The Church Lower Thirds panel next to the OBS output: one click on the name and on the switches brings each element on and off screen](docs/media/painel-dock-obs.gif)
 
-_On the left, the panel; on the right, what goes on air. (The interface is shown in Portuguese; it is also available in English, Spanish, Italian and German.)_
+_On the left, the panel; on the right, what goes on air. (The interface is shown in Portuguese; it is also available in English, Spanish, French, Italian and German.)_
 
 ## The settings: look and content
 
@@ -142,7 +142,7 @@ The settings open in the browser (`http://127.0.0.1:8795/settings`, or through t
 | Stream Deck & Companion | HTTP addresses to show and hide the elements, no plugin needed                                     |
 | Sharing                 | Custom styles and profiles travel in a file from one church to another                             |
 | Updates                 | The program tells you when there is a new version and updates with one click                       |
-| Languages               | Portuguese (Brazil and Portugal), English, Spanish, Italian and German                             |
+| Languages               | Portuguese (Brazil and Portugal), English, Spanish, French, Italian and German                     |
 
 ## Where your files are
 

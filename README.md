@@ -180,7 +180,7 @@ _Os modelos aparecem como vão ficar, já com o nome e o logo da igreja._
 | Stream Deck e Companion | Endereços HTTP para mostrar e esconder os elementos, sem plugin                                                  |
 | Compartilhamento        | Modelos próprios e perfis viajam em arquivo de uma igreja a outra                                                |
 | Atualização             | O programa avisa quando há versão nova e atualiza com um clique                                                  |
-| Idiomas                 | Português (Brasil e Portugal), inglês, espanhol, italiano e alemão                                               |
+| Idiomas                 | Português (Brasil e Portugal), inglês, espanhol, francês, italiano e alemão                                      |
 
 ## Onde ficam os seus arquivos
 

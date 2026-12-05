@@ -5,6 +5,7 @@ import en from '../src/web/js/i18n/en.js';
 import es from '../src/web/js/i18n/es.js';
 import it from '../src/web/js/i18n/it.js';
 import de from '../src/web/js/i18n/de.js';
+import fr from '../src/web/js/i18n/fr.js';
 import ptPT from '../src/web/js/i18n/pt-PT.js';
 
 const keys: string[] = JSON.parse(
@@ -12,9 +13,9 @@ const keys: string[] = JSON.parse(
 );
 const marks = (s: string) => (s.match(/\{\w+\}/g) || []).sort().join();
 
-test('every text has an English, Spanish, Italian and German translation', () => {
+test('every text has an English, Spanish, Italian, German and French translation', () => {
   assert.ok(keys.length > 400);
-  for (const [name, dict] of Object.entries({ en, es, it, de }) as [
+  for (const [name, dict] of Object.entries({ en, es, it, de, fr }) as [
     string,
     Record<string, string>,
   ][]) {

@@ -3,231 +3,270 @@ Raffle
 Sorteo
 Sorteggio
 Verlosung
+Tirage
 
 Sorteador: nomes de uma lista ou números de um intervalo
 Raffle: names from a list or numbers from a range
 Sorteador: nombres de una lista o números de un intervalo
 Sorteggio: nomi di un elenco o numeri di un intervallo
 Verlosung: Namen aus einer Liste oder Zahlen aus einem Bereich
+Tirage au sort : des noms d'une liste ou des nombres d'un intervalle
 
 Um nome por linha
 One name per line
 Un nombre por línea
 Un nome per riga
 Ein Name pro Zeile
+Un nom par ligne
 
 Menor número
 Lowest number
 Número más bajo
 Numero più basso
 Kleinste Zahl
+Plus petit nombre
 
 Maior número
 Highest number
 Número más alto
 Numero più alto
 Größte Zahl
+Plus grand nombre
 
 Quantos serão sorteados
 How many will be drawn
 Cuántos se sortearán
 Quanti saranno estratti
 Wie viele gezogen werden
+Combien seront tirés au sort
 
 Sorteia agora e mostra o resultado na tela
 Draws now and shows the result on screen
 Sortea ahora y muestra el resultado en pantalla
 Estrae adesso e mostra il risultato sullo schermo
 Zieht jetzt und zeigt das Ergebnis auf dem Bildschirm
+Tire au sort maintenant et affiche le résultat à l'écran
 
 Sortear
 Draw
 Sortear
 Estrai
 Ziehen
+Tirer au sort
 
 De
 From
 De
 Da
 Von
+De
 
 até
 to
 hasta
 a
 bis
+à
 
 Sorteados
 Drawn
 Sorteados
 Estratti
 Gezogen
+Tirés au sort
 
 Esquece quem foi sorteado e começa de novo
 Forgets who was drawn and starts again
 Olvida quién fue sorteado y empieza de nuevo
 Dimentica chi è stato estratto e ricomincia
 Vergisst, wer gezogen wurde, und beginnt von vorn
+Oublie qui a été tiré et recommence
 
 Novo sorteio
 New raffle
 Nuevo sorteo
 Nuovo sorteggio
 Neue Verlosung
+Nouveau tirage
 
 Sorteia nomes da lista abaixo
 Draws names from the list below
 Sortea nombres de la lista de abajo
 Estrae nomi dall'elenco qui sotto
 Zieht Namen aus der Liste unten
+Tire au sort des noms de la liste ci-dessous
 
 Sorteia números de um intervalo
 Draws numbers from a range
 Sortea números de un intervalo
 Estrae numeri da un intervallo
 Zieht Zahlen aus einem Bereich
+Tire au sort des nombres d'un intervalle
 
 Todos de uma vez
 All at once
 Todos a la vez
 Tutti insieme
 Alle auf einmal
+Tous d'un coup
 
 Cada clique em "Sortear" sorteia todos de novo
 Each click on "Draw" draws everyone again
 Cada clic en "Sortear" sortea a todos de nuevo
 Ogni clic su "Estrai" estrae di nuovo tutti
 Jeder Klick auf "Ziehen" zieht alle neu
+Chaque clic sur « Tirer au sort » tire de nouveau tout le monde
 
 Um de cada vez
 One at a time
 Uno a la vez
 Uno alla volta
 Einzeln
+Un par un
 
 Cada clique em "Sortear" revela mais um
 Each click on "Draw" reveals one more
 Cada clic en "Sortear" revela uno más
 Ogni clic su "Estrai" ne rivela un altro
 Jeder Klick auf "Ziehen" deckt einen weiteren auf
+Chaque clic sur « Tirer au sort » en révèle un de plus
 
 {n} números no intervalo
 {n} numbers in the range
 {n} números en el intervalo
 {n} numeri nell'intervallo
 {n} Zahlen im Bereich
+{n} nombres dans l'intervalle
 
 {n} nomes na lista
 {n} names in the list
 {n} nombres en la lista
 {n} nomi nell'elenco
 {n} Namen in der Liste
+{n} noms dans la liste
 
 Sortear o próximo
 Draw the next one
 Sortear el siguiente
 Estrai il prossimo
 Nächsten ziehen
+Tirer le suivant
 
 Sorteador de nomes ou de números, num cartão grande.
 A raffle of names or numbers, on a large card.
 Sorteador de nombres o de números, en una tarjeta grande.
 Sorteggio di nomi o di numeri, su una scheda grande.
 Verlosung von Namen oder Zahlen auf einer großen Karte.
+Un tirage au sort de noms ou de nombres, sur une grande carte.
 
 O sorteio é feito no painel do OBS (aba "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.
 The raffle is run from the OBS panel ("Raffle" tab) or by a Stream Deck key. The program does the drawing, and every source shows the same result. Each line of the list comes out only once in the same raffle.
 El sorteo se hace en el panel de OBS (pestaña "Sorteo") o con una tecla del Stream Deck. Quien sortea es el programa, y todas las fuentes muestran el mismo resultado. Cada línea de la lista sale una sola vez en el mismo sorteo.
 Il sorteggio si fa dal pannello di OBS (scheda "Sorteggio") o con un tasto dello Stream Deck. È il programma a estrarre, e tutte le fonti mostrano lo stesso risultato. Ogni riga dell'elenco esce una sola volta nello stesso sorteggio.
 Die Verlosung wird im OBS-Bedienfeld (Tab "Verlosung") oder mit einer Stream-Deck-Taste ausgelöst. Das Programm zieht, und alle Quellen zeigen dasselbe Ergebnis. Jede Zeile der Liste wird in derselben Verlosung nur einmal gezogen.
+Le tirage se fait depuis le panneau d'OBS (onglet « Tirage ») ou par une touche du Stream Deck. C'est le programme qui tire au sort, et toutes les sources affichent le même résultat. Chaque ligne de la liste ne sort qu'une seule fois dans le même tirage.
 
 O que sortear
 What to draw
 Qué sortear
 Cosa estrarre
 Was gezogen wird
+Que tirer au sort
 
 Nomes de uma lista
 Names from a list
 Nombres de una lista
 Nomi di un elenco
 Namen aus einer Liste
+Noms d'une liste
 
 Números de um intervalo
 Numbers from a range
 Números de un intervalo
 Numeri di un intervallo
 Zahlen aus einem Bereich
+Nombres d'un intervalle
 
 Quantos sorteados
 How many winners
 Cuántos sorteados
 Quanti estratti
 Wie viele Gewinner
+Combien de gagnants
 
 Como revelar
 How to reveal
 Cómo revelar
 Come rivelare
 Wie aufgedeckt wird
+Comment révéler
 
 Um de cada vez, a cada clique em "Sortear"
 One at a time, on each click on "Draw"
 Uno a la vez, con cada clic en "Sortear"
 Uno alla volta, a ogni clic su "Estrai"
 Einzeln, bei jedem Klick auf "Ziehen"
+Un par un, à chaque clic sur « Tirer au sort »
 
 Suspense antes de revelar
 Suspense before revealing
 Suspense antes de revelar
 Suspense prima di rivelare
 Spannung vor dem Aufdecken
+Suspense avant de révéler
 
 Por quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece na hora.
 For how many seconds the names run before stopping. At 0, the result appears at once.
 Durante cuántos segundos corren los nombres antes de detenerse. En 0, el resultado aparece al instante.
 Per quanti secondi i nomi scorrono prima di fermarsi. A 0, il risultato appare subito.
 Wie viele Sekunden die Namen laufen, bevor sie anhalten. Bei 0 erscheint das Ergebnis sofort.
+Pendant combien de secondes les noms défilent avant de s'arrêter. À 0, le résultat apparaît tout de suite.
 
 Lista de nomes (um por linha)
 List of names (one per line)
 Lista de nombres (uno por línea)
 Elenco dei nomi (uno per riga)
 Namensliste (einer pro Zeile)
+Liste de noms (un par ligne)
 
 Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.
 Each line is one entry: a name written on two lines has two chances and can come out twice. The list can also be pasted in the OBS panel.
 Cada línea es una participación: un nombre escrito en dos líneas tiene dos oportunidades y puede salir dos veces. La lista también se puede pegar en el panel de OBS.
 Ogni riga è una partecipazione: un nome scritto su due righe ha due possibilità e può uscire due volte. L'elenco si può incollare anche nel pannello di OBS.
 Jede Zeile ist ein Los: Ein Name, der in zwei Zeilen steht, hat zwei Chancen und kann zweimal gezogen werden. Die Liste kann auch im OBS-Bedienfeld eingefügt werden.
+Chaque ligne est une participation : un nom écrit sur deux lignes a deux chances et peut sortir deux fois. La liste peut aussi être collée dans le panneau d'OBS.
 
 Sorteio: sortear
 Raffle: draw
 Sorteo: sortear
 Sorteggio: estrai
 Verlosung: ziehen
+Tirage au sort : tirer
 
 Sorteio: novo sorteio
 Raffle: new raffle
 Sorteo: nuevo sorteo
 Sorteggio: nuovo sorteggio
 Verlosung: neue Verlosung
+Tirage au sort : nouveau tirage
 
 Sorteio: mostrar / esconder o cartão
 Raffle: show / hide the card
 Sorteo: mostrar / ocultar la tarjeta
 Sorteggio: mostra / nascondi la scheda
 Verlosung: Karte ein- / ausblenden
+Tirage au sort : afficher / masquer la carte
 
 A lista do sorteio está vazia: escreva os nomes, um por linha.
 The raffle list is empty: write the names, one per line.
 La lista del sorteo está vacía: escriba los nombres, uno por línea.
 L'elenco del sorteggio è vuoto: scrivi i nomi, uno per riga.
 Die Liste der Verlosung ist leer: Schreiben Sie die Namen, einen pro Zeile.
+La liste du tirage est vide : écrivez les noms, un par ligne.
 
 Todos já foram sorteados. Clique em "Novo sorteio" para começar de novo.
 Everyone was already drawn. Click "New raffle" to start again.
 Ya se sortearon todos. Haga clic en "Nuevo sorteo" para empezar de nuevo.
 Sono già stati estratti tutti. Fai clic su "Nuovo sorteggio" per ricominciare.
 Es wurden schon alle gezogen. Klicken Sie auf "Neue Verlosung", um von vorn zu beginnen.
+Tout le monde a déjà été tiré au sort. Cliquez sur « Nouveau tirage » pour recommencer.

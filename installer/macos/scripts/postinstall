@@ -32,6 +32,7 @@ if [ ! -f "$data/install.json" ]; then
       en*) language=en; break ;;
       it*) language=it; break ;;
       de*) language=de; break ;;
+      fr*) language=fr; break ;;
     esac
   done
   printf '{"language":"%s"}\n' "$language" > "$data/install.json"

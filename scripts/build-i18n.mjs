@@ -1,6 +1,6 @@
 // Builds src/web/js/i18n/*.js from i18n/strings-*.txt.
-// Each entry there is five lines: Portuguese (Brazil) = the text used in the code, then
-// English, Spanish, Italian and German; entries are separated by a blank line.
+// Each entry there is six lines: Portuguese (Brazil) = the text used in the code, then
+// English, Spanish, Italian, German and French; entries are separated by a blank line.
 // European Portuguese is derived from the Brazilian text by the word rules below, plus
 // the hand-written entries of i18n/pt-PT.txt (two lines each: Brazil, Portugal).
 //   node scripts/build-i18n.mjs
@@ -15,15 +15,15 @@ const blocks = (file) =>
     .map((b) => b.split(/\r?\n/).filter((l) => l.trim()))
     .filter((b) => b.length);
 
-const LANGS = ['en', 'es', 'it', 'de'];
+const LANGS = ['en', 'es', 'it', 'de', 'fr'];
 const dict = Object.fromEntries(LANGS.map((l) => [l, {}]));
 const keys = [];
 for (const file of readdirSync(join(root, 'i18n'))
   .filter((f) => /^strings-.*\.txt$/.test(f))
   .sort())
   for (const b of blocks(file)) {
-    if (b.length !== 5)
-      throw new Error(`${file}: entry "${b[0]}" has ${b.length} lines, expected 5`);
+    if (b.length !== 6)
+      throw new Error(`${file}: entry "${b[0]}" has ${b.length} lines, expected 6`);
     if (keys.includes(b[0])) throw new Error(`${file}: "${b[0]}" appears twice`);
     keys.push(b[0]);
     const marks = (s) => (s.match(/\{\w+\}/g) || []).sort().join();

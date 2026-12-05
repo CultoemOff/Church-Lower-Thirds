@@ -3,237 +3,277 @@ Advanced settings: opens in the browser (models, colors, fonts, giving, logo)
 Ajustes avanzados: se abre en el navegador (modelos, colores, fuentes, ofrendas, logo)
 Impostazioni avanzate: si apre nel browser (modelli, colori, caratteri, offerte, logo)
 Erweiterte Einstellungen: öffnet sich im Browser (Vorlagen, Farben, Schriften, Spenden, Logo)
+Réglages avancés : s'ouvrent dans le navigateur (modèles, couleurs, polices, dons, logo)
 
 Endereços para o OBS, tutorial, resoluções e atalhos.
 Addresses for OBS, tutorial, resolutions and shortcuts.
 Direcciones para OBS, tutorial, resoluciones y atajos.
 Indirizzi per OBS, tutorial, risoluzioni e scorciatoie.
 Adressen für OBS, Anleitung, Auflösungen und Kurzbefehle.
+Adresses pour OBS, tutoriel, résolutions et raccourcis.
 
 Salvar e restaurar tudo num arquivo, ou voltar às configurações iniciais.
 Save and restore everything in a file, or go back to the initial settings.
 Guardar y restaurar todo en un archivo, o volver a los ajustes iniciales.
 Salva e ripristina tutto in un file, oppure torna alle impostazioni iniziali.
 Alles in einer Datei sichern und wiederherstellen oder zu den Anfangseinstellungen zurückkehren.
+Enregistrez et restaurez tout dans un fichier, ou revenez aux réglages initiaux.
 
 Minimalista
 Minimalist
 Minimalista
 Minimalista
 Minimalistisch
+Minimaliste
 
 Quase só texto, com uma linha fina: discreto, para não disputar com a imagem
 Almost only text, with a thin line: discreet, so it does not compete with the picture
 Casi solo texto, con una línea fina: discreto, para no competir con la imagen
 Quasi solo testo, con una linea sottile: discreto, per non competere con l'immagine
 Fast nur Text mit einer feinen Linie: dezent, damit es dem Bild nicht die Schau stiehlt
+Presque que du texte, avec une fine ligne : discret, pour ne pas concurrencer l'image
 
 Luz da manhã
 Morning light
 Luz de la mañana
 Luce del mattino
 Morgenlicht
+Lumière du matin
 
 Neon
 Neon
 Neón
 Neon
 Neon
+Néon
 
 Arena
 Arena
 Arena
 Arena
 Arena
+Arène
 
 Jardim
 Garden
 Jardín
 Giardino
 Garten
+Jardin
 
 Aplicativo de pagamento por telefone ou código
 Payment app by phone number or code
 Aplicación de pago por teléfono o código
 App di pagamento tramite telefono o codice
 Bezahl-App per Telefonnummer oder Code
+Application de paiement par numéro de téléphone ou code
 
 Nome do aplicativo
 App name
 Nombre de la aplicación
 Nome dell'app
 Name der App
+Nom de l'application
 
 O aplicativo que as pessoas usam no seu país para enviar dinheiro pelo celular.
 The app people in your country use to send money from their phone.
 La aplicación que la gente usa en su país para enviar dinero desde el móvil.
 L'app che le persone usano nel tuo paese per inviare denaro dal telefono.
 Die App, mit der man in Ihrem Land Geld per Handy sendet.
+L'application que les gens de votre pays utilisent pour envoyer de l'argent depuis leur téléphone.
 
 Telefone, código ou e-mail que recebe
 Phone, code or e-mail that receives
 Teléfono, código o correo que recibe
 Telefono, codice o e-mail che riceve
 Telefonnummer, Code oder E-Mail des Empfängers
+Téléphone, code ou e-mail qui reçoit
 
 Imagem do QR Code (opcional)
 QR code image (optional)
 Imagen del código QR (opcional)
 Immagine del codice QR (facoltativa)
 QR-Code-Bild (optional)
+Image du QR code (facultatif)
 
 Escolha como a sua igreja recebe dízimos e ofertas. O QR Code e os dados aparecem no cartão e nos nomes marcados com "Contribuição da igreja".
 Choose how your church receives tithes and offerings. The QR code and the details appear on the card and on the names marked "Church giving".
 Elija cómo recibe su iglesia diezmos y ofrendas. El código QR y los datos aparecen en la tarjeta y en los nombres marcados con "Ofrenda de la iglesia".
 Scegli come la tua chiesa riceve decime e offerte. Il codice QR e i dati compaiono nella scheda e nei nomi contrassegnati con "Offerta della chiesa".
 Wählen Sie, wie Ihre Gemeinde Zehnten und Kollekte erhält. QR-Code und Angaben erscheinen auf der Karte und bei den Namen mit „Spende an die Gemeinde“.
+Choisissez comment votre église reçoit les dîmes et les offrandes. Le QR code et les informations apparaissent sur la carte et sur les noms marqués « Dons de l'église ».
 
 Abre o assistente no passo do OBS
 Opens the assistant at the OBS step
 Abre el asistente en el paso de OBS
 Apre l'assistente al passo di OBS
 Öffnet den Assistenten beim OBS-Schritt
+Ouvre l'assistant à l'étape d'OBS
 
 Abrir o tutorial ilustrado
 Open the illustrated tutorial
 Abrir el tutorial ilustrado
 Apri il tutorial illustrato
 Bebilderte Anleitung öffnen
+Ouvrir le tutoriel illustré
 
 1. O painel de controle (dock)
 1. The control panel (dock)
 1. El panel de control (dock)
 1. Il pannello di controllo (dock)
 1. Das Bedienfeld (Dock)
+1. Le panneau de contrôle (dock)
 
 2. Os gráficos (fonte de navegador)
 2. The graphics (browser source)
 2. Los gráficos (fuente de navegador)
 2. La grafica (sorgente browser)
 2. Die Grafiken (Browserquelle)
+2. Les graphismes (source navigateur)
 
 Restaurar as configurações iniciais
 Restore the initial settings
 Restaurar los ajustes iniciales
 Ripristina le impostazioni iniziali
 Anfangseinstellungen wiederherstellen
+Restaurer les réglages initiaux
 
 Apaga tudo o que foi configurado: nomes, textos, tema, contribuição, posições e listas salvas. O programa volta a como estava na primeira vez e o assistente de configuração abre de novo.
 Erases everything that was set up: names, texts, theme, giving, positions and saved lists. The program goes back to how it was the first time and the setup assistant opens again.
 Borra todo lo configurado: nombres, textos, tema, ofrenda, posiciones y listas guardadas. El programa vuelve a como estaba la primera vez y el asistente de configuración se abre de nuevo.
 Cancella tutto ciò che è stato configurato: nomi, testi, tema, offerta, posizioni ed elenchi salvati. Il programma torna com'era la prima volta e l'assistente di configurazione si riapre.
 Löscht alles Eingerichtete: Namen, Texte, Design, Spende, Positionen und gespeicherte Listen. Das Programm ist wieder wie beim ersten Start und der Einrichtungsassistent öffnet sich erneut.
+Efface tout ce qui a été configuré : noms, textes, thème, dons, positions et listes enregistrées. Le programme revient à son état de la première fois et l'assistant de configuration s'ouvre de nouveau.
 
 Não dá para desfazer. Salve um backup antes, se quiser guardar o que tem hoje.
 This cannot be undone. Save a backup first if you want to keep what you have today.
 No se puede deshacer. Guarde una copia de seguridad antes si quiere conservar lo que tiene hoy.
 Non si può annullare. Salva prima un backup se vuoi conservare ciò che hai oggi.
 Das lässt sich nicht rückgängig machen. Vorher eine Sicherung speichern, um den heutigen Stand zu behalten.
+Cette action est irréversible. Enregistrez d'abord une sauvegarde si vous voulez garder ce que vous avez aujourd'hui.
 
 Apagar tudo e recomeçar
 Erase everything and start over
 Borrar todo y empezar de nuevo
 Cancella tutto e ricomincia
 Alles löschen und neu beginnen
+Tout effacer et recommencer
 
 Só abrir o assistente
 Just open the assistant
 Solo abrir el asistente
 Apri solo l'assistente
 Nur den Assistenten öffnen
+Ouvrir seulement l'assistant
 
 1. Painel de controle: dock do OBS
 1. Control panel: OBS dock
 1. Panel de control: dock de OBS
 1. Pannello di controllo: dock di OBS
 1. Bedienfeld: OBS-Dock
+1. Panneau de contrôle : dock d'OBS
 
 2. Gráficos: fonte de navegador com todos os elementos
 2. Graphics: browser source with every element
 2. Gráficos: fuente de navegador con todos los elementos
 2. Grafica: sorgente browser con tutti gli elementi
 2. Grafiken: Browserquelle mit allen Elementen
+2. Graphismes : source navigateur avec tous les éléments
 
 Apagar TODAS as configurações, nomes e textos e recomeçar do zero? Isto não pode ser desfeito.
 Erase ALL settings, names and texts and start from scratch? This cannot be undone.
 ¿Borrar TODOS los ajustes, nombres y textos y empezar de cero? Esto no se puede deshacer.
 Cancellare TUTTE le impostazioni, i nomi e i testi e ricominciare da zero? Non si può annullare.
 ALLE Einstellungen, Namen und Texte löschen und von vorn beginnen? Das lässt sich nicht rückgängig machen.
+Effacer TOUS les réglages, noms et textes et repartir de zéro ? Cette action est irréversible.
 
 Configurações iniciais restauradas.
 Initial settings restored.
 Ajustes iniciales restaurados.
 Impostazioni iniziali ripristinate.
 Anfangseinstellungen wiederhergestellt.
+Réglages initiaux restaurés.
 
 O assistente leva uns cinco minutos. Dá para pular um passo, ir direto a outro pela lista ao lado ou pular o assistente inteiro.
 The assistant takes about five minutes. You can skip a step, jump straight to another one from the list on the side, or skip the whole assistant.
 El asistente lleva unos cinco minutos. Puede saltar un paso, ir directo a otro desde la lista de al lado o saltar el asistente entero.
 L'assistente richiede circa cinque minuti. Puoi saltare un passo, andare direttamente a un altro dall'elenco a lato o saltare tutto l'assistente.
 Der Assistent dauert etwa fünf Minuten. Sie können einen Schritt überspringen, über die Liste direkt zu einem anderen gehen oder den ganzen Assistenten überspringen.
+L'assistant prend environ cinq minutes. Vous pouvez passer une étape, aller directement à une autre depuis la liste sur le côté, ou passer tout l'assistant.
 
 Deixa este passo para depois
 Leaves this step for later
 Deja este paso para después
 Lascia questo passo per dopo
 Verschiebt diesen Schritt auf später
+Laisse cette étape pour plus tard
 
 Pular este passo
 Skip this step
 Saltar este paso
 Salta questo passo
 Schritt überspringen
+Passer cette étape
 
 Docks de navegador personalizados
 Custom Browser Docks
 Paneles de navegador personalizados
 Pannelli browser personalizzati
 Benutzerdefinierte Browser-Docks
+Docks de navigateur personnalisés
 
 Aplicar
 Apply
 Aplicar
 Applica
 Anwenden
+Appliquer
 
 Cenas
 Scenes
 Escenas
 Scene
 Szenen
+Scènes
 
 Fontes
 Sources
 Fuentes
 Fonti
 Quellen
+Sources
 
 Navegador
 Browser
 Navegador
 Browser
 Browser
+Navigateur
 
 Propriedades
 Properties
 Propiedades
 Proprietà
 Eigenschaften
+Propriétés
 
 Altura
 Height
 Alto
 Altezza
 Höhe
+Hauteur
 
 Câmera
 Camera
 Cámara
 Telecamera
 Kamera
+Caméra
 
 Docks
 Docks
 Paneles
 Pannelli
+Docks
 Docks

@@ -372,7 +372,15 @@ function nextMessage(first = false) {
     span.classList.remove('swap');
   }, 380);
 }
-const LOCALES = { 'pt-BR': 'pt-BR', 'pt-PT': 'pt-PT', es: 'es', en: 'en-US', it: 'it', de: 'de' };
+const LOCALES = {
+  'pt-BR': 'pt-BR',
+  'pt-PT': 'pt-PT',
+  es: 'es',
+  en: 'en-US',
+  it: 'it',
+  de: 'de',
+  fr: 'fr',
+};
 const locale = () => LOCALES[config.language] || navigator.language || 'pt-BR';
 function tick() {
   if (!config) return;
