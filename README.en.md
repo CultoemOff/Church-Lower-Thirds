@@ -28,6 +28,7 @@ Nine elements. Each one is switched on and off by itself, and all of them follow
 | Social             | "Follow us" with each network's handle, one at a time or in sequence                     |
 | Comments           | A comment typed live, with the name of who wrote it                                      |
 | Countdown          | The time left until the service starts                                                   |
+| Raffle             | Draws names from a list or numbers from a range, on a large card                         |
 | Logo               | The church logo fixed in a corner                                                        |
 
 ![Church Lower Thirds on air: the preacher's name, the badge with "live" and the time, the giving QR code and the ticker](docs/media/elementos.jpg)

@@ -43,6 +43,7 @@ São nove elementos. Cada um liga e desliga sozinho, e todos seguem o mesmo tema
 | Redes sociais       | "Siga-nos" com o @ de cada rede, uma por vez ou em sequência                            |
 | Comentários         | Um comentário digitado na hora, com o nome de quem escreveu                             |
 | Contagem regressiva | O tempo que falta para o culto começar                                                  |
+| Sorteio             | Sorteador de nomes de uma lista ou de números de um intervalo, num cartão grande        |
 | Logo                | O logo da igreja fixo num canto                                                         |
 
 ![Church Lower Thirds no ar: nome do pregador, selo com "ao vivo" e hora, QR Code de dízimos e ofertas e barra de avisos](docs/media/elementos.jpg)

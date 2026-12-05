@@ -1673,3 +1673,12 @@ code.remoteCode {
     justify-self: center;
   }
 }
+
+/* Raffle: the list of names */
+textarea.raffleList {
+  width: 100%;
+  min-height: 190px;
+  resize: vertical;
+  line-height: 1.45;
+  font: inherit;
+}

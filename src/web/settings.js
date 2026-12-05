@@ -25,6 +25,7 @@ import {
   CARD_TEMPLATES,
   COMMENT_TEMPLATES,
   COUNTDOWN_TEMPLATES,
+  RAFFLE_TEMPLATES,
   dateText,
   DECORS,
   EYE,
@@ -233,6 +234,15 @@ const PAGES = [
     svg('<circle cx="12" cy="13" r="7.500"/><path d="M12 9v4l2.500 2M9.500 3h5"/>'),
   ],
   [
+    'raffle',
+    'Sorteio',
+    'Elementos',
+    'Sorteador de nomes ou de números, num cartão grande.',
+    svg(
+      '<rect x="4" y="4" width="16" height="16" rx="3.500"/><circle cx="8.500" cy="8.500" r="1.200" fill="currentColor"/><circle cx="15.500" cy="8.500" r="1.200" fill="currentColor"/><circle cx="12" cy="12" r="1.200" fill="currentColor"/><circle cx="8.500" cy="15.500" r="1.200" fill="currentColor"/><circle cx="15.500" cy="15.500" r="1.200" fill="currentColor"/>',
+    ),
+  ],
+  [
     'rundown',
     'Roteiro do culto',
     'Tela',
@@ -288,6 +298,7 @@ const ELEMENTS = [
   'social',
   'comment',
   'countdown',
+  'raffle',
   'bug',
 ];
 const WEIGHTS = [
@@ -1444,6 +1455,7 @@ const PLACE_NAMES = {
   social: 'Redes sociais',
   comment: 'Comentários',
   countdown: 'Contagem regressiva',
+  raffle: 'Sorteio',
   bug: 'Logo',
 };
 const SIDES = [
@@ -3000,6 +3012,105 @@ const pages = {
     effects('countdown'),
   ],
 
+  raffle: () => {
+    const c = config.raffle,
+      numbers = c.mode === 'numbers',
+      lines = c.names ? c.names.split('\n').length : 0,
+      counted = h('p', { class: 'hint', 'data-raw': '' }, t('{n} nomes na lista', { n: lines }));
+    return [
+      card('Modelo', chips('raffle.template', RAFFLE_TEMPLATES)),
+      appearance('raffle'),
+      card(
+        'Sorteio',
+        hint(
+          'O sorteio é feito no painel do OBS (aba "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.',
+        ),
+        grid(
+          textInput('raffle.title', 'Título', { max: 60, placeholder: 'Sorteio' }),
+          select(
+            'raffle.mode',
+            'O que sortear',
+            [
+              ['names', 'Nomes de uma lista'],
+              ['numbers', 'Números de um intervalo'],
+            ],
+            { rerender: true },
+          ),
+          ...(numbers
+            ? [
+                field(
+                  'Menor número',
+                  h('input', {
+                    type: 'number',
+                    step: 1,
+                    value: c.min,
+                    onchange: (e) =>
+                      e.target.value !== '' && set('raffle.min', Number(e.target.value)),
+                  }),
+                ),
+                field(
+                  'Maior número',
+                  h('input', {
+                    type: 'number',
+                    step: 1,
+                    value: c.max,
+                    onchange: (e) =>
+                      e.target.value !== '' && set('raffle.max', Number(e.target.value)),
+                  }),
+                ),
+              ]
+            : []),
+          field(
+            'Quantos sorteados',
+            h('input', {
+              type: 'number',
+              min: 1,
+              max: 50,
+              step: 1,
+              value: c.count,
+              onchange: (e) => e.target.value !== '' && set('raffle.count', Number(e.target.value)),
+            }),
+          ),
+          select('raffle.reveal', 'Como revelar', [
+            ['all', 'Todos de uma vez'],
+            ['one', 'Um de cada vez, a cada clique em "Sortear"'],
+          ]),
+          range('raffle.spin', 'Suspense antes de revelar', 0, 10, ' s', {
+            tip: 'Por quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece na hora.',
+          }),
+          check('raffle.showLogo', 'Logo da igreja'),
+        ),
+        numbers
+          ? null
+          : field(
+              'Lista de nomes (um por linha)',
+              h('textarea', {
+                class: 'raffleList',
+                rows: 9,
+                'data-raw': '',
+                value: c.names,
+                placeholder: t('Um nome por linha'),
+                oninput: (e) => {
+                  set('raffle.names', e.target.value);
+                  counted.textContent = t('{n} nomes na lista', {
+                    n: e.target.value.split('\n').filter((l) => l.trim()).length,
+                  });
+                },
+              }),
+              { wide: true },
+            ),
+        numbers ? null : counted,
+        numbers
+          ? null
+          : hint(
+              'Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.',
+            ),
+      ),
+      colors('raffle', { text: 'Sorteados', text2: 'Título' }),
+      effects('raffle'),
+    ];
+  },
+
   rundown: () => [
     card(
       'Roteiro do culto',
@@ -3260,6 +3371,9 @@ const pages = {
           row('Rede social (1 = primeira)', '/api/live/social/toggle?item=1'),
           row('Comentário (o último escrito)', '/api/live/comment/toggle'),
           row('Contagem regressiva (começa de novo)', '/api/live/countdown/show'),
+          row('Sorteio: sortear', '/api/live/raffle/draw'),
+          row('Sorteio: novo sorteio', '/api/live/raffle/reset'),
+          row('Sorteio: mostrar / esconder o cartão', '/api/live/raffle/toggle'),
           row('Roteiro: próximo passo', '/api/rundown/next'),
           row('Roteiro: passo anterior', '/api/rundown/prev'),
           row('Roteiro: ir para um passo (1 = primeiro)', '/api/rundown/go?n=1'),

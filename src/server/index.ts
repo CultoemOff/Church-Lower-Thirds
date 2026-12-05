@@ -48,6 +48,7 @@ import {
   cleanLive,
   type Config,
   countdownEnd,
+  raffleDraw,
   type ElementName,
   exportProfile,
   importModel,
@@ -343,6 +344,25 @@ function liveCommand(q: Request, r: Response) {
     live[el].pin = action === 'pin' || (action === 'togglepin' && !live[el].pin);
     if (live[el].on) setOn(el, true);
     saveStore().catch(() => {});
+    sendLive();
+    return void r.json({ ok: true, live });
+  }
+  // The raffle: "draw" picks (and shows the card); "reset" forgets who was drawn.
+  if (el === 'raffle' && (action === 'draw' || action === 'reset')) {
+    if (!config.enabled.raffle)
+      return void r.status(409).json({ error: 'This category is disabled in the settings' });
+    if (action === 'reset') {
+      live.raffle = { ...live.raffle, winners: [], fresh: 0, at: 0 };
+      saveStore().catch(() => {});
+    } else {
+      try {
+        const { winners, fresh } = raffleDraw(config.raffle, live.raffle.winners);
+        live.raffle = { ...live.raffle, winners, fresh, at: Date.now() };
+      } catch (e) {
+        return void r.status(409).json({ error: (e as Error).message });
+      }
+      setOn('raffle', true);
+    }
     sendLive();
     return void r.json({ ok: true, live });
   }

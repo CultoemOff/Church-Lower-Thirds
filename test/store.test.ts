@@ -142,6 +142,7 @@ test('a name that no longer exists is not left on air', () => {
       social: { on: false, item: '', pin: false },
       comment: { on: false, pin: false },
       countdown: { on: false, until: 0 },
+      raffle: { on: false, winners: [], fresh: 0, at: 0 },
       step: '',
     },
   );

@@ -118,7 +118,7 @@ jobs:
           if ($info.folder -ne $files) { throw "Files folder is $($info.folder), expected $files" }
           foreach ($f in 'Data\config.json', 'OBS Sources\All Elements.html', 'OBS Sources\Names.html', 'OBS Sources\Corner Badge.html',
             'OBS Sources\Ticker.html', 'OBS Sources\QR Card.html', 'OBS Sources\Schedule.html', 'OBS Sources\Social.html',
-            'OBS Sources\Logo.html', 'OBS Sources\Names (Vertical).html', 'OBS Sources\Read me.txt') {
+            'OBS Sources\Logo.html', 'OBS Sources\Raffle.html', 'OBS Sources\Names (Vertical).html', 'OBS Sources\Read me.txt') {
             if (-not (Test-Path (Join-Path $files $f))) { throw "Missing in the files folder: $f" }
           }
           if ((Get-Content (Join-Path $files 'OBS Sources\Names.html') -Raw) -notmatch '/source/names') { throw "Names.html does not open the names source" }
@@ -190,6 +190,23 @@ jobs:
           Invoke-RestMethod "$base/api/patch" -Method Post -ContentType 'application/json' -Body $patch | Out-Null
           $s = Invoke-RestMethod "$base/api/rundown/next"
           if ($s.live.step -ne 'step1111' -or -not $s.live.countdown.on -or $s.live.countdown.until -le 0) { throw "The order of service did not start the countdown: $($s | ConvertTo-Json -Compress -Depth 5)" }
+          # The raffle comes switched off; once on, it draws two different names of a list of three,
+          # then one more at a time, and refuses when everyone asked for is out.
+          try { Invoke-RestMethod "$base/api/live/raffle/draw" -Method Post | Out-Null; $drew = $true } catch { $drew = $false }
+          if ($drew) { throw "The raffle drew while it was switched off" }
+          $patch = @{ 'enabled.raffle' = $true; 'raffle.names' = "Ana`nBruno`nCarla"; 'raffle.count' = 2; 'raffle.spin' = 0 } | ConvertTo-Json
+          Invoke-RestMethod "$base/api/patch" -Method Post -ContentType 'application/json' -Body $patch | Out-Null
+          $r = Invoke-RestMethod "$base/api/live/raffle/draw" -Method Post
+          $w = @($r.live.raffle.winners)
+          if (-not $r.live.raffle.on -or $w.Count -ne 2 -or $w[0] -eq $w[1] -or ('Ana', 'Bruno', 'Carla') -notcontains $w[0]) { throw "The raffle did not draw two names: $($r.live.raffle | ConvertTo-Json -Compress)" }
+          Invoke-RestMethod "$base/api/patch" -Method Post -ContentType 'application/json' -Body (@{ 'raffle.mode' = 'numbers'; 'raffle.min' = 1; 'raffle.max' = 2; 'raffle.reveal' = 'one' } | ConvertTo-Json) | Out-Null
+          Invoke-RestMethod "$base/api/live/raffle/reset" -Method Post | Out-Null
+          $one = @((Invoke-RestMethod "$base/api/live/raffle/draw" -Method Post).live.raffle.winners)
+          $two = @((Invoke-RestMethod "$base/api/live/raffle/draw" -Method Post).live.raffle.winners)
+          if ($one.Count -ne 1 -or $two.Count -ne 2 -or (($two | Sort-Object) -join ',') -ne '1,2') { throw "The raffle of numbers, one at a time, gave $($one -join ',') then $($two -join ',')" }
+          try { Invoke-RestMethod "$base/api/live/raffle/draw" -Method Post | Out-Null; $drew = $true } catch { $drew = $false }
+          if ($drew) { throw "The raffle drew a third number out of two" }
+          Invoke-RestMethod "$base/api/live/raffle/hide" -Method Post | Out-Null
           # With OBS closed, asking it to create the sources fails with a clear reason.
           try { Invoke-RestMethod "$base/api/obs/sources" -Method Post -ContentType 'application/json' -Body '{"port":4999}' | Out-Null; throw 'OBS answered where there is none' }
           catch { if ("$($_.ErrorDetails.Message)" -notmatch 'OBS is not answering') { throw "Unexpected answer about OBS: $($_.ErrorDetails.Message) $_" } }
@@ -513,6 +530,12 @@ jobs:
           curl -fs -X POST "$base/api/live/all/hide" > /dev/null || { echo "Hide all failed"; exit 1; }
           curl -fs -D - -o /dev/null "$base/api/qr.svg?text=https%3A%2F%2Fexample.org%2Foferta" | grep -qi '^content-type: .*svg' || { echo "The QR code was not drawn"; exit 1; }
           if curl -fs -X POST -H 'Origin: https://example.com' "$base/api/live/top/show" > /dev/null; then echo "A foreign origin was accepted"; exit 1; fi
+          # The raffle comes switched off; once on, it draws three different numbers of the range.
+          if curl -fs -X POST "$base/api/live/raffle/draw" > /dev/null; then echo "The raffle drew while it was switched off"; exit 1; fi
+          curl -fs -X POST -H 'content-type: application/json' -d '{"enabled.raffle":true,"raffle.mode":"numbers","raffle.min":1,"raffle.max":50,"raffle.count":3,"raffle.spin":0}' "$base/api/patch" > /dev/null
+          drawn=$(curl -fs -X POST "$base/api/live/raffle/draw")
+          node -e "const r = JSON.parse(process.argv[1]).live.raffle, w = r.winners.map(Number); if (!r.on || w.length !== 3 || new Set(w).size !== 3 || w.some((n) => !(n >= 1 && n <= 50))) { console.error('The raffle gave', r); process.exit(1) }" "$drawn"
+          curl -fs -X POST "$base/api/live/raffle/hide" > /dev/null
           echo "Installed server v$version OK on macOS."
       - name: Package test 2 of 3 - the update check and download
         run: |

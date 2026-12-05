@@ -37,6 +37,7 @@ const SLUGS = {
   social: 'social',
   comments: 'comment',
   countdown: 'countdown',
+  raffle: 'raffle',
   logo: 'bug',
 };
 const slug = location.pathname.match(/^\/source\/([\w-]+)/)?.[1];
@@ -83,6 +84,7 @@ const shown = {
   social: {},
   comment: {},
   countdown: {},
+  raffle: {},
 };
 
 // ---- Custom models ----
@@ -219,7 +221,9 @@ const plate = (c) => (c.opacity ?? 100) * (config.theme.glass ? GLASS : 1);
       const paint = [r.style.background, r.style.backgroundImage, r.style.backgroundColor];
       if (!paint.some((v) => /var\(--fill2?(-soft)?\)/.test(v))) continue;
       for (const sel of selectors(r.selectorText)) {
-        const m = sel.match(/^\.(lower|top|ticker|card|agenda|social|comment|countdown)(?![\w-])/);
+        const m = sel.match(
+          /^\.(lower|top|ticker|card|agenda|social|comment|countdown|raffle)(?![\w-])/,
+        );
         // The liquid models are glass already, in their own way.
         if (m && !sel.includes("'liquid'") && !sel.includes('"liquid"'))
           parts.push(`.${m[1]}[data-glass]${sel.slice(m[0].length)}`);
@@ -843,6 +847,184 @@ function renderCountdown() {
   return String(live.countdown.until);
 }
 
+// ---- Raffle ----
+// Names from a list or numbers from a range. The program draws (so every source shows the
+// same result) and says who came out; here the ones just drawn run through the list for a
+// moment and stop one after the other.
+const SAMPLE_NAMES = ['Ana Costa', 'Pedro Lima', 'Marta Souza', 'João Silva', 'Rute Alves'];
+const raffleList = (c) => (c.names ? c.names.split('\n') : []);
+/** Something that could come out, for the names that run before the real one stops. */
+function raffleAny(c) {
+  if (c.mode === 'numbers')
+    return String(
+      Math.min(c.min, c.max) + Math.floor(Math.random() * (Math.abs(c.max - c.min) + 1)),
+    );
+  const list = raffleList(c);
+  return list.length ? list[Math.floor(Math.random() * list.length)] : '…';
+}
+/** Off air (previews and the editor): an example of how a draw looks with these settings. */
+function raffleSample(c) {
+  const n = Math.min(c.count, 5);
+  if (c.mode === 'numbers') {
+    const low = Math.min(c.min, c.max),
+      size = Math.abs(c.max - c.min) + 1;
+    return [
+      ...new Set([0.07, 0.31, 0.52, 0.76, 0.93].map((k) => String(low + Math.floor(size * k)))),
+    ].slice(0, n);
+  }
+  const list = raffleList(c);
+  return (list.length ? list : SAMPLE_NAMES).slice(0, n);
+}
+// The size of the letters by how many there are to show, and how many columns they take.
+const RAFFLE_SIZES = [
+  [1, 'one', 150, 1, 190],
+  [3, 'few', 100, 1, 130],
+  [6, 'some', 72, 1, 100],
+  [12, 'many', 52, 2, 78],
+  [21, 'lots', 40, 3, 60],
+  [32, 'crowd', 34, 4, 50],
+  [Infinity, 'crowd', 28, 5, 44],
+];
+let raffleSeen = null,
+  raffleTimer = 0,
+  raffleDrawn = '';
+function raffleParty() {
+  const box = $('raffle', '.box'),
+    bits = $('raffle', '.confetti'),
+    colors = ['var(--accent-a)', 'var(--t1)', '#ff5d73', '#3ddc97', '#4cc9f0', '#ffd166'];
+  bits.replaceChildren(
+    ...Array.from({ length: 36 }, (_, i) => {
+      const bit = document.createElement('i');
+      setVars(bit, {
+        x: Math.round(Math.random() * 100) + '%',
+        c: colors[i % colors.length],
+        r: Math.round(360 + Math.random() * 720) * (i % 2 ? 1 : -1) + 'deg',
+        d: (1.5 + Math.random() * 1.4).toFixed(2) + 's',
+        w: (Math.random() * 0.5).toFixed(2) + 's',
+        s: (0.6 + Math.random() * 0.8).toFixed(2),
+      });
+      return bit;
+    }),
+  );
+  box.classList.remove('party');
+  void box.offsetWidth;
+  box.classList.add('party');
+}
+/** Writes who was drawn; the last `fresh` of them run for `spin` seconds before stopping. */
+function raffleShow(c, winners, fresh, total) {
+  const box = $('raffle', '.box'),
+    list = $('raffle', '.winners'),
+    numbers = c.mode === 'numbers',
+    [, many, names, cols, balls] = RAFFLE_SIZES.find(([most]) => winners.length <= most),
+    size = numbers ? balls : names;
+  clearInterval(raffleTimer);
+  box.dataset.many = many;
+  box.classList.toggle('waiting', !winners.length);
+  box.classList.remove('party');
+  const items = winners.map((w, i) => {
+    const li = document.createElement('li'),
+      n = document.createElement('i'),
+      name = document.createElement('span');
+    n.textContent = i + 1;
+    name.textContent = w;
+    li.append(n, name);
+    return li;
+  });
+  setVars(list, { size: size + 'px', cols });
+  list.replaceChildren(...items);
+  // Long names get smaller letters so that the whole name fits: the widest one decides, as
+  // far as half the size (three quarters in columns); a longer name ends in "…".
+  const room = (vertical ? 860 : 1380) / cols;
+  let letters = size;
+  if (!numbers) {
+    const widest = Math.max(1, ...items.map((li) => li.offsetWidth));
+    if (widest > room) letters = Math.floor(size * Math.max(cols > 1 ? 0.75 : 0.5, room / widest));
+    setVars(list, { size: letters + 'px', room: room + 'px' });
+  }
+  $('raffle', '.progress').textContent =
+    c.reveal === 'one' && total > 1 && winners.length ? `${winners.length} / ${total}` : '';
+  const running = items.slice(items.length - fresh);
+  if (!running.length) return;
+  if (!c.spin) {
+    for (const li of running) li.classList.add('won');
+    return raffleParty();
+  }
+  // Each one stops a little after the one before; the last few changes come slower.
+  const start = performance.now(),
+    step = Math.min(450, 4000 / running.length),
+    state = running.map((li, i) => ({ li, stop: c.spin * 1000 + i * step, next: 0 }));
+  // While the names run each place keeps one width, so the card does not grow and shrink
+  // with every name that passes: the width of the name that will stop there or, when there
+  // is a single name, room for the longest of the list.
+  const longest = numbers ? 0 : Math.min(40, Math.max(0, ...raffleList(c).map((n) => n.length))),
+    wide = winners.length === 1 ? Math.min(room, longest * letters * 0.58) : 0;
+  for (const s of state) s.li.style.width = Math.max(wide, s.li.offsetWidth + 3) + 'px';
+  for (const s of state) s.li.classList.add('running');
+  raffleTimer = setInterval(() => {
+    const t = performance.now() - start;
+    let left = 0;
+    for (const s of state) {
+      if (!s.li.classList.contains('running')) continue;
+      const name = s.li.lastChild;
+      if (t >= s.stop) {
+        name.textContent = winners[items.indexOf(s.li)];
+        s.li.classList.remove('running');
+        s.li.classList.add('won');
+        s.li.style.width = '';
+      } else {
+        left++;
+        if (t >= s.next) {
+          name.textContent = raffleAny(c);
+          s.next = t + 60 + 300 * (t / s.stop) ** 3;
+        }
+      }
+    }
+    if (!left) {
+      clearInterval(raffleTimer);
+      raffleParty();
+    }
+  }, 30);
+}
+function renderRaffle() {
+  const c = themed(config, 'raffle'),
+    root = roots.raffle,
+    box = $('raffle', '.box');
+  root.dataset.template = c.template;
+  root.dataset.pos = c.position;
+  root.dataset.mode = c.mode;
+  common('raffle', c, sideOf(c.position));
+  setVars(root, {
+    fill: fillCss(c.fill, plate(c)),
+    accent: fillCss(c.accent),
+    'accent-a': c.accent.a,
+    'on-accent': onColor(c.accent.type === 'gradient' ? c.accent.b : c.accent.a),
+    t1: c.text,
+    t2: c.text2,
+    w1: c.weight,
+    mx: c.marginX + 'px',
+    my: c.marginY + 'px',
+  });
+  const logo = c.showLogo && config.brand.logo;
+  setImage($('raffle', '.logo img'), logo || '');
+  box.classList.toggle('has-logo', !!logo);
+  box.classList.toggle('has-title', !!c.title);
+  $('raffle', '.title').textContent = c.title;
+  const onAir = !preview && !edit,
+    winners = onAir ? live.raffle.winners : raffleSample(c),
+    // A draw made while this source was open is played; one that was already there when it
+    // opened (OBS reloading the source) is just shown.
+    fresh = onAir && live.raffle.at !== raffleSeen ? live.raffle.fresh : 0,
+    pool = c.mode === 'numbers' ? Math.abs(c.max - c.min) + 1 : raffleList(c).length,
+    drawn = JSON.stringify([winners, c.mode, c.reveal, c.count, vertical]);
+  raffleSeen = live.raffle.at;
+  if (fresh || drawn !== raffleDrawn) {
+    raffleDrawn = drawn;
+    raffleShow(c, winners, fresh, Math.min(c.count, pool));
+  }
+  // Who was drawn changes in place: the card does not leave and come back.
+  return 'raffle';
+}
+
 const render = {
   lower: renderLower,
   top: renderTop,
@@ -853,6 +1035,7 @@ const render = {
   social: renderSocial,
   comment: renderComment,
   countdown: renderCountdown,
+  raffle: renderRaffle,
 };
 const onShow = { agenda: startAgenda, social: startSocial };
 const wanted = (el) => {
@@ -1007,7 +1190,11 @@ function connect() {
       saved = e.config;
       dress();
     }
-    if (e.live) live = e.live;
+    if (e.live) {
+      // The draw that was already made when this source opened is not played again.
+      if (raffleSeen === null) raffleSeen = e.live.raffle?.at ?? 0;
+      live = e.live;
+    }
     apply();
   };
   ws.onclose = () => setTimeout(connect, 1500);

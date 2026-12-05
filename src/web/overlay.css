@@ -2088,6 +2088,254 @@ img:not([src]) {
 }
 
 /* =====================================================================
+   RAFFLE: a large card with who was drawn (names from a list, or numbers)
+   ===================================================================== */
+.raffle .box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  min-width: 860px;
+  max-width: 1520px;
+  padding: 50px 80px 60px;
+  color: var(--t1);
+  background: var(--fill);
+  border-radius: var(--radius);
+  text-align: center;
+  overflow: hidden;
+}
+.raffle .head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+.raffle .logo {
+  display: none;
+}
+.raffle .has-logo .logo {
+  display: block;
+}
+.raffle .logo img {
+  display: block;
+  height: 76px;
+  max-width: 260px;
+  object-fit: contain;
+}
+.raffle .title {
+  display: none;
+  font-size: 52px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--t2);
+  white-space: nowrap;
+}
+.raffle .has-title .title {
+  display: block;
+}
+.raffle .rule {
+  width: 132px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--accent);
+}
+.raffle .box:not(.has-title):not(.has-logo) .rule {
+  display: none;
+}
+/* Nobody drawn yet: the card waits with a question mark. */
+.raffle .wait {
+  display: none;
+  font-size: 260px;
+  line-height: 1;
+  font-weight: 900;
+  color: var(--accent-a);
+  animation: raffleWait 1.6s ease-in-out infinite;
+}
+.raffle .waiting .wait {
+  display: block;
+}
+.raffle .waiting .winners {
+  display: none;
+}
+.raffle .winners {
+  list-style: none;
+  margin: 0;
+  padding: 6px 0 0;
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 1), auto);
+  justify-content: center;
+  gap: 0.28em 1.4em;
+  font-size: var(--size, 150px);
+  font-weight: var(--w1);
+  line-height: 1.12;
+}
+.raffle li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.36em;
+  min-width: 0;
+  max-width: var(--room, none);
+  white-space: nowrap;
+}
+.raffle [data-many='one'] li,
+.raffle[data-mode='numbers'] li {
+  justify-content: center;
+}
+.raffle li i {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: 1.9em;
+  height: 1.9em;
+  padding: 0 0.3em;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-style: normal;
+  font-size: 0.46em;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.raffle [data-many='one'] li i {
+  display: none;
+}
+.raffle li span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* The names that run before the one drawn stops, and the moment it stops. */
+.raffle li.running span {
+  opacity: 0.7;
+}
+.raffle li.won span {
+  transform-origin: 0 50%;
+  animation: raffleWon 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+.raffle [data-many='one'] li.won span,
+.raffle[data-mode='numbers'] li.won span {
+  transform-origin: 50% 50%;
+}
+/* Numbers come out as balls. */
+.raffle[data-mode='numbers'] .winners {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1320px;
+  gap: 0.24em;
+  font-size: var(--size, 190px);
+}
+.raffle[data-mode='numbers'] li i {
+  display: none;
+}
+.raffle[data-mode='numbers'] li {
+  max-width: none;
+}
+.raffle[data-mode='numbers'] li span {
+  display: grid;
+  place-items: center;
+  min-width: 1.7em;
+  height: 1.7em;
+  padding: 0 0.32em;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-variant-numeric: tabular-nums;
+  box-shadow: inset 0 -0.09em 0.16em rgba(0, 0, 0, 0.22);
+}
+.raffle[data-mode='numbers'] li.running span {
+  opacity: 0.85;
+}
+.raffle .progress {
+  font-size: 34px;
+  font-weight: 600;
+  color: var(--t2);
+  font-variant-numeric: tabular-nums;
+}
+.raffle .progress:empty {
+  display: none;
+}
+.raffle .confetti {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.raffle .confetti i {
+  position: absolute;
+  left: var(--x);
+  top: -30px;
+  width: calc(13px * var(--s));
+  height: calc(22px * var(--s));
+  border-radius: 3px;
+  background: var(--c);
+  opacity: 0;
+}
+.raffle .party .confetti i {
+  animation: raffleFall var(--d) cubic-bezier(0.25, 0.5, 0.5, 1) var(--w) both;
+}
+.vertical .raffle .box {
+  min-width: 0;
+  max-width: 960px;
+  padding: 38px 48px 44px;
+}
+.vertical .raffle[data-mode='numbers'] .winners {
+  max-width: 860px;
+  font-size: calc(var(--size, 190px) * 0.72);
+}
+@keyframes raffleWait {
+  50% {
+    transform: scale(1.12);
+    opacity: 0.7;
+  }
+}
+@keyframes raffleWon {
+  0% {
+    transform: scale(0.72);
+  }
+  55% {
+    transform: scale(1.1);
+    filter: brightness(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes raffleFall {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(1100px) rotate(var(--r));
+  }
+}
+/* liquid: glass */
+.raffle[data-template='liquid'] .scaler {
+  filter: none;
+}
+.raffle[data-template='liquid'] .box {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0.06) 46%),
+    var(--fill-glass);
+  -webkit-backdrop-filter: blur(22px) saturate(1.7);
+  backdrop-filter: blur(22px) saturate(1.7);
+  border-radius: max(var(--radius), 34px);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.5),
+    inset 0 2px 1px rgba(255, 255, 255, 0.8),
+    0 18px 44px -8px rgba(0, 0, 0, 0.38);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.28);
+}
+
+/* =====================================================================
    CUSTOM: the plain start of the church's own models. Their CSS (js/custom.js) takes it
    from here; the other elements already have a plate in their base rules.
    ===================================================================== */

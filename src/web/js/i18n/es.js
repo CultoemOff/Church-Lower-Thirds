@@ -488,6 +488,53 @@ export default {
     'Quien ya abrió el panel en otro dispositivo pierde el acceso y debe escribir el nuevo código. ¿Continuar?',
   'Copia o endereço para abrir no outro computador':
     'Copia la dirección para abrirla en el otro ordenador',
+  Sorteio: 'Sorteo',
+  'Sorteador: nomes de uma lista ou números de um intervalo':
+    'Sorteador: nombres de una lista o números de un intervalo',
+  'Um nome por linha': 'Un nombre por línea',
+  'Menor número': 'Número más bajo',
+  'Maior número': 'Número más alto',
+  'Quantos serão sorteados': 'Cuántos se sortearán',
+  'Sorteia agora e mostra o resultado na tela': 'Sortea ahora y muestra el resultado en pantalla',
+  Sortear: 'Sortear',
+  De: 'De',
+  até: 'hasta',
+  Sorteados: 'Sorteados',
+  'Esquece quem foi sorteado e começa de novo': 'Olvida quién fue sorteado y empieza de nuevo',
+  'Novo sorteio': 'Nuevo sorteo',
+  'Sorteia nomes da lista abaixo': 'Sortea nombres de la lista de abajo',
+  'Sorteia números de um intervalo': 'Sortea números de un intervalo',
+  'Todos de uma vez': 'Todos a la vez',
+  'Cada clique em "Sortear" sorteia todos de novo':
+    'Cada clic en "Sortear" sortea a todos de nuevo',
+  'Um de cada vez': 'Uno a la vez',
+  'Cada clique em "Sortear" revela mais um': 'Cada clic en "Sortear" revela uno más',
+  '{n} números no intervalo': '{n} números en el intervalo',
+  '{n} nomes na lista': '{n} nombres en la lista',
+  'Sortear o próximo': 'Sortear el siguiente',
+  'Sorteador de nomes ou de números, num cartão grande.':
+    'Sorteador de nombres o de números, en una tarjeta grande.',
+  'O sorteio é feito no painel do OBS (aba "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.':
+    'El sorteo se hace en el panel de OBS (pestaña "Sorteo") o con una tecla del Stream Deck. Quien sortea es el programa, y todas las fuentes muestran el mismo resultado. Cada línea de la lista sale una sola vez en el mismo sorteo.',
+  'O que sortear': 'Qué sortear',
+  'Nomes de uma lista': 'Nombres de una lista',
+  'Números de um intervalo': 'Números de un intervalo',
+  'Quantos sorteados': 'Cuántos sorteados',
+  'Como revelar': 'Cómo revelar',
+  'Um de cada vez, a cada clique em "Sortear"': 'Uno a la vez, con cada clic en "Sortear"',
+  'Suspense antes de revelar': 'Suspense antes de revelar',
+  'Por quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece na hora.':
+    'Durante cuántos segundos corren los nombres antes de detenerse. En 0, el resultado aparece al instante.',
+  'Lista de nomes (um por linha)': 'Lista de nombres (uno por línea)',
+  'Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.':
+    'Cada línea es una participación: un nombre escrito en dos líneas tiene dos oportunidades y puede salir dos veces. La lista también se puede pegar en el panel de OBS.',
+  'Sorteio: sortear': 'Sorteo: sortear',
+  'Sorteio: novo sorteio': 'Sorteo: nuevo sorteo',
+  'Sorteio: mostrar / esconder o cartão': 'Sorteo: mostrar / ocultar la tarjeta',
+  'A lista do sorteio está vazia: escreva os nomes, um por linha.':
+    'La lista del sorteo está vacía: escriba los nombres, uno por línea.',
+  'Todos já foram sorteados. Clique em "Novo sorteio" para começar de novo.':
+    'Ya se sortearon todos. Haga clic en "Nuevo sorteo" para empezar de nuevo.',
   'No ar agora': 'Al aire ahora',
   'No ar': 'Al aire',
   'Fora do ar': 'Fuera del aire',
