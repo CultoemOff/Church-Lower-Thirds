@@ -1,6 +1,6 @@
 # Church Lower Thirds: notas de desenvolvimento
 
-O que o programa faz, para quem usa, está no [README](../README.md). Aqui fica o que interessa a quem mantém o código. O código é fechado ([licença](../LICENSE.txt)); este repositório é privado e os instaladores saem no repositório público `CultoemOff/Church-Lower-Thirds-Releases`.
+O que o programa faz, para quem usa, está no [README](../README.pt-BR.md). Aqui fica o que interessa a quem mantém o código. O código é fechado ([licença](../LICENSE.txt)); este repositório é privado e os instaladores saem no repositório público `CultoemOff/Church-Lower-Thirds-Releases`.
 
 ## Fontes do OBS
 

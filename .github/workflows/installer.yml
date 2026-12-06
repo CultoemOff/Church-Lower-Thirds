@@ -694,7 +694,8 @@ jobs:
           git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/$repo.git" "$RUNNER_TEMP/pub"
           cd "$RUNNER_TEMP/pub"
           mkdir -p docs/media
-          cp "$src/README.md" "$src/README.en.md" "$src/LICENSE.txt" .
+          cp "$src/README.md" "$src/README.pt-BR.md" "$src/LICENSE.txt" .
+          git rm -q --ignore-unmatch README.en.md
           rsync -a --delete "$src/docs/media/" docs/media/
           git add -A
           if git diff --cached --quiet; then
