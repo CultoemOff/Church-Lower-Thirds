@@ -4,229 +4,188 @@
 
 **Free lower thirds & overlays for church live streams in OBS Studio — Windows and macOS.**
 
-[Português](README.md) · [English](README.en.md)
+[English](README.md) · [Português](README.pt-BR.md)
 
-Lower thirds e overlays para transmissões de igrejas no OBS Studio: nomes, selo de canto, barra de avisos, ofertas e dízimos com QR Code, agenda, redes sociais, comentários e contagem regressiva, com modelos prontos e controle por um painel dentro do próprio OBS. Gratuito.
+Names, a corner badge, a ticker, tithes and offerings with a QR code, the week's schedule, social handles, comments and a countdown, with ready-made styles and a control panel docked inside OBS itself. Free.
 
-### [⬇️ Baixar para Windows e macOS](https://github.com/CultoemOff/Church-Lower-Thirds-Releases/releases/latest)
+### [⬇️ Download for Windows and macOS](https://github.com/CultoemOff/Church-Lower-Thirds-Releases/releases/latest)
 
-![Elementos do Church Lower Thirds entrando na tela durante uma transmissão: selo, barra de avisos, cartão de dízimos e ofertas, nome e agenda](docs/media/elementos-entrando-na-tela.gif)
+![Church Lower Thirds elements coming on screen during a live stream: corner badge, ticker, giving card, name and schedule](docs/media/elementos-entrando-na-tela.gif)
 
-_Numa transmissão real: o selo, os avisos, as ofertas, o nome e a agenda entram por cima da câmera, cada um com a sua animação._
+_On a real stream: the badge, the notices, the giving card, the name and the schedule come in over the camera, each with its own animation._
 
-## Índice
+## What goes on screen
 
-- [O que vai para a tela](#o-que-vai-para-a-tela)
-- [Como funciona](#como-funciona)
-- [Download e instalação](#download-e-instalação)
-- [Como ligar ao OBS Studio](#como-ligar-ao-obs-studio)
-- [O painel dentro do OBS](#o-painel-dentro-do-obs)
-- [O controle: aparência e conteúdo](#o-controle-aparência-e-conteúdo)
-- [Modelos e temas](#modelos-e-temas)
-- [Outros recursos](#outros-recursos)
-- [Onde ficam os seus arquivos](#onde-ficam-os-seus-arquivos)
-- [Atualização e desinstalação](#atualização-e-desinstalação)
-- [Perguntas frequentes](#perguntas-frequentes)
-- [Licença](#licença)
+Nine elements. Each one is switched on and off by itself, and all of them follow the same theme.
 
-## O que vai para a tela
+| Element            | What it shows                                                                            |
+| ------------------ | ---------------------------------------------------------------------------------------- |
+| Names              | Name and caption of the preacher, singer or guest, typed live or saved in a list         |
+| Tithes & offerings | A card with a QR code for a payment app, a link or bank details; several saved offerings |
+| Corner badge       | Logo, church name, "live", time, date and short messages, in a corner                    |
+| Ticker             | Notices in scrolling text                                                                |
+| Schedule           | Days and times of the services, one day at a time                                        |
+| Social             | "Follow us" with each network's handle, one at a time or in sequence                     |
+| Comments           | A comment typed live, with the name of who wrote it                                      |
+| Countdown          | The time left until the service starts                                                   |
+| Raffle             | Draws names from a list or numbers from a range, on a large card                         |
+| Logo               | The church logo fixed in a corner                                                        |
 
-São nove elementos. Cada um liga e desliga sozinho, e todos seguem o mesmo tema.
+![Church Lower Thirds on air: the preacher's name, the badge with "live" and the time, the giving QR code and the ticker](docs/media/elementos.jpg)
 
-| Elemento            | O que mostra                                                                            |
-| ------------------- | --------------------------------------------------------------------------------------- |
-| Nomes               | Nome e legenda do pregador, cantor ou convidado, digitados na hora ou salvos numa lista |
-| Ofertas e dízimos   | Cartão com QR Code de PIX, de link ou com os dados bancários; várias ofertas salvas     |
-| Selo superior       | Logo, nome da igreja, "ao vivo", hora, data e recados, num canto da tela                |
-| Barra inferior      | Avisos em texto rolando                                                                 |
-| Agenda              | Dias e horários dos cultos, um dia por vez                                              |
-| Redes sociais       | "Siga-nos" com o @ de cada rede, uma por vez ou em sequência                            |
-| Comentários         | Um comentário digitado na hora, com o nome de quem escreveu                             |
-| Contagem regressiva | O tempo que falta para o culto começar                                                  |
-| Sorteio             | Sorteador de nomes de uma lista ou de números de um intervalo, num cartão grande        |
-| Logo                | O logo da igreja fixo num canto                                                         |
+Giving is not tied to one country: PIX (Brazil), payment apps by phone number or code, SEPA transfer (EPC QR), a link, an uploaded QR image or plain bank details. Each language starts from what its main country uses.
 
-![Church Lower Thirds no ar: nome do pregador, selo com "ao vivo" e hora, QR Code de dízimos e ofertas e barra de avisos](docs/media/elementos.jpg)
+## How it works
 
-_Os elementos no modelo Institucional. No OBS o fundo é transparente._
+Church Lower Thirds has four parts, all running on the streaming computer itself:
 
-A contribuição não é só PIX: também há aplicativo de pagamento por telefone ou código, transferência SEPA (QR EPC), link, imagem de QR Code enviada ou só os dados bancários. Cada idioma começa pelo que o seu país usa.
-
-## Como funciona
-
-O Church Lower Thirds tem quatro peças, e todas rodam no próprio computador da transmissão:
-
-- **O programa** fica em segundo plano e inicia com o computador. Ele guarda as configurações e sabe o que deve estar no ar.
-- **Os gráficos** entram no OBS como fontes de navegador com fundo transparente, por cima da câmera. Há uma fonte com todos os elementos e uma para cada elemento, para quem prefere separar por cena.
-- **O painel** é um dock dentro do OBS. É ali que o operador liga e desliga cada elemento durante o culto.
-- **O controle** abre no navegador, com prévia ao vivo. É onde se preparam a aparência e o conteúdo antes do culto.
+- **The program** runs in the background and starts with the computer. It keeps the settings and knows what should be on air.
+- **The graphics** enter OBS as browser sources with a transparent background, over the camera. There is one source with every element and one per element, for those who prefer to split them by scene.
+- **The panel** is a dock inside OBS. It is where the operator switches each element on and off during the service.
+- **The settings** open in the browser, with a live preview. It is where the look and the content are prepared before the service.
 
 ```mermaid
 flowchart LR
-  P["Painel, dentro do OBS<br/>liga e desliga cada elemento"] --> S(["Programa<br/>em segundo plano, no computador"])
-  C["Controle, no navegador<br/>aparência, posições e conteúdo"] --> S
-  S --> G["Gráficos no OBS<br/>fontes de navegador com fundo transparente"]
+  P["Panel, inside OBS<br/>switches each element on and off"] --> S(["Program<br/>in the background, on the computer"])
+  C["Settings, in the browser<br/>look, positions and content"] --> S
+  S --> G["Graphics in OBS<br/>browser sources with a transparent background"]
 ```
 
-O painel e o controle só mandam pedidos; quem atualiza os gráficos é o programa. Por isso o que se muda aparece na hora, sem recarregar as fontes no OBS.
+## Download and install
 
-## Download e instalação
-
-Baixe sempre a versão mais recente em:
+Always get the latest version from:
 
 **https://github.com/CultoemOff/Church-Lower-Thirds-Releases/releases/latest**
 
-Em **Assets** ficam três arquivos:
+| File                                      | What for                                                    |
+| ----------------------------------------- | ----------------------------------------------------------- |
+| `Church-Lower-Thirds-Setup-<version>.exe` | Installer for Windows 10 and 11 (64-bit)                    |
+| `Church-Lower-Thirds-macOS-<version>.pkg` | Installer for macOS 13.5 or later (Apple Silicon and Intel) |
+| `SHA256SUMS.txt`                          | SHA-256 hashes of both installers, to check the download    |
 
-| Arquivo                                  | Para quê                                                        |
-| ---------------------------------------- | --------------------------------------------------------------- |
-| `Church-Lower-Thirds-Setup-<versão>.exe` | Instalador para Windows 10 e 11 (64 bits)                       |
-| `Church-Lower-Thirds-macOS-<versão>.pkg` | Instalador para macOS 13.5 ou mais novo (Apple Silicon e Intel) |
-| `SHA256SUMS.txt`                         | Hash SHA-256 dos dois instaladores, para conferir o download    |
-
-O único outro requisito é o **OBS Studio**.
+The only other requirement is **OBS Studio**.
 
 ### Windows
 
-1. Baixe o arquivo `.exe` e execute.
-2. Se o Windows mostrar o aviso do SmartScreen, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem assinatura digital.
-3. Aceite a licença e escolha a pasta dos seus arquivos (configurações, imagens e os arquivos das fontes do OBS). O sugerido é `Documentos\Church Lower Thirds`.
-4. Ao terminar, as configurações abrem no navegador com um assistente ilustrado para os primeiros passos.
+1. Download the `.exe` file and run it.
+2. If Windows shows the SmartScreen warning, click **More info** and then **Run anyway**. The warning appears because the installer has no digital signature yet.
+3. Accept the license and choose the folder for your files (settings, images and the OBS source files). The suggestion is `Documents\Church Lower Thirds`.
+4. When it finishes, the settings open in the browser with an illustrated assistant for the first steps.
 
 ### macOS
 
-1. Baixe o arquivo `.pkg` e abra com dois cliques.
-2. O macOS avisa que não conseguiu verificar o desenvolvedor, porque o pacote ainda não é assinado pela Apple. Para liberar:
-   - **macOS 15 ou mais novo:** feche o aviso, abra **Ajustes do Sistema › Privacidade e Segurança**, desça até o aviso sobre o Church Lower Thirds e clique em **Abrir Mesmo Assim**.
-   - **macOS 13 e 14:** clique no arquivo com o botão direito (ou Control + clique), escolha **Abrir** e confirme em **Abrir**.
-3. Siga o instalador: ele mostra a licença e pede a senha do Mac.
-4. Ao terminar, as configurações abrem no navegador com o mesmo assistente. O programa fica na pasta **Aplicativos** e passa a iniciar sozinho quando você entra no Mac.
+1. Download the `.pkg` file and double-click it.
+2. macOS says it could not verify the developer, because the package is not signed by Apple yet. To allow it:
+   - **macOS 15 or later:** close the warning, open **System Settings › Privacy & Security**, scroll down to the notice about Church Lower Thirds and click **Open Anyway**.
+   - **macOS 13 and 14:** right-click (or Control-click) the file, choose **Open** and confirm with **Open**.
+3. Follow the installer: it shows the license and asks for the Mac's password.
+4. When it finishes, the settings open in the browser with the same assistant. The program lives in **Applications** and starts by itself when you log in.
 
-## Como ligar ao OBS Studio
+## Connecting to OBS Studio
 
-1. No controle, abra **OBS e atalhos**. Com o WebSocket do OBS ligado (**Ferramentas › Configurações do servidor WebSocket**), o programa **cria as fontes de navegador no OBS com um clique**.
-2. Prefere fazer à mão? Em **Fontes › + › Navegador**, marque **Arquivo local** e escolha um dos arquivos da pasta `OBS Sources` (largura 1920, altura 1080). `All Elements` traz tudo numa fonte só; os outros trazem um elemento cada.
-3. Adicione o painel em **Painéis › Painéis personalizáveis com URL…** com o endereço `http://127.0.0.1:8795/dock` e encaixe onde preferir.
+1. In the settings, open **OBS and shortcuts**. With the OBS WebSocket server enabled (**Tools › WebSocket Server Settings**), the program **creates the browser sources in OBS with one click**.
+2. Prefer to do it by hand? In **Sources › + › Browser**, check **Local file** and choose one of the files in the `OBS Sources` folder (width 1920, height 1080). `All Elements` brings everything in a single source; the others bring one element each.
+3. Add the panel with **Docks › Custom Browser Docks…** and the address `http://127.0.0.1:8795/dock`, then dock it where you like.
 
-| Arquivo             | Elemento            |
-| ------------------- | ------------------- |
-| `All Elements.html` | todos               |
-| `Names.html`        | nomes (lower third) |
-| `Corner Badge.html` | selo superior       |
-| `Ticker.html`       | barra inferior      |
-| `QR Card.html`      | ofertas e dízimos   |
-| `Schedule.html`     | agenda              |
-| `Social.html`       | redes sociais       |
-| `Logo.html`         | logo                |
+The `… (Vertical).html` files are for vertical streams (1080 × 1920).
 
-Os arquivos `… (Vertical).html` são para transmissões na vertical (1080 × 1920).
+## The panel inside OBS
 
-## O painel dentro do OBS
+During the service the operator only uses the panel, without leaving OBS.
 
-Durante o culto, o operador só usa o painel, sem sair do OBS.
+- **One tab per element.** The red dot on a tab shows what is on air.
+- **On/off switch.** Grey is off air; red is on air. The element comes in and goes out with the animation of the style.
+- **Ready list.** One click on a saved name puts that name on screen. A name can also be typed on the spot.
+- **Groups of names.** Saved names can be kept in groups (Pastors, Worship, Guests…) that fold. The search looks in every group at once.
+- **Offerings with a miniature.** The offerings tab shows the card as it goes on air: the QR code, the texts and the colors. The card stays on screen until it is switched off.
+- **Time on screen.** A global time takes names, social networks and comments off by themselves, and the pin keeps what should stay.
+- **Order of service.** Puts what goes on air in order and moves on with one click on "Next". Those who do not use it can hide the tab.
+- **Profile.** Changes everything at once, for example from the Sunday service to the women's meeting.
+- **On another computer or a phone.** With "Allow the panel on the network" turned on (Settings › OBS and shortcuts), the panel opens on any device of the same network, with an access code, a QR code and an optional password. Only the panel is available; it does not work over the internet.
 
-- **Uma aba por elemento.** O ponto vermelho na aba mostra o que está no ar.
-- **Chave liga/desliga.** Cinza é fora do ar; vermelha é no ar. O elemento entra e sai com a animação do modelo.
-- **Lista pronta.** Um clique num nome salvo coloca esse nome na tela. Também dá para digitar um nome na hora.
-- **Grupos de nomes.** Os nomes salvos podem ficar em grupos (Pastores, Louvor, Convidados…), que se minimizam. A busca procura em todos os grupos de uma vez.
-- **Ofertas com miniatura.** A aba de ofertas mostra o cartão como ele vai ao ar: o QR Code, os textos e as cores. O cartão fica na tela até ser desligado.
-- **Tempo na tela.** Um tempo global tira nomes, redes e comentários sozinhos, e o alfinete fixa o que deve ficar.
-- **Roteiro do culto.** Põe em ordem o que vai ao ar e avança com um clique em "Próximo". Quem não usa pode esconder a aba.
-- **Perfil.** Troca tudo de uma vez, por exemplo do culto de domingo para o encontro de mulheres.
-- **Em outro computador ou no celular.** Com "Permitir o painel na rede" ligado (Configurações › OBS e atalhos), o painel abre em qualquer aparelho da mesma rede, com código de acesso, QR Code e senha opcional. Só o painel fica disponível; não funciona pela internet.
+![The Church Lower Thirds panel next to the OBS output: one click on the name and on the switches brings each element on and off screen](docs/media/painel-dock-obs.gif)
 
-![Painel do Church Lower Thirds ao lado da saída no OBS: um clique no nome e nas chaves faz cada elemento entrar e sair da tela](docs/media/painel-dock-obs.gif)
+_On the left, the panel; on the right, what goes on air. (The interface is shown in Portuguese; it is also available in English, Spanish, French, Italian and German.)_
 
-_À esquerda, o painel; à direita, o que vai ao ar. Cada clique aparece na hora._
+## The settings: look and content
 
-## O controle: aparência e conteúdo
+The settings open in the browser (`http://127.0.0.1:8795/settings`, or through the program's shortcut) and show everything you change in a live preview.
 
-O controle abre no navegador (`http://127.0.0.1:8795/settings`, ou pelo atalho do programa) e mostra, numa prévia ao vivo, tudo o que se muda.
+- **Global theme.** One style, one set of colors and one font apply to every element. Each element can have a look of its own.
+- **Positions on screen.** Drag each element into place and pull its corner to resize it, in the horizontal or the vertical layout.
+- **Content.** Names, offerings, notices, schedule and social handles are saved and ready for the panel.
+- **Simple or advanced mode.** Simple shows only the essentials; advanced opens every option.
+- **Backup.** Every setting in one file, to keep or take to another computer.
 
-- **Tema global.** Um modelo, um conjunto de cores e uma fonte valem para todos os elementos. Cada elemento pode ter aparência própria.
-- **Posições na tela.** Arraste cada elemento para o lugar e puxe o canto para mudar o tamanho, no layout horizontal ou no vertical.
-- **Conteúdo.** Nomes, ofertas, avisos, agenda e redes ficam salvos e prontos para o painel.
-- **Modo simples ou avançado.** O simples mostra só o essencial; o avançado abre todos os ajustes.
-- **Backup.** Todas as configurações num arquivo, para guardar ou levar a outro computador.
+![The Church Lower Thirds settings: changing style with a live preview and dragging an element in Positions on screen](docs/media/controle-configuracoes.gif)
 
-![Controle do Church Lower Thirds: troca de modelo com prévia ao vivo e um elemento sendo arrastado em Posições na tela](docs/media/controle-configuracoes.gif)
+## Styles and themes
 
-_No controle: a troca de modelo com prévia ao vivo e o nome arrastado para outro lugar da tela._
+25 ready-made styles and 30 color sets. Changing style changes the shape, the font and the animation of every element at once, and the colors the church chose are kept.
 
-## Modelos e temas
+- **Themed styles** for youth, kids, women, couples, choir, band, Christmas and Easter.
+- **Liquid glass**: the glass effect applied to any style.
+- **Custom styles**: the program hands you a prompt for any AI to write the look of a new style.
+- **19 bundled fonts**, besides the ones installed on the computer, and 11 in and out animations.
 
-São 25 modelos prontos e 30 conjuntos de cores. Trocar de modelo muda o formato, a fonte e a animação de todos os elementos de uma vez, e as cores que a igreja escolheu continuam.
+![The same stream changing theme: every element changes shape, color and font at the same time](docs/media/troca-de-tema.gif)
 
-- **Modelos temáticos** para jovens, kids, mulheres, casais, coral, banda, Natal e Páscoa.
-- **Vidro líquido**: o efeito de vidro aplicado a qualquer modelo.
-- **Modelos próprios**: o programa entrega um prompt para qualquer IA escrever a aparência de um modelo novo.
-- **19 fontes incluídas**, além das instaladas no computador, e 11 animações de entrada e saída.
+![The style gallery of Church Lower Thirds, with previews of each style using the church's name and logo](docs/media/modelos.jpg)
 
-![A mesma transmissão trocando de tema: todos os elementos mudam de formato, cor e fonte ao mesmo tempo](docs/media/troca-de-tema.gif)
+## Other features
 
-_A mesma transmissão em três temas: a troca vale para todos os elementos de uma vez._
+| Feature                 | What it does                                                                                       |
+| ----------------------- | -------------------------------------------------------------------------------------------------- |
+| Profiles                | Keep separate sets (church name, logo, look, names, offerings and texts) for each service or event |
+| Name list               | Pasted in or imported from a CSV file, with search in the panel                                    |
+| Vertical layout         | Sources of their own at 1080 × 1920 for vertical streams                                           |
+| Stream Deck & Companion | HTTP addresses to show and hide the elements, no plugin needed                                     |
+| Sharing                 | Custom styles and profiles travel in a file from one church to another                             |
+| Updates                 | The program tells you when there is a new version and updates with one click                       |
+| Languages               | Portuguese (Brazil and Portugal), English, Spanish, French, Italian and German                     |
 
-![Galeria de modelos do Church Lower Thirds, com prévias de cada modelo usando o nome e o logo da igreja](docs/media/modelos.jpg)
+## Where your files are
 
-_Os modelos aparecem como vão ficar, já com o nome e o logo da igreja._
+| System  | Default folder                  | What is in it                                                     |
+| ------- | ------------------------------- | ----------------------------------------------------------------- |
+| Windows | `Documents\Church Lower Thirds` | `Data` (settings, names, images) and `OBS Sources` (source files) |
+| macOS   | `Movies/Church Lower Thirds`    | The same                                                          |
 
-## Outros recursos
+Copy the whole folder to back everything up. Each user of the computer has their own folder and their own settings.
 
-| Recurso                 | O que faz                                                                                                        |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Perfis                  | Guardam conjuntos separados (nome da igreja, logo, aparência, nomes, ofertas e textos) para cada culto ou evento |
-| Lista de nomes          | Entra colada ou por arquivo CSV, com busca no painel                                                             |
-| Layout vertical         | Fontes próprias em 1080 × 1920 para transmissões na vertical                                                     |
-| Stream Deck e Companion | Endereços HTTP para mostrar e esconder os elementos, sem plugin                                                  |
-| Compartilhamento        | Modelos próprios e perfis viajam em arquivo de uma igreja a outra                                                |
-| Atualização             | O programa avisa quando há versão nova e atualiza com um clique                                                  |
-| Idiomas                 | Português (Brasil e Portugal), inglês, espanhol, francês, italiano e alemão                                      |
+## Updating and uninstalling
 
-## Onde ficam os seus arquivos
+- **Update:** when there is a new version, the settings show **Update now**. The program downloads the installer, checks its SHA-256 and installs it; your settings are kept.
+- **Uninstall on Windows:** in **Settings › Apps › Installed apps**, remove Church Lower Thirds.
+- **Uninstall on macOS:** in Terminal, run `sudo "/Applications/Church Lower Thirds.app/Contents/Resources/uninstall.sh"`.
 
-| Sistema | Pasta padrão                     | O que há nela                                                                |
-| ------- | -------------------------------- | ---------------------------------------------------------------------------- |
-| Windows | `Documentos\Church Lower Thirds` | `Data` (configurações, nomes, imagens) e `OBS Sources` (arquivos das fontes) |
-| macOS   | `Filmes/Church Lower Thirds`     | O mesmo                                                                      |
+On both systems the folder with your files stays where it is; delete it by hand to start from scratch.
 
-Copie a pasta inteira para ter um backup de tudo. Cada usuário do computador tem a sua própria pasta e as suas próprias configurações.
+## FAQ
 
-## Atualização e desinstalação
+**Is it free?**
+Yes. It may be downloaded and used freely, in commercial work too.
 
-- **Atualizar:** quando há versão nova, o controle mostra **Atualizar agora**. O programa baixa o instalador, confere o SHA-256 e instala; as configurações são mantidas.
-- **Desinstalar no Windows:** em **Configurações › Aplicativos › Aplicativos instalados**, remova o Church Lower Thirds.
-- **Desinstalar no macOS:** no Terminal, rode `sudo "/Applications/Church Lower Thirds.app/Contents/Resources/uninstall.sh"`.
+**Does it need the internet?**
+Not to work: everything runs on the computer itself. The internet is only used to look for updates.
 
-Nos dois sistemas, a pasta dos seus arquivos fica onde está; apague-a à mão se quiser começar do zero.
+**Does it work outside OBS Studio?**
+The program was built and tested for OBS Studio. The graphics are local pages (`http://127.0.0.1:8795/source/all`, for example), so they open in any browser; the dockable panel is an OBS feature.
 
-## Perguntas frequentes
+**The panel is blank in OBS. What now?**
+Open the program's shortcut: if the settings open in the browser, the program is running and you only need to check the panel's address. If another program is using port 8795, Church Lower Thirds takes the next free one; the right address is shown in **OBS and shortcuts**.
 
-**É gratuito?**
-Sim. Pode ser baixado e usado à vontade, também em trabalhos comerciais.
+**I updated and OBS still shows the old version.**
+In the properties of the browser source, click **Refresh cache of current page**.
 
-**Precisa de internet?**
-Não para funcionar: tudo roda no próprio computador. A internet só é usada para procurar atualizações.
+## License
 
-**Funciona fora do OBS Studio?**
-O programa foi feito e testado para o OBS Studio. Os gráficos são páginas locais (`http://127.0.0.1:8795/source/all`, por exemplo), então abrem em qualquer navegador; o painel encaixável é um recurso do OBS.
+Church Lower Thirds is **free and closed-source**: it may be downloaded, installed and used freely, but the code may not be modified, decompiled or sold. The full text is in [LICENSE.txt](LICENSE.txt). The fonts and third-party components that ship with the program follow their own licenses, listed in the program itself under **About › Third-party components**.
 
-**O painel aparece em branco no OBS. O que fazer?**
-Abra o atalho do programa: se as configurações abrirem no navegador, o programa está rodando e basta conferir o endereço do painel. Se outro programa ocupa a porta 8795, o Church Lower Thirds usa a próxima livre; o endereço certo aparece em **OBS e atalhos**.
-
-**Atualizei e o OBS ainda mostra a versão antiga.**
-Nas propriedades da fonte de navegador, clique em **Atualizar cache da página atual**.
-
-**O Windows ou o macOS avisam que o instalador é de origem desconhecida.**
-Os instaladores ainda não têm assinatura digital. Baixe só pelo endereço oficial acima e, se quiser, confira o arquivo com o `SHA256SUMS.txt`.
-
-## Licença
-
-O Church Lower Thirds é **gratuito e de código fechado**: pode ser baixado, instalado e usado à vontade, mas o código não pode ser modificado, descompilado nem vendido. O texto completo está em [LICENSE.txt](LICENSE.txt). As fontes e os componentes de terceiros que acompanham o programa seguem as licenças deles, listadas no próprio programa em **Sobre › Componentes de terceiros**.
-
-As marcas citadas pertencem aos seus donos. Este programa não é afiliado ao OBS Project.
+The trademarks mentioned belong to their owners. This program is not affiliated with the OBS Project.
 
 ## Culto em Off
 
-Projeto criado por Jonas Silva, do [Culto em Off](https://www.cultoemoff.com.br): conhecimento, ferramentas e soluções para áudio, vídeo e transmissão em igrejas.
+Created by Jonas Silva, of [Culto em Off](https://www.cultoemoff.com.br): knowledge, tools and solutions for audio, video and live streaming in churches.
 
-[Site](https://www.cultoemoff.com.br) · [Curso de OBS Studio](https://cultoemoff.com.br/formacoes/culto-ao-vivo-com-excelencia) · [YouTube](https://www.youtube.com/@CultoemOff) · [Instagram](https://www.instagram.com/cultoemoff/) · [PTZ Control Web](https://github.com/CultoemOff/PTZ-Control-Web-Releases)
+[Website](https://www.cultoemoff.com.br) · [YouTube](https://www.youtube.com/@CultoemOff) · [Instagram](https://www.instagram.com/cultoemoff/) · [PTZ Control Web](https://github.com/CultoemOff/PTZ-Control-Web-Releases)
