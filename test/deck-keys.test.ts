@@ -170,8 +170,9 @@ test('the plugins find the port this account uses in the same file the program w
     dataDir({ APPDATA: 'C:\\Users\\a\\AppData\\Roaming' }, 'win32', 'C:\\Users\\a'),
     /Church Lower Thirds$/,
   );
+  // (The test also runs on Windows, where the separators of a path are the other ones.)
   assert.equal(
-    dataDir({}, 'darwin', '/Users/a'),
+    dataDir({}, 'darwin', '/Users/a').replaceAll('\\', '/'),
     '/Users/a/Library/Application Support/Church Lower Thirds',
   );
   const dir = await mkdtemp(join(tmpdir(), 'clt-port-'));
