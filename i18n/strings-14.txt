@@ -1,0 +1,146 @@
+Plugins: Stream Deck, Ulanzi, Companion e Spresenter
+Plugins: Stream Deck, Ulanzi, Companion and Spresenter
+Plugins: Stream Deck, Ulanzi, Companion y Spresenter
+Plugin: Stream Deck, Ulanzi, Companion e Spresenter
+Plugins: Stream Deck, Ulanzi, Companion und Spresenter
+Plugins : Stream Deck, Ulanzi, Companion et Spresenter
+
+Com os plugins, as teclas mostram os nomes da sua lista e acendem enquanto o elemento está no ar. Os plugins só funcionam com o Church Lower Thirds aberto neste computador.
+With the plugins, the keys show the names of your list and light up while the element is on air. The plugins only work with Church Lower Thirds open on this computer.
+Con los plugins, las teclas muestran los nombres de tu lista y se iluminan mientras el elemento está al aire. Los plugins solo funcionan con Church Lower Thirds abierto en este ordenador.
+Con i plugin, i tasti mostrano i nomi del tuo elenco e si accendono mentre l'elemento è in onda. I plugin funzionano solo con Church Lower Thirds aperto su questo computer.
+Mit den Plugins zeigen die Tasten die Namen deiner Liste und leuchten, solange das Element auf Sendung ist. Die Plugins funktionieren nur, wenn Church Lower Thirds auf diesem Computer geöffnet ist.
+Avec les plugins, les touches montrent les noms de votre liste et s'allument tant que l'élément est à l'antenne. Les plugins ne fonctionnent qu'avec Church Lower Thirds ouvert sur cet ordinateur.
+
+A instalação automática está disponível no Windows e no macOS.
+Automatic install is available on Windows and macOS.
+La instalación automática está disponible en Windows y macOS.
+L'installazione automatica è disponibile su Windows e macOS.
+Die automatische Installation gibt es unter Windows und macOS.
+L'installation automatique est disponible sous Windows et macOS.
+
+O plugin não veio nesta instalação.
+The plugin did not come with this installation.
+El plugin no vino con esta instalación.
+Il plugin non è incluso in questa installazione.
+Das Plugin ist in dieser Installation nicht enthalten.
+Le plugin n'est pas fourni avec cette installation.
+
+O programa do Stream Deck não foi encontrado neste computador.
+The Stream Deck app was not found on this computer.
+No se encontró la aplicación Stream Deck en este ordenador.
+L'app Stream Deck non è stata trovata su questo computer.
+Die Stream-Deck-App wurde auf diesem Computer nicht gefunden.
+L'application Stream Deck est introuvable sur cet ordinateur.
+
+O Ulanzi Studio não foi encontrado neste computador.
+Ulanzi Studio was not found on this computer.
+No se encontró Ulanzi Studio en este ordenador.
+Ulanzi Studio non è stato trovato su questo computer.
+Ulanzi Studio wurde auf diesem Computer nicht gefunden.
+Ulanzi Studio est introuvable sur cet ordinateur.
+
+Instalado (v{old}). Há uma versão nova: v{new}.
+Installed (v{old}). There is a new version: v{new}.
+Instalado (v{old}). Hay una versión nueva: v{new}.
+Installato (v{old}). C'è una nuova versione: v{new}.
+Installiert (v{old}). Es gibt eine neue Version: v{new}.
+Installé (v{old}). Il y a une nouvelle version : v{new}.
+
+Instalado (v{version}).
+Installed (v{version}).
+Instalado (v{version}).
+Installato (v{version}).
+Installiert (v{version}).
+Installé (v{version}).
+
+Não instalado.
+Not installed.
+No instalado.
+Non installato.
+Nicht installiert.
+Non installé.
+
+Atualizar plugin
+Update plugin
+Actualizar plugin
+Aggiorna plugin
+Plugin aktualisieren
+Mettre à jour le plugin
+
+Reinstalar
+Reinstall
+Reinstalar
+Reinstalla
+Neu installieren
+Réinstaller
+
+Instalar plugin
+Install plugin
+Instalar plugin
+Installa plugin
+Plugin installieren
+Installer le plugin
+
+Não veio nesta instalação.
+It did not come with this installation.
+No vino con esta instalación.
+Non incluso in questa installazione.
+In dieser Installation nicht enthalten.
+Non fourni avec cette installation.
+
+Salvar o arquivo…
+Save the file…
+Guardar el archivo…
+Salva il file…
+Datei speichern…
+Enregistrer le fichier…
+
+Salvo em: {path}
+Saved in: {path}
+Guardado en: {path}
+Salvato in: {path}
+Gespeichert in: {path}
+Enregistré dans : {path}
+
+O Stream Deck abriu para confirmar a instalação
+Stream Deck opened to confirm the installation
+Stream Deck se abrió para confirmar la instalación
+Stream Deck si è aperto per confermare l'installazione
+Stream Deck wurde geöffnet, um die Installation zu bestätigen
+Stream Deck s'est ouvert pour confirmer l'installation
+
+Plugin instalado. O Ulanzi Studio foi reiniciado.
+Plugin installed. Ulanzi Studio was restarted.
+Plugin instalado. Ulanzi Studio se reinició.
+Plugin installato. Ulanzi Studio è stato riavviato.
+Plugin installiert. Ulanzi Studio wurde neu gestartet.
+Plugin installé. Ulanzi Studio a été redémarré.
+
+Salva o módulo na pasta Downloads. No Companion 4.0 ou mais novo: Modules › Import module package.
+Saves the module in the Downloads folder. In Companion 4.0 or later: Modules › Import module package.
+Guarda el módulo en la carpeta Descargas. En Companion 4.0 o posterior: Modules › Import module package.
+Salva il modulo nella cartella Download. In Companion 4.0 o successivo: Modules › Import module package.
+Speichert das Modul im Ordner Downloads. In Companion 4.0 oder neuer: Modules › Import module package.
+Enregistre le module dans le dossier Téléchargements. Dans Companion 4.0 ou plus récent : Modules › Import module package.
+
+Salva o plugin na pasta Downloads. No Spresenter: Configurações › Plugins › Instalar (.zip). Ele mostra um elemento quando uma mídia escolhida entra no ar.
+Saves the plugin in the Downloads folder. In Spresenter: Settings › Plugins › Install (.zip). It shows an element when a chosen media goes on air.
+Guarda el plugin en la carpeta Descargas. En Spresenter: Configuración › Plugins › Instalar (.zip). Muestra un elemento cuando un medio elegido sale al aire.
+Salva il plugin nella cartella Download. In Spresenter: Impostazioni › Plugin › Installa (.zip). Mostra un elemento quando un contenuto scelto va in onda.
+Speichert das Plugin im Ordner Downloads. In Spresenter: Einstellungen › Plugins › Installieren (.zip). Es blendet ein Element ein, wenn ein gewähltes Medium auf Sendung geht.
+Enregistre le plugin dans le dossier Téléchargements. Dans Spresenter : Réglages › Plugins › Installer (.zip). Il affiche un élément quand un média choisi passe à l'antenne.
+
+Endereços para outros controles
+Addresses for other controllers
+Direcciones para otros controles
+Indirizzi per altri controlli
+Adressen für andere Steuerungen
+Adresses pour d'autres contrôleurs
+
+Estes endereços mostram e escondem os elementos sem plugin, em qualquer programa que abra um endereço. No Stream Deck, sem o plugin, use a ação "Site" com "Acessar em segundo plano".
+These addresses show and hide the elements with no plugin, from any program that opens an address. On Stream Deck, without the plugin, use the "Website" action with "Access in background".
+Estas direcciones muestran y ocultan los elementos sin plugin, desde cualquier programa que abra una dirección. En Stream Deck, sin el plugin, usa la acción "Sitio web" con "Acceder en segundo plano".
+Questi indirizzi mostrano e nascondono gli elementi senza plugin, da qualsiasi programma che apra un indirizzo. Su Stream Deck, senza il plugin, usa l'azione "Sito web" con "Accedi in background".
+Diese Adressen blenden die Elemente ohne Plugin ein und aus, aus jedem Programm, das eine Adresse öffnet. Auf dem Stream Deck ohne Plugin die Aktion "Website" mit "Im Hintergrund aufrufen" verwenden.
+Ces adresses affichent et masquent les éléments sans plugin, depuis tout programme qui ouvre une adresse. Sur Stream Deck, sans le plugin, utilisez l'action « Site web » avec « Accéder en arrière-plan ».

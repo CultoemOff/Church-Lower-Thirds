@@ -1,0 +1,30 @@
+{
+  "Name": "Church Lower Thirds",
+  "Description": "Show and hide the graphics of Church Lower Thirds: names, corner badge, bottom bar, offerings, schedule, countdown, raffle, the order of service and the service profiles.",
+  "Actions": [
+    {
+      "Name": "Element on / off",
+      "Tooltip": "Shows or hides an element (name, corner badge, bottom bar, offerings, schedule…); the key lights up while it is on air."
+    },
+    {
+      "Name": "Name",
+      "Tooltip": "Shows a saved name; the key shows the name and lights up while it is on air."
+    },
+    {
+      "Name": "Rundown",
+      "Tooltip": "Next step, previous step or start over; the key shows what comes next."
+    },
+    {
+      "Name": "Raffle",
+      "Tooltip": "Draws, or starts a new raffle."
+    },
+    {
+      "Name": "Service profile",
+      "Tooltip": "Changes to another service profile; the key lights up on the one in use."
+    },
+    {
+      "Name": "Clear everything",
+      "Tooltip": "Takes every element off air at once."
+    }
+  ]
+}

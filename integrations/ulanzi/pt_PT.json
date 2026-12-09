@@ -1,0 +1,30 @@
+{
+  "Name": "Church Lower Thirds",
+  "Description": "Mostre e esconda os gráficos do Church Lower Thirds: nomes, selo, barra inferior, ofertas, agenda, contagem, sorteio, o roteiro do culto e os perfis.",
+  "Actions": [
+    {
+      "Name": "Elemento: mostrar / esconder",
+      "Tooltip": "Mostra ou esconde um elemento (nome, selo, barra inferior, ofertas, agenda…); a tecla acende enquanto ele está no ar."
+    },
+    {
+      "Name": "Nome",
+      "Tooltip": "Mostra um nome salvo; a tecla mostra o nome e acende enquanto ele está no ar."
+    },
+    {
+      "Name": "Roteiro",
+      "Tooltip": "Próximo passo, passo anterior ou recomeçar; a tecla mostra o que vem a seguir."
+    },
+    {
+      "Name": "Sorteio",
+      "Tooltip": "Sorteia, ou começa um novo sorteio."
+    },
+    {
+      "Name": "Perfil de culto",
+      "Tooltip": "Troca para outro perfil de culto; a tecla acende no perfil em uso."
+    },
+    {
+      "Name": "Tirar tudo do ar",
+      "Tooltip": "Tira do ar todos os elementos de uma vez."
+    }
+  ]
+}

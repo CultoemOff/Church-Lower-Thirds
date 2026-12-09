@@ -3350,10 +3350,11 @@ const pages = {
           '"All Elements" mostra tudo numa fonte só. Os outros arquivos mostram um elemento cada, para você separar por cena. Não use os dois na mesma cena: o elemento apareceria duas vezes.',
         ),
       ),
+      pluginsCard(),
       card(
-        'Stream Deck, Companion e outros',
+        'Endereços para outros controles',
         hint(
-          'Estes endereços mostram e escondem os elementos sem plugin. No Stream Deck, use a ação "Site" com "Acessar em segundo plano".',
+          'Estes endereços mostram e escondem os elementos sem plugin, em qualquer programa que abra um endereço. No Stream Deck, sem o plugin, use a ação "Site" com "Acessar em segundo plano".',
         ),
         h(
           'table',
@@ -3462,7 +3463,7 @@ const pages = {
         h(
           'div',
           { class: 'aboutHero' },
-          h('img', { src: '/icons/cultoemoff-logo.svg', alt: 'Culto em Off' }),
+          h('img', { src: '/icons/cultoemoff-logo-2026.png', alt: 'Culto em Off' }),
           h(
             'div',
             {},
@@ -4316,6 +4317,117 @@ async function remoteSet(change, done) {
   }
   renderForm();
 }
+// ---- Plugins: Stream Deck, Ulanzi, Companion and Spresenter ----
+// The deck plugins are installed from here; the Companion module and the Spresenter plugin
+// are saved as files in the Downloads folder, to be imported there.
+let plugins = null,
+  pluginsAsked = false,
+  pluginsBusy = '',
+  pluginsNote = {};
+async function pluginsLoad() {
+  const r = await api('/api/integrations');
+  if (r.error) return;
+  plugins = r;
+  renderForm();
+}
+async function pluginDo(name, what) {
+  pluginsBusy = name;
+  renderForm();
+  const r = await api(`/api/integrations/${name}/${what}`, { method: 'POST', body: {} });
+  pluginsBusy = '';
+  if (r.error) toast(friendly(r.error));
+  else if (what === 'export') pluginsNote[name] = t('Salvo em: {path}', { path: r.saved });
+  else
+    toast(
+      t(
+        r.result === 'opened'
+          ? 'O Stream Deck abriu para confirmar a instalação'
+          : 'Plugin instalado. O Ulanzi Studio foi reiniciado.',
+      ),
+    );
+  await pluginsLoad();
+}
+function pluginsCard() {
+  if (!pluginsAsked) {
+    pluginsAsked = true;
+    pluginsLoad();
+  }
+  const DECKS = { streamdeck: 'Elgato Stream Deck', ulanzi: 'Ulanzi Deck (D200)' };
+  const deck = (d) => {
+    const status = !d.supported
+      ? 'A instalação automática está disponível no Windows e no macOS.'
+      : !d.bundled
+        ? 'O plugin não veio nesta instalação.'
+        : !d.appFound
+          ? d.name === 'streamdeck'
+            ? 'O programa do Stream Deck não foi encontrado neste computador.'
+            : 'O Ulanzi Studio não foi encontrado neste computador.'
+          : d.updateAvailable
+            ? t('Instalado (v{old}). Há uma versão nova: v{new}.', {
+                old: d.installedVersion,
+                new: d.bundledVersion,
+              })
+            : d.installed
+              ? t('Instalado (v{version}).', { version: d.installedVersion })
+              : 'Não instalado.';
+    return h(
+      'div',
+      { class: 'pluginRow' + (d.installed ? ' installed' : '') },
+      h('div', {}, h('b', { 'data-raw': '' }, DECKS[d.name]), h('small', {}, status)),
+      h(
+        'button',
+        {
+          class: d.installed && !d.updateAvailable ? '' : 'primary',
+          disabled: !d.supported || !d.bundled || !d.appFound || !!pluginsBusy,
+          onclick: () => pluginDo(d.name, 'install'),
+        },
+        d.updateAvailable ? 'Atualizar plugin' : d.installed ? 'Reinstalar' : 'Instalar plugin',
+      ),
+    );
+  };
+  const file = (name, title, how) => {
+    const p = plugins?.packages?.[name];
+    return h(
+      'div',
+      { class: 'pluginRow' },
+      h(
+        'div',
+        {},
+        h('b', { 'data-raw': '' }, title),
+        h('small', {}, p?.bundled ? how : 'Não veio nesta instalação.'),
+        pluginsNote[name]
+          ? h('small', { class: 'pluginSaved', 'data-raw': '' }, pluginsNote[name])
+          : null,
+      ),
+      h(
+        'button',
+        { disabled: !p?.bundled || !!pluginsBusy, onclick: () => pluginDo(name, 'export') },
+        'Salvar o arquivo…',
+      ),
+    );
+  };
+  return card(
+    'Plugins: Stream Deck, Ulanzi, Companion e Spresenter',
+    hint(
+      'Com os plugins, as teclas mostram os nomes da sua lista e acendem enquanto o elemento está no ar. Os plugins só funcionam com o Church Lower Thirds aberto neste computador.',
+    ),
+    h(
+      'div',
+      { class: 'pluginList' },
+      ...(plugins?.decks || []).map(deck),
+      file(
+        'companion',
+        'Bitfocus Companion',
+        'Salva o módulo na pasta Downloads. No Companion 4.0 ou mais novo: Modules › Import module package.',
+      ),
+      file(
+        'spresenter',
+        'Spresenter',
+        'Salva o plugin na pasta Downloads. No Spresenter: Configurações › Plugins › Instalar (.zip). Ele mostra um elemento quando uma mídia escolhida entra no ar.',
+      ),
+    ),
+  );
+}
 function remoteCard() {
   if (!remoteAsked) {
     remoteAsked = true;
@@ -4474,7 +4586,7 @@ const ADVANCED = [
   'Modelos próprios',
   'Perfis de culto',
   'Tamanho das fontes no OBS',
-  'Stream Deck, Companion e outros',
+  'Endereços para outros controles',
 ];
 let simpleMode = true;
 try {

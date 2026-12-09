@@ -1,0 +1,136 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "Church Lower Thirds",
+  "Version": "1.0.0.0",
+  "Author": "Culto em Off",
+  "Description": "Show and hide the graphics of Church Lower Thirds: names, corner badge, bottom bar, offerings, schedule, countdown, raffle, the order of service and the service profiles.",
+  "URL": "https://www.cultoemoff.com.br",
+  "Icon": "imgs/plugin",
+  "Category": "Church Lower Thirds",
+  "CategoryIcon": "imgs/category",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "disabled"
+  },
+  "PropertyInspectorPath": "ui/inspector.html",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.5"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "UUID": "com.cultoemoff.churchlowerthirds",
+  "Actions": [
+    {
+      "UUID": "com.cultoemoff.churchlowerthirds.element",
+      "Name": "Element on / off",
+      "Tooltip": "Shows or hides an element (name, corner badge, bottom bar, offerings, schedule…); the key lights up while it is on air.",
+      "Icon": "imgs/actions/element",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/keys/top",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "TitleColor": "#ffffff"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.cultoemoff.churchlowerthirds.name",
+      "Name": "Name",
+      "Tooltip": "Shows a saved name; the key shows the name and lights up while it is on air.",
+      "Icon": "imgs/actions/name",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/keys/name",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "TitleColor": "#ffffff"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.cultoemoff.churchlowerthirds.rundown",
+      "Name": "Rundown",
+      "Tooltip": "Next step, previous step or start over; the key shows what comes next.",
+      "Icon": "imgs/actions/rundown",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/keys/rundown-next",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "TitleColor": "#ffffff"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.cultoemoff.churchlowerthirds.raffle",
+      "Name": "Raffle",
+      "Tooltip": "Draws, or starts a new raffle.",
+      "Icon": "imgs/actions/raffle",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/keys/raffle-draw",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "TitleColor": "#ffffff"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.cultoemoff.churchlowerthirds.profile",
+      "Name": "Service profile",
+      "Tooltip": "Changes to another service profile; the key lights up on the one in use.",
+      "Icon": "imgs/actions/profile",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/keys/profile",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "TitleColor": "#ffffff"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.cultoemoff.churchlowerthirds.hideall",
+      "Name": "Clear everything",
+      "Tooltip": "Takes every element off air at once.",
+      "Icon": "imgs/actions/hideall",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/keys/hideall",
+          "ShowTitle": true,
+          "TitleAlignment": "bottom",
+          "FontSize": 11,
+          "TitleColor": "#ffffff"
+        }
+      ],
+      "SupportedInMultiActions": true
+    }
+  ]
+}

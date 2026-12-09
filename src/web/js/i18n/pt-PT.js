@@ -108,6 +108,10 @@ export default {
   'Sorteia agora e mostra o resultado na tela': 'Sorteia agora e mostra o resultado no ecrã',
   'O sorteio é feito no painel do OBS (aba "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.':
     'O sorteio é feito no painel do OBS (separador "Sorteio") ou por uma tecla do Stream Deck. Quem sorteia é o programa, e todas as fontes mostram o mesmo resultado. Cada linha da lista sai uma vez só no mesmo sorteio.',
+  'Salvar o arquivo…': 'Guardar o ficheiro…',
+  'Salvo em: {path}': 'Guardado em: {path}',
+  'Salva o plugin na pasta Downloads. No Spresenter: Configurações › Plugins › Instalar (.zip). Ele mostra um elemento quando uma mídia escolhida entra no ar.':
+    'Guarda o plugin na pasta Transferências. No Spresenter: Definições › Plugins › Instalar (.zip). Mostra um elemento quando um conteúdo escolhido entra no ar.',
   'Seus arquivos': 'Os seus ficheiros',
   'Esta pasta guarda as configurações, os nomes, as imagens e os arquivos das fontes do OBS. Copie a pasta inteira para fazer backup.':
     'Esta pasta guarda as definições, os nomes, as imagens e os ficheiros das fontes do OBS. Copie a pasta inteira para fazer backup.',
@@ -324,4 +328,6 @@ export default {
     'Durante quantos segundos os nomes correm antes de parar. Em 0, o resultado aparece de imediato.',
   'Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.':
     'Cada linha é uma participação: um nome escrito em duas linhas tem duas hipóteses e pode sair duas vezes. A lista também pode ser colada no painel do OBS.',
+  'Salva o módulo na pasta Downloads. No Companion 4.0 ou mais novo: Modules › Import module package.':
+    'Guarda o módulo na pasta Transferências. No Companion 4.0 ou mais recente: Modules › Import module package.',
 };

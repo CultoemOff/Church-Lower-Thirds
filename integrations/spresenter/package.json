@@ -1,0 +1,14 @@
+{
+  "name": "com.cultoemoff.church-lower-thirds",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Spresenter plugin for Church Lower Thirds, by Culto em Off",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "dependencies": {
+    "@spresenter/plugin-sdk": "file:sdk/spresenter-plugin-sdk.tgz"
+  },
+  "devDependencies": {
+    "adm-zip": "^0.5.17"
+  }
+}

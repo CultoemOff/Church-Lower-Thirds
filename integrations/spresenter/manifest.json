@@ -1,0 +1,14 @@
+{
+  "id": "com.cultoemoff.church-lower-thirds",
+  "name": "Church Lower Thirds",
+  "version": "1.0.0",
+  "description": "Shows and hides the graphics of Church Lower Thirds from Spresenter, by hand or by itself when a chosen media goes on air.",
+  "author": "Culto em Off",
+  "minAppVersion": "0.3.0",
+  "sdk": "0.4.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui/index.html",
+  "background": true,
+  "permissions": ["outputs:read", "live:read", "assets:read", "net:connect"],
+  "panels": [{ "id": "main", "title": "Church Lower Thirds", "icon": "captions" }]
+}

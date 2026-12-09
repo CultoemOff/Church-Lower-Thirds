@@ -309,3 +309,9 @@ O sorteio é feito no painel do OBS (separador "Sorteio") ou por uma tecla do St
 
 Cada linha é uma participação: um nome escrito em duas linhas tem duas chances e pode sair duas vezes. A lista também pode ser colada no painel do OBS.
 Cada linha é uma participação: um nome escrito em duas linhas tem duas hipóteses e pode sair duas vezes. A lista também pode ser colada no painel do OBS.
+
+Salva o módulo na pasta Downloads. No Companion 4.0 ou mais novo: Modules › Import module package.
+Guarda o módulo na pasta Transferências. No Companion 4.0 ou mais recente: Modules › Import module package.
+
+Salva o plugin na pasta Downloads. No Spresenter: Configurações › Plugins › Instalar (.zip). Ele mostra um elemento quando uma mídia escolhida entra no ar.
+Guarda o plugin na pasta Transferências. No Spresenter: Definições › Plugins › Instalar (.zip). Mostra um elemento quando um conteúdo escolhido entra no ar.

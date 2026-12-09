@@ -1,6 +1,6 @@
 {
   "name": "church-lower-thirds",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "description": "Church Lower Thirds by Culto em Off | Free lower thirds & overlays for church live streams in OBS Studio",
   "license": "SEE LICENSE IN LICENSE.txt",
@@ -11,10 +11,11 @@
     "start": "tsx src/server/index.ts",
     "typecheck": "tsc --noEmit",
     "build": "tsc",
-    "format": "prettier --write src test scripts .github",
-    "format:check": "prettier --check src test scripts .github",
+    "format": "prettier --write src test scripts .github integrations/core integrations/streamdeck integrations/ulanzi/src integrations/ulanzi/*.json integrations/build.mjs integrations/companion/src integrations/companion/check.mjs integrations/companion/companion integrations/spresenter/src integrations/spresenter/manifest.json",
+    "format:check": "prettier --check src test scripts .github integrations/core integrations/streamdeck integrations/ulanzi/src integrations/ulanzi/*.json integrations/build.mjs integrations/companion/src integrations/companion/check.mjs integrations/companion/companion integrations/spresenter/src integrations/spresenter/manifest.json",
     "test": "node --import tsx --test test/*.test.ts",
     "lint": "eslint src/web",
+    "build:integrations": "node integrations/build.mjs",
     "i18n": "node scripts/build-i18n.mjs && prettier --write src/web/js/i18n"
   },
   "dependencies": {
@@ -26,6 +27,7 @@
     "@types/express": "^5.0.3",
     "@types/node": "^24.3.0",
     "@types/ws": "^8.18.1",
+    "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",

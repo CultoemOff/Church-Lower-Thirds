@@ -1,0 +1,129 @@
+{
+  "Author": "Culto em Off",
+  "Name": "Church Lower Thirds",
+  "Description": "Show and hide the graphics of Church Lower Thirds: names, corner badge, bottom bar, offerings, schedule, countdown, raffle, the order of service and the service profiles.",
+  "Icon": "resources/plugin.png",
+  "Version": "1.0.0",
+  "Category": "Church Lower Thirds",
+  "CategoryIcon": "resources/category.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds",
+  "Actions": [
+    {
+      "Name": "Element on / off",
+      "Icon": "resources/actions/element.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Element on / off",
+          "Image": "resources/keys/top.png"
+        }
+      ],
+      "Tooltip": "Shows or hides an element (name, corner badge, bottom bar, offerings, schedule…); the key lights up while it is on air.",
+      "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds.element",
+      "SupportedInMultiActions": true,
+      "Controllers": ["Keypad"],
+      "Devices": []
+    },
+    {
+      "Name": "Name",
+      "Icon": "resources/actions/name.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Name",
+          "Image": "resources/keys/name.png"
+        }
+      ],
+      "Tooltip": "Shows a saved name; the key shows the name and lights up while it is on air.",
+      "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds.name",
+      "SupportedInMultiActions": true,
+      "Controllers": ["Keypad"],
+      "Devices": []
+    },
+    {
+      "Name": "Rundown",
+      "Icon": "resources/actions/rundown.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Rundown",
+          "Image": "resources/keys/rundown-next.png"
+        }
+      ],
+      "Tooltip": "Next step, previous step or start over; the key shows what comes next.",
+      "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds.rundown",
+      "SupportedInMultiActions": true,
+      "Controllers": ["Keypad"],
+      "Devices": []
+    },
+    {
+      "Name": "Raffle",
+      "Icon": "resources/actions/raffle.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Raffle",
+          "Image": "resources/keys/raffle-draw.png"
+        }
+      ],
+      "Tooltip": "Draws, or starts a new raffle.",
+      "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds.raffle",
+      "SupportedInMultiActions": true,
+      "Controllers": ["Keypad"],
+      "Devices": []
+    },
+    {
+      "Name": "Service profile",
+      "Icon": "resources/actions/profile.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Service profile",
+          "Image": "resources/keys/profile.png"
+        }
+      ],
+      "Tooltip": "Changes to another service profile; the key lights up on the one in use.",
+      "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds.profile",
+      "SupportedInMultiActions": true,
+      "Controllers": ["Keypad"],
+      "Devices": []
+    },
+    {
+      "Name": "Clear everything",
+      "Icon": "resources/actions/hideall.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Clear everything",
+          "Image": "resources/keys/hideall.png"
+        }
+      ],
+      "Tooltip": "Takes every element off air at once.",
+      "UUID": "com.cultoemoff.ulanzistudio.churchlowerthirds.hideall",
+      "SupportedInMultiActions": true,
+      "Controllers": ["Keypad"],
+      "Devices": []
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Software": {
+    "MinVersion": "3.0.11"
+  }
+}

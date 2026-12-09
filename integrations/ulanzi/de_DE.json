@@ -1,0 +1,30 @@
+{
+  "Name": "Church Lower Thirds",
+  "Description": "Blendet die Grafiken von Church Lower Thirds ein und aus: Namen, Badge, untere Leiste, Opfer, Programm, Countdown, Verlosung, den Ablauf und die Profile.",
+  "Actions": [
+    {
+      "Name": "Element ein / aus",
+      "Tooltip": "Blendet ein Element ein oder aus (Name, Badge, untere Leiste, Opfer, Programm…); die Taste leuchtet, solange es auf Sendung ist."
+    },
+    {
+      "Name": "Name",
+      "Tooltip": "Blendet einen gespeicherten Namen ein; die Taste zeigt den Namen und leuchtet, solange er auf Sendung ist."
+    },
+    {
+      "Name": "Ablauf",
+      "Tooltip": "Nächster Schritt, vorheriger Schritt oder neu beginnen; die Taste zeigt, was als Nächstes kommt."
+    },
+    {
+      "Name": "Verlosung",
+      "Tooltip": "Zieht, oder beginnt eine neue Verlosung."
+    },
+    {
+      "Name": "Gottesdienstprofil",
+      "Tooltip": "Wechselt zu einem anderen Profil; die Taste leuchtet beim aktiven Profil."
+    },
+    {
+      "Name": "Alles ausblenden",
+      "Tooltip": "Blendet alle Elemente auf einmal aus."
+    }
+  ]
+}

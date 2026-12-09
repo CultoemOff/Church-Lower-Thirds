@@ -5,3 +5,5 @@ dist/
 .DS_Store
 Thumbs.db
 .vscode/
+integrations/companion/pkg/
+integrations/companion/*.tgz

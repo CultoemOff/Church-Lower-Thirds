@@ -1,0 +1,21 @@
+{
+  "id": "cultoemoff-churchlowerthirds",
+  "name": "cultoemoff-churchlowerthirds",
+  "shortname": "churchlowerthirds",
+  "description": "Church Lower Thirds by Culto em Off: names, corner badge, bottom bar, offerings, schedule, countdown, raffle, order of service and profiles",
+  "manufacturer": "Culto em Off",
+  "products": ["Church Lower Thirds"],
+  "keywords": ["lower third", "overlay", "graphics", "church", "OBS"],
+  "version": "0.0.0",
+  "license": "Proprietary (free to use): see LICENSE.txt of Church Lower Thirds",
+  "repository": "https://github.com/CultoemOff/Church-Lower-Thirds-Releases",
+  "bugs": "https://github.com/CultoemOff/Church-Lower-Thirds-Releases/issues",
+  "maintainers": [{ "name": "Culto em Off", "email": "contato@cultoemoff.com.br" }],
+  "legacyIds": [],
+  "runtime": {
+    "type": "node22",
+    "api": "nodejs-ipc",
+    "apiVersion": "0.0.0",
+    "entrypoint": "../src/main.js"
+  }
+}
