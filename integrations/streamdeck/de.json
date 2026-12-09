@@ -1,0 +1,29 @@
+{
+  "Description": "Blendet die Grafiken von Church Lower Thirds ein und aus: Namen, Badge, untere Leiste, Opfer, Programm, Countdown, Verlosung, den Ablauf und die Profile.",
+  "Name": "Church Lower Thirds",
+  "Category": "Church Lower Thirds",
+  "com.cultoemoff.churchlowerthirds.element": {
+    "Name": "Element ein / aus",
+    "Tooltip": "Blendet ein Element ein oder aus (Name, Badge, untere Leiste, Opfer, Programm…); die Taste leuchtet, solange es auf Sendung ist."
+  },
+  "com.cultoemoff.churchlowerthirds.name": {
+    "Name": "Name",
+    "Tooltip": "Blendet einen gespeicherten Namen ein; die Taste zeigt den Namen und leuchtet, solange er auf Sendung ist."
+  },
+  "com.cultoemoff.churchlowerthirds.rundown": {
+    "Name": "Ablauf",
+    "Tooltip": "Nächster Schritt, vorheriger Schritt oder neu beginnen; die Taste zeigt, was als Nächstes kommt."
+  },
+  "com.cultoemoff.churchlowerthirds.raffle": {
+    "Name": "Verlosung",
+    "Tooltip": "Zieht, oder beginnt eine neue Verlosung."
+  },
+  "com.cultoemoff.churchlowerthirds.profile": {
+    "Name": "Gottesdienstprofil",
+    "Tooltip": "Wechselt zu einem anderen Profil; die Taste leuchtet beim aktiven Profil."
+  },
+  "com.cultoemoff.churchlowerthirds.hideall": {
+    "Name": "Alles ausblenden",
+    "Tooltip": "Blendet alle Elemente auf einmal aus."
+  }
+}

@@ -69,6 +69,17 @@ import {
   useProfile,
 } from './store.js';
 
+import { integrationState } from './integrationState.js';
+import {
+  PACKAGES,
+  exportPackage,
+  findIntegrationsDir,
+  installIntegration,
+  integrationStatus,
+  packaged,
+  type PackageName,
+} from './integrations.js';
+
 const here = dirname(fileURLToPath(import.meta.url));
 const appVersion: string = (() => {
   for (const p of [join(here, '..', '..', 'package.json'), join(here, '..', 'package.json')])
@@ -225,6 +236,44 @@ app.get('/api/health', (_q, r) =>
   r.json({ ok: true, app: 'church-lower-thirds', version: appVersion, owner }),
 );
 app.get('/api/state', (_q, r) => r.json(state()));
+
+// ---- Plugins: Stream Deck, Ulanzi, Companion, Spresenter ----
+// A small picture of what is on air and of the lists, for the plugins to draw their keys.
+app.get('/api/integrations/state', (_q, r) =>
+  r.json(integrationState(config, live, appVersion, install.language)),
+);
+// The deck plugins are installed from the settings; the Companion module and the Spresenter
+// plugin are saved as files for the person to import there.
+const integrationsDir = findIntegrationsDir(
+  [join(here, '..', '..'), join(here, '..')].find((d) => existsSync(join(d, 'integrations'))) ||
+    join(here, '..', '..'),
+);
+app.get('/api/integrations', (_q, r) =>
+  r.json({
+    decks: integrationStatus(integrationsDir),
+    packages: Object.fromEntries(
+      PACKAGES.map((name) => {
+        const { bundled, version } = packaged(integrationsDir, name);
+        return [name, { bundled, version }];
+      }),
+    ),
+  }),
+);
+app.post('/api/integrations/:name/export', async (q, r) => {
+  try {
+    if (!PACKAGES.includes(q.params.name as PackageName)) throw new Error('Unknown package');
+    r.json(await exportPackage(integrationsDir, q.params.name as PackageName));
+  } catch (e) {
+    fail(r, e, 404);
+  }
+});
+app.post('/api/integrations/:name/install', async (q, r) => {
+  try {
+    r.json(await installIntegration(q.params.name, integrationsDir));
+  } catch (e) {
+    fail(r, e);
+  }
+});
 
 app.put('/api/config', async (q, r) => {
   try {

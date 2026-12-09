@@ -177,7 +177,7 @@ _Os modelos aparecem como vão ficar, já com o nome e o logo da igreja._
 | Perfis                  | Guardam conjuntos separados (nome da igreja, logo, aparência, nomes, ofertas e textos) para cada culto ou evento |
 | Lista de nomes          | Entra colada ou por arquivo CSV, com busca no painel                                                             |
 | Layout vertical         | Fontes próprias em 1080 × 1920 para transmissões na vertical                                                     |
-| Stream Deck e Companion | Endereços HTTP para mostrar e esconder os elementos, sem plugin                                                  |
+| Stream Deck, Ulanzi, Companion e Spresenter | Plugins que vêm com o programa: teclas com os nomes da sua lista, acesas enquanto o elemento está no ar; no Spresenter, um elemento entra no ar sozinho quando uma mídia escolhida entra. Os endereços HTTP continuam funcionando, sem plugin |
 | Compartilhamento        | Modelos próprios e perfis viajam em arquivo de uma igreja a outra                                                |
 | Atualização             | O programa avisa quando há versão nova e atualiza com um clique                                                  |
 | Idiomas                 | Português (Brasil e Portugal), inglês, espanhol, francês, italiano e alemão                                      |

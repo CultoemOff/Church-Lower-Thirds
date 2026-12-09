@@ -137,6 +137,14 @@ const ERRORS = [
   [/Comment is empty/, 'Escreva o comentário antes de mostrar.'],
   [/Unknown setting/, 'Esta versão do painel não combina com o programa: recarregue o painel.'],
   [/HTTP 413|too large/i, 'Arquivo grande demais (máximo de 8 MB).'],
+  [/Stream Deck app not found/, 'O programa do Stream Deck não foi encontrado neste computador.'],
+  [/Ulanzi Studio not found/, 'O Ulanzi Studio não foi encontrado neste computador.'],
+  [
+    /only available on Windows and macOS/,
+    'A instalação automática está disponível no Windows e no macOS.',
+  ],
+  [/Plugin package not found/, 'O plugin não veio nesta instalação.'],
+  [/not part of this installation/, 'Não veio nesta instalação.'],
 ];
 export const friendly = (msg) => (ERRORS.find(([re]) => re.test(msg)) || [, msg])[1];
 

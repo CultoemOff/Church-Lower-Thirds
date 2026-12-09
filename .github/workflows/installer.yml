@@ -45,6 +45,15 @@ jobs:
           # The licenses of what the program is built with travel with it.
           node scripts\build-notices.mjs package\app package\app\THIRD-PARTY-NOTICES.txt
           if ($LASTEXITCODE -ne 0) { throw "Third-party notices were not written." }
+          # The plugins travel with the program: Stream Deck and Ulanzi are installed from the
+          # settings; the Companion module and the Spresenter plugin are saved as files.
+          npm run build:integrations
+          if ($LASTEXITCODE -ne 0) { throw "The plugins were not built." }
+          $out = 'package\app\integrations'
+          New-Item -ItemType Directory -Force $out | Out-Null
+          Copy-Item -Force integrations\dist\com.cultoemoff.churchlowerthirds.streamDeckPlugin, integrations\dist\integrations.json $out
+          Copy-Item -Force integrations\dist\cultoemoff-churchlowerthirds-*.tgz, integrations\dist\com.cultoemoff.church-lower-thirds-*.zip $out
+          Copy-Item -Recurse -Force integrations\dist\com.cultoemoff.churchlowerthirds.ulanziPlugin $out
       - name: Build installer
         shell: pwsh
         run: |
@@ -298,6 +307,19 @@ jobs:
           netsh advfirewall firewall show rule name="Church Lower Thirds" | Out-Null
           if ($LASTEXITCODE -ne 0) { throw "Firewall rule for the panel on the network was not created" }
           Write-Host "Panel on the network OK at $lan; firewall rule present"
+          # The plugins came with the program, and the ones handed over as files can be saved.
+          $plug = Invoke-RestMethod "$base/api/integrations"
+          foreach ($d in $plug.decks) {
+            if (-not $d.bundled -or -not $d.supported) { throw "Plugin package for $($d.name) not found by the installed server" }
+          }
+          foreach ($name in 'companion', 'spresenter') {
+            if (-not $plug.packages.$name.bundled) { throw "The $name package is not in the installed program" }
+            $saved = (Invoke-RestMethod "$base/api/integrations/$name/export" -Method Post -ContentType 'application/json' -Body '{}').saved
+            if (-not (Test-Path $saved) -or (Get-Item $saved).Length -lt 5000) { throw "The $name package was not saved: $saved" }
+            Write-Host "$name $($plug.packages.$name.version) saved as $saved"
+          }
+          $forPlugins = Invoke-RestMethod "$base/api/integrations/state"
+          if ($forPlugins.app -ne 'church-lower-thirds' -or -not $forPlugins.names.Count -or $null -eq $forPlugins.elements.top.on) { throw "State for the plugins: $($forPlugins | ConvertTo-Json -Compress -Depth 4)" }
           Write-Host "Installed server v$version OK; fonts: $(@($fonts).Count)"
       - name: Installer test 3 of 5 - update over itself, change of folder
         shell: pwsh
@@ -471,6 +493,12 @@ jobs:
           cp package.json package-lock.json LICENSE.txt stage/app/
           (cd stage/app && npm ci --omit=dev)
           node scripts/build-notices.mjs stage/app stage/app/THIRD-PARTY-NOTICES.txt
+          # The plugins travel with the program (see the Windows job).
+          npm run build:integrations
+          mkdir -p stage/app/integrations
+          cp integrations/dist/com.cultoemoff.churchlowerthirds.streamDeckPlugin integrations/dist/integrations.json stage/app/integrations/
+          cp integrations/dist/cultoemoff-churchlowerthirds-*.tgz integrations/dist/com.cultoemoff.church-lower-thirds-*.zip stage/app/integrations/
+          cp -R integrations/dist/com.cultoemoff.churchlowerthirds.ulanziPlugin stage/app/integrations/
       - name: Build package
         run: |
           version=$(node -p "require('./package.json').version")
@@ -536,6 +564,15 @@ jobs:
           drawn=$(curl -fs -X POST "$base/api/live/raffle/draw")
           node -e "const r = JSON.parse(process.argv[1]).live.raffle, w = r.winners.map(Number); if (!r.on || w.length !== 3 || new Set(w).size !== 3 || w.some((n) => !(n >= 1 && n <= 50))) { console.error('The raffle gave', r); process.exit(1) }" "$drawn"
           curl -fs -X POST "$base/api/live/raffle/hide" > /dev/null
+          # The plugins came with the program, and the ones handed over as files can be saved.
+          plug=$(curl -fs "$base/api/integrations")
+          node -e "const p = JSON.parse(process.argv[1]); if (p.decks.some((d) => !d.bundled || !d.supported) || !p.packages.companion.bundled || !p.packages.spresenter.bundled) { console.error(JSON.stringify(p)); process.exit(1) }" "$plug"
+          saved=$(curl -fs -X POST -H 'content-type: application/json' -d '{}' "$base/api/integrations/companion/export" | node -e "console.log(JSON.parse(require('fs').readFileSync(0)).saved)")
+          tar tzf "$saved" | grep -q 'companion/manifest.json' || { echo "The Companion module was not saved: $saved"; exit 1; }
+          saved=$(curl -fs -X POST -H 'content-type: application/json' -d '{}' "$base/api/integrations/spresenter/export" | node -e "console.log(JSON.parse(require('fs').readFileSync(0)).saved)")
+          unzip -l "$saved" | grep -q 'dist/code.js' || { echo "The Spresenter plugin was not saved: $saved"; exit 1; }
+          curl -fs "$base/api/integrations/state" | node -e "const s = JSON.parse(require('fs').readFileSync(0)); if (s.app !== 'church-lower-thirds' || !s.names.length || typeof s.elements.top.on !== 'boolean') { console.error(s); process.exit(1) }"
+          echo "Plugins OK: $plug"
           echo "Installed server v$version OK on macOS."
       - name: Package test 2 of 3 - the update check and download
         run: |

@@ -1,0 +1,29 @@
+{
+  "Description": "Muestra y oculta los gráficos de Church Lower Thirds: nombres, sello, barra inferior, ofrendas, agenda, cuenta atrás, sorteo, el guion del culto y los perfiles.",
+  "Name": "Church Lower Thirds",
+  "Category": "Church Lower Thirds",
+  "com.cultoemoff.churchlowerthirds.element": {
+    "Name": "Elemento: mostrar / ocultar",
+    "Tooltip": "Muestra u oculta un elemento (nombre, sello, barra inferior, ofrendas, agenda…); la tecla se ilumina mientras está al aire."
+  },
+  "com.cultoemoff.churchlowerthirds.name": {
+    "Name": "Nombre",
+    "Tooltip": "Muestra un nombre guardado; la tecla muestra el nombre y se ilumina mientras está al aire."
+  },
+  "com.cultoemoff.churchlowerthirds.rundown": {
+    "Name": "Guion",
+    "Tooltip": "Paso siguiente, paso anterior o reiniciar; la tecla muestra lo que viene después."
+  },
+  "com.cultoemoff.churchlowerthirds.raffle": {
+    "Name": "Sorteo",
+    "Tooltip": "Sortea, o empieza un nuevo sorteo."
+  },
+  "com.cultoemoff.churchlowerthirds.profile": {
+    "Name": "Perfil de culto",
+    "Tooltip": "Cambia a otro perfil de culto; la tecla se ilumina en el perfil en uso."
+  },
+  "com.cultoemoff.churchlowerthirds.hideall": {
+    "Name": "Quitar todo del aire",
+    "Tooltip": "Quita del aire todos los elementos a la vez."
+  }
+}

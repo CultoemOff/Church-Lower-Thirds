@@ -1,0 +1,63 @@
+/* What the shared kit of Spresenter does not have: the grid of elements and the rule list. */
+body {
+  margin: 0;
+}
+.cltGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 6px;
+}
+.cltGrid .sp-btn {
+  width: 100%;
+  white-space: normal;
+  line-height: 1.2;
+  min-height: 38px;
+}
+.cltGrid .sp-btn.onAir {
+  background: #c0283a;
+  border-color: #c0283a;
+  color: #fff;
+}
+.cltRules {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cltRule {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius);
+  background: var(--sp-bg-inset);
+}
+.cltRule.holding {
+  border-color: var(--sp-success);
+}
+.cltRule.off {
+  opacity: 0.55;
+}
+.cltRule b {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.cltRule small {
+  color: var(--sp-text-muted);
+}
+.cltRule input {
+  width: 16px;
+  height: 16px;
+}
+.cltNew {
+  display: grid;
+  gap: 8px;
+}
+.cltSearch {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px;
+}

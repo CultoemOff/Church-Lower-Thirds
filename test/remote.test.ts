@@ -75,6 +75,9 @@ test('the network reaches the panel and what the panel needs, and nothing else',
     '/dock%2f..%2fsettings',
     '/DOCK',
     '/ws',
+    // The plugins are for this computer only.
+    '/api/integrations',
+    '/api/integrations/state',
   ])
     assert.ok(!allowedPath('GET', path), path);
   for (const path of [
@@ -95,6 +98,8 @@ test('the network reaches the panel and what the panel needs, and nothing else',
     '/api/live/lower',
     '/api/live/lower/show/extra',
     '/dock',
+    '/api/integrations/streamdeck/install',
+    '/api/integrations/companion/export',
   ])
     assert.ok(!allowedPath('POST', path), path);
   for (const method of ['PUT', 'DELETE', 'PATCH', 'OPTIONS']) {

@@ -526,6 +526,38 @@ export default {
     'The raffle list is empty: write the names, one per line.',
   'Todos já foram sorteados. Clique em "Novo sorteio" para começar de novo.':
     'Everyone was already drawn. Click "New raffle" to start again.',
+  'Plugins: Stream Deck, Ulanzi, Companion e Spresenter':
+    'Plugins: Stream Deck, Ulanzi, Companion and Spresenter',
+  'Com os plugins, as teclas mostram os nomes da sua lista e acendem enquanto o elemento está no ar. Os plugins só funcionam com o Church Lower Thirds aberto neste computador.':
+    'With the plugins, the keys show the names of your list and light up while the element is on air. The plugins only work with Church Lower Thirds open on this computer.',
+  'A instalação automática está disponível no Windows e no macOS.':
+    'Automatic install is available on Windows and macOS.',
+  'O plugin não veio nesta instalação.': 'The plugin did not come with this installation.',
+  'O programa do Stream Deck não foi encontrado neste computador.':
+    'The Stream Deck app was not found on this computer.',
+  'O Ulanzi Studio não foi encontrado neste computador.':
+    'Ulanzi Studio was not found on this computer.',
+  'Instalado (v{old}). Há uma versão nova: v{new}.':
+    'Installed (v{old}). There is a new version: v{new}.',
+  'Instalado (v{version}).': 'Installed (v{version}).',
+  'Não instalado.': 'Not installed.',
+  'Atualizar plugin': 'Update plugin',
+  Reinstalar: 'Reinstall',
+  'Instalar plugin': 'Install plugin',
+  'Não veio nesta instalação.': 'It did not come with this installation.',
+  'Salvar o arquivo…': 'Save the file…',
+  'Salvo em: {path}': 'Saved in: {path}',
+  'O Stream Deck abriu para confirmar a instalação':
+    'Stream Deck opened to confirm the installation',
+  'Plugin instalado. O Ulanzi Studio foi reiniciado.':
+    'Plugin installed. Ulanzi Studio was restarted.',
+  'Salva o módulo na pasta Downloads. No Companion 4.0 ou mais novo: Modules › Import module package.':
+    'Saves the module in the Downloads folder. In Companion 4.0 or later: Modules › Import module package.',
+  'Salva o plugin na pasta Downloads. No Spresenter: Configurações › Plugins › Instalar (.zip). Ele mostra um elemento quando uma mídia escolhida entra no ar.':
+    'Saves the plugin in the Downloads folder. In Spresenter: Settings › Plugins › Install (.zip). It shows an element when a chosen media goes on air.',
+  'Endereços para outros controles': 'Addresses for other controllers',
+  'Estes endereços mostram e escondem os elementos sem plugin, em qualquer programa que abra um endereço. No Stream Deck, sem o plugin, use a ação "Site" com "Acessar em segundo plano".':
+    'These addresses show and hide the elements with no plugin, from any program that opens an address. On Stream Deck, without the plugin, use the "Website" action with "Access in background".',
   'No ar agora': 'On air now',
   'No ar': 'On air',
   'Fora do ar': 'Off air',

@@ -1,0 +1,30 @@
+{
+  "Name": "Church Lower Thirds",
+  "Description": "Affichez et masquez les éléments de Church Lower Thirds : noms, badge, barre du bas, offrandes, programme, décompte, tirage, le déroulé du culte et les profils.",
+  "Actions": [
+    {
+      "Name": "Élément : afficher / masquer",
+      "Tooltip": "Affiche ou masque un élément (nom, badge, barre du bas, offrandes, programme…) ; la touche s'allume tant qu'il est à l'antenne."
+    },
+    {
+      "Name": "Nom",
+      "Tooltip": "Affiche un nom enregistré ; la touche montre le nom et s'allume tant qu'il est à l'antenne."
+    },
+    {
+      "Name": "Déroulé",
+      "Tooltip": "Étape suivante, étape précédente ou recommencer ; la touche montre ce qui vient ensuite."
+    },
+    {
+      "Name": "Tirage",
+      "Tooltip": "Tire au sort, ou commence un nouveau tirage."
+    },
+    {
+      "Name": "Profil de culte",
+      "Tooltip": "Passe à un autre profil ; la touche s'allume sur le profil utilisé."
+    },
+    {
+      "Name": "Tout retirer de l'antenne",
+      "Tooltip": "Retire tous les éléments de l'antenne d'un coup."
+    }
+  ]
+}

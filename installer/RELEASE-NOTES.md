@@ -1,6 +1,6 @@
-**Church Lower Thirds 1.4** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
+**Church Lower Thirds 1.5** — lower thirds e overlays para transmissões de igrejas no OBS Studio, para **Windows e macOS**. Gratuito.
 
-Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.4: the program is now also in French (Français), from the installer to the panels.
+Free lower thirds & overlays for church live streams in OBS Studio, for **Windows and macOS**. New in 1.5: plugins for Stream Deck, Ulanzi, Bitfocus Companion and Spresenter come with the program.
 
 ### Download
 
@@ -13,6 +13,14 @@ Free lower thirds & overlays for church live streams in OBS Studio, for **Window
 
 - **Windows:** se o SmartScreen avisar, clique em **Mais informações › Executar assim mesmo**.
 - **macOS:** o pacote ainda não é assinado pela Apple. No macOS 15 ou mais novo, abra **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; no 13 e no 14, clique no arquivo com o botão direito e escolha **Abrir**.
+
+### Novidades da 1.5
+
+- **Plugins para Stream Deck e Ulanzi.** Instalados com um clique em **Configurações › OBS e atalhos**. As teclas mostram os nomes da sua lista e acendem enquanto o elemento está no ar. Há teclas para cada elemento, para um nome da lista, para o roteiro (a tecla "próximo" mostra o que vem a seguir), para o sorteio, para os perfis de culto e para tirar tudo do ar.
+- **Módulo para Bitfocus Companion.** O botão "Salvar o arquivo…" deixa o módulo na pasta Downloads; no Companion 4.0 ou mais novo, use **Modules › Import module package**. Traz ações, feedbacks, variáveis e botões prontos, e acompanha na hora o que acontece no programa.
+- **Plugin para o Spresenter.** Um painel dentro do Spresenter mostra e esconde os elementos e permite criar regras: **quando uma mídia escolhida entra no ar, o Church Lower Thirds mostra um elemento ou um nome** (e esconde quando a mídia sai, se você quiser), avança o roteiro, troca de perfil ou tira tudo do ar. Instale pelo arquivo .zip salvo na pasta Downloads.
+- Os endereços HTTP continuam funcionando para quem não usa os plugins.
+- Logo novo do Culto em Off na página Sobre.
 
 ### Novidades da 1.4
 
