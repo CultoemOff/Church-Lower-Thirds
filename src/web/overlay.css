@@ -3442,3 +3442,33 @@ img:not([src]) {
   width: 52px;
   height: 52px;
 }
+
+/* Guides of the layout editor: grid, thirds, centre and safe area over the stage */
+.edit .guides {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+}
+.edit .guides line {
+  stroke: rgba(255, 255, 255, 0.14);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.edit .guides line.third {
+  stroke: rgba(255, 255, 255, 0.3);
+  stroke-dasharray: 8 8;
+}
+.edit .guides line.centre {
+  stroke: rgba(79, 124, 255, 0.6);
+}
+.edit .guides line.safe {
+  stroke: rgba(255, 196, 0, 0.55);
+  stroke-dasharray: 14 10;
+}
+.edit .guides line.snap {
+  stroke: #ff3d8a;
+  stroke-width: 2;
+}

@@ -1,0 +1,27 @@
+Mostrar guias: grade, terços, centro e área segura
+Show guides: grid, thirds, centre and safe area
+Mostrar guías: cuadrícula, tercios, centro y área segura
+Mostra guide: griglia, terzi, centro e area sicura
+Hilfslinien zeigen: Raster, Drittel, Mitte und sicherer Bereich
+Afficher les guides : grille, tiers, centre et zone sûre
+
+A área segura (5% de cada borda) é onde toda TV e todo celular ainda mostram a imagem.
+The safe area (5% in from each edge) is where every TV and every phone still shows the picture.
+El área segura (5% desde cada borde) es donde toda TV y todo móvil aún muestran la imagen.
+L'area sicura (5% da ogni bordo) è dove ogni TV e ogni telefono mostrano ancora l'immagine.
+Der sichere Bereich (5% von jedem Rand) ist dort, wo jeder Fernseher und jedes Handy das Bild noch zeigt.
+La zone sûre (5% depuis chaque bord) est celle que toute TV et tout téléphone affichent encore.
+
+Encaixar nos guias ao arrastar
+Snap to the guides while dragging
+Ajustar a las guías al arrastrar
+Aggancia alle guide durante il trascinamento
+Beim Ziehen an den Hilfslinien einrasten
+Aimanter aux guides pendant le déplacement
+
+As bordas e o centro do elemento grudam no guia mais próximo. Segure Alt para posicionar livre.
+The edges and the centre of the element stick to the nearest guide. Hold Alt to place it freely.
+Los bordes y el centro del elemento se pegan a la guía más cercana. Mantén Alt para colocarlo libre.
+I bordi e il centro dell'elemento si agganciano alla guida più vicina. Tieni premuto Alt per posizionarlo liberamente.
+Die Ränder und die Mitte des Elements haften an der nächsten Hilfslinie. Alt gedrückt halten, um frei zu platzieren.
+Les bords et le centre de l'élément se collent au guide le plus proche. Maintenez Alt pour placer librement.

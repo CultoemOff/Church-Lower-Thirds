@@ -1126,8 +1126,73 @@ addEventListener('message', (e) => {
 
 // ---- Layout editor: drag to move, drag the corner to resize ----
 const SIZE_LIMITS = { bug: [40, 500] };
+// Guides of the editor: a grid, the thirds, the centre lines and the safe area (5% in from
+// each edge, where every TV and phone still shows the picture). The settings page turns
+// them off with ?guides=0, and the snapping with ?snap=0.
+const GUIDES = edit && params.get('guides') !== '0',
+  SNAP = edit && params.get('snap') !== '0',
+  GRID = W / 32,
+  SAFE = 0.05,
+  SNAP_PX = 12;
+/** The lines an element's edges and centre are drawn to, in stage pixels: [value, kind]. */
+function guideLines(size) {
+  const lines = [
+    [0, 'edge'],
+    [size, 'edge'],
+    [size / 2, 'centre'],
+    [size / 3, 'third'],
+    [(2 * size) / 3, 'third'],
+    [size * SAFE, 'safe'],
+    [size * (1 - SAFE), 'safe'],
+  ];
+  for (let v = GRID; v < size; v += GRID) lines.push([v, 'grid']);
+  return lines;
+}
+function drawGuides() {
+  const ns = 'http://www.w3.org/2000/svg',
+    svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('class', 'guides');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('aria-hidden', 'true');
+  const line = (x1, y1, x2, y2, kind) => {
+    const l = document.createElementNS(ns, 'line');
+    for (const [k, v] of Object.entries({ x1, y1, x2, y2 })) l.setAttribute(k, v);
+    l.setAttribute('class', kind);
+    svg.append(l);
+    return l;
+  };
+  for (const [x, kind] of guideLines(W)) if (kind !== 'edge') line(x, 0, x, H, kind);
+  for (const [y, kind] of guideLines(H)) if (kind !== 'edge') line(0, y, W, y, kind);
+  // The two lines that light up while something snaps.
+  const hx = line(0, 0, 0, H, 'snap'),
+    hy = line(0, 0, W, 0, 'snap');
+  stage.append(svg);
+  return {
+    show(x, y) {
+      hx.style.display = x == null ? 'none' : '';
+      hy.style.display = y == null ? 'none' : '';
+      if (x != null) (hx.setAttribute('x1', x), hx.setAttribute('x2', x));
+      if (y != null) (hy.setAttribute('y1', y), hy.setAttribute('y2', y));
+    },
+  };
+}
+/**
+ * Moves `pos` (the top-left corner of a box `len` long on this axis) so that its start,
+ * centre or end lands on the nearest guide within SNAP_PX. Returns [pos, guide or null].
+ */
+function snapAxis(pos, len, size) {
+  let best = null;
+  for (const [v] of guideLines(size))
+    for (const edge of [0, len / 2, len]) {
+      const d = v - (pos + edge);
+      if (Math.abs(d) <= SNAP_PX && (!best || Math.abs(d) < Math.abs(best.d))) best = { d, v };
+    }
+  return best ? [pos + best.d, best.v] : [pos, null];
+}
 function enableEdit() {
   const tell = (message) => parent.postMessage({ source: 'clt-edit', ...message }, location.origin);
+  const guides = GUIDES ? drawGuides() : null;
+  if (guides) guides.show(null, null);
   for (const [el, root] of Object.entries(roots)) {
     const scaler = root.querySelector('.scaler');
     const handle = document.createElement('div');
@@ -1137,7 +1202,13 @@ function enableEdit() {
       const s = stage.getBoundingClientRect(),
         r = scaler.getBoundingClientRect(),
         k = s.width / W;
-      return { k, x: (r.left - s.left) / k, y: (r.top - s.top) / k, w: r.width / k };
+      return {
+        k,
+        x: (r.left - s.left) / k,
+        y: (r.top - s.top) / k,
+        w: r.width / k,
+        h: r.height / k,
+      };
     };
     scaler.addEventListener('pointerdown', (down) => {
       if (!config || !canMove(el)) return;
@@ -1162,14 +1233,25 @@ function enableEdit() {
           if (el === 'bug') root.style.setProperty('--w', size + 'px');
           else root.style.setProperty('--scale', size / 100);
         } else {
-          x = Math.round(Math.min(W - 40, Math.max(-300, start.x + dx)));
-          y = Math.round(Math.min(H - 40, Math.max(-200, start.y + dy)));
+          x = Math.min(W - 40, Math.max(-300, start.x + dx));
+          y = Math.min(H - 40, Math.max(-200, start.y + dy));
+          let gx = null,
+            gy = null;
+          // Alt held: free placement, without the guides pulling.
+          if (SNAP && !e.altKey) {
+            [x, gx] = snapAxis(x, start.w, W);
+            [y, gy] = snapAxis(y, start.h, H);
+          }
+          x = Math.round(x);
+          y = Math.round(y);
+          guides?.show(gx, gy);
           setVars(root, { fx: x + 'px', fy: y + 'px' });
         }
       };
       const up = () => {
         scaler.removeEventListener('pointermove', move);
         root.classList.remove('dragging');
+        guides?.show(null, null);
         tell({ type: 'place', el, x, y, size, vertical });
       };
       scaler.addEventListener('pointermove', move);

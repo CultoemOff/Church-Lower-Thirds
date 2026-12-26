@@ -580,6 +580,13 @@ export default {
   Imagem: 'Bild',
   'Uma imagem de QR Code pronta, enviada por você (do banco ou de um serviço)':
     'Ein fertiges QR-Code-Bild, das du hochlädst (von der Bank oder einem Dienst)',
+  'Mostrar guias: grade, terços, centro e área segura':
+    'Hilfslinien zeigen: Raster, Drittel, Mitte und sicherer Bereich',
+  'A área segura (5% de cada borda) é onde toda TV e todo celular ainda mostram a imagem.':
+    'Der sichere Bereich (5% von jedem Rand) ist dort, wo jeder Fernseher und jedes Handy das Bild noch zeigt.',
+  'Encaixar nos guias ao arrastar': 'Beim Ziehen an den Hilfslinien einrasten',
+  'As bordas e o centro do elemento grudam no guia mais próximo. Segure Alt para posicionar livre.':
+    'Die Ränder und die Mitte des Elements haften an der nächsten Hilfslinie. Alt gedrückt halten, um frei zu platzieren.',
   'No ar agora': 'Jetzt im Bild',
   'No ar': 'Im Bild',
   'Fora do ar': 'Nicht im Bild',
