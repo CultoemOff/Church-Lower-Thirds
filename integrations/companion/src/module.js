@@ -91,22 +91,50 @@ export class ChurchLowerThirds extends InstanceBase {
         width: 12,
         label: 'Church Lower Thirds',
         value:
-          'Church Lower Thirds must be running on this computer. The names, the looks and the order of service are set up there.',
+          'Church Lower Thirds must be running on this computer, or on another computer of the same network with "Allow Companion from another computer" turned on in its settings (OBS and shortcuts page). The names, the looks and the order of service are set up there.',
+      },
+      {
+        type: 'textinput',
+        id: 'host',
+        label: 'Host',
+        tooltip: '127.0.0.1 for this computer, or the address the settings page shows',
+        width: 5,
+        default: '127.0.0.1',
       },
       {
         type: 'number',
         id: 'port',
         label: 'Port',
-        width: 4,
+        width: 3,
         default: 8795,
         min: 1,
         max: 65535,
       },
+      {
+        type: 'textinput',
+        id: 'token',
+        label: 'Token',
+        tooltip: 'Only for another computer: the code the settings page shows',
+        width: 4,
+        default: '',
+      },
     ];
   }
 
+  host() {
+    const h = String(this.config?.host || '').trim();
+    return h && /^[\w.:[\]-]+$/.test(h) ? h : '127.0.0.1';
+  }
   port() {
     return Number(this.config?.port) || 8795;
+  }
+  token() {
+    return String(this.config?.token || '').trim();
+  }
+  /** The token travels in a header; the WebSocket of the browser API has none, so in the URL. */
+  socketUrl() {
+    const token = this.token();
+    return `ws://${this.host()}:${this.port()}/ws${token ? `?token=${encodeURIComponent(token)}` : ''}`;
   }
 
   /**
@@ -129,7 +157,7 @@ export class ChurchLowerThirds extends InstanceBase {
       this.socketRetry = setTimeout(() => this.listen(), 3000);
     };
     try {
-      ws = this.socket = new WebSocket(`ws://127.0.0.1:${this.port()}/ws`);
+      ws = this.socket = new WebSocket(this.socketUrl());
     } catch {
       return again();
     }
@@ -143,9 +171,13 @@ export class ChurchLowerThirds extends InstanceBase {
   }
 
   async request(method, path, body) {
-    const r = await fetch(`http://127.0.0.1:${this.port()}${path}`, {
+    const token = this.token(),
+      headers = {};
+    if (body) headers['Content-Type'] = 'application/json';
+    if (token) headers['X-CLT-Token'] = token;
+    const r = await fetch(`http://${this.host()}:${this.port()}${path}`, {
       method,
-      headers: body ? { 'Content-Type': 'application/json' } : undefined,
+      headers,
       body: body ? JSON.stringify(body) : undefined,
       signal: AbortSignal.timeout(4000),
     });

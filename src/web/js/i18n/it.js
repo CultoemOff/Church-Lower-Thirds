@@ -581,6 +581,19 @@ export default {
   'Encaixar nos guias ao arrastar': 'Aggancia alle guide durante il trascinamento',
   'As bordas e o centro do elemento grudam no guia mais próximo. Segure Alt para posicionar livre.':
     "I bordi e il centro dell'elemento si agganciano alla guida più vicina. Tieni premuto Alt per posizionarlo liberamente.",
+  'Companion em outro computador': 'Companion su un altro computer',
+  'Desligado, só o Companion instalado neste computador alcança o programa. Ligado, um Companion da mesma rede também alcança, com o código abaixo; o resto do programa continua fechado para a rede. Não funciona pela internet, de fora da rede.':
+    'Spento, solo un Companion installato su questo computer raggiunge il programma. Acceso, anche un Companion della stessa rete lo raggiunge, con il codice qui sotto; il resto del programma resta chiuso alla rete. Non funziona via internet, da fuori della rete.',
+  'Permitir o Companion de outro computador da rede':
+    'Consenti Companion da un altro computer della rete',
+  'Não foi possível abrir para a rede: {reason}': 'Impossibile aprire alla rete: {reason}',
+  'Endereço (Host, no módulo)': 'Indirizzo (Host, nel modulo)',
+  'Copia o endereço': "Copia l'indirizzo",
+  'Código (Token, no módulo)': 'Codice (Token, nel modulo)',
+  'Copia o código': 'Copia il codice',
+  'O Companion que usa o código atual para de funcionar até receber o novo. Continuar?':
+    'Il Companion che usa il codice attuale smette di funzionare finché non riceve quello nuovo. Continuare?',
+  'Novo código gerado': 'Nuovo codice generato',
   'No ar agora': 'In onda ora',
   'No ar': 'In onda',
   'Fora do ar': 'Non in onda',

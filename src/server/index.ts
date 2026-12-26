@@ -16,7 +16,13 @@ import { cp, mkdir, readFile, readdir, rename, writeFile } from 'node:fs/promise
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { WebSocketServer } from 'ws';
-import { refusal } from './guard.js';
+import {
+  networkConfigFrom,
+  networkDecision,
+  newToken,
+  refusal,
+  type NetworkConfig,
+} from './guard.js';
 import { appDataDir, installInfoFile, ownerId, userFilesFolder } from './paths.js';
 import {
   checkForUpdate,
@@ -205,7 +211,18 @@ const server = createServer(app);
 const wss = new WebSocketServer({
   server,
   path: '/ws',
-  verifyClient: ({ req }: { req: IncomingMessage }) => !refusal(req.headers, '/ws'),
+  verifyClient: ({ req }: { req: IncomingMessage }) => {
+    const why = networkDecision(
+      {
+        remoteAddress: req.socket.remoteAddress,
+        headers: req.headers,
+        path: '/ws',
+        token: new URL(req.url || '/ws', 'http://x').searchParams.get('token') || undefined,
+      },
+      networkConfig,
+    );
+    return why === 'local' || why === 'network';
+  },
 });
 const send = (message: object) => {
   const text = JSON.stringify(message);
@@ -218,8 +235,18 @@ wss.on('connection', (ws) => ws.send(JSON.stringify(state())));
 
 app.disable('x-powered-by');
 app.use((q, r, next) => {
-  const why = refusal(q.headers, q.path);
-  if (why) return void r.status(403).json({ error: why });
+  const why = networkDecision(
+    {
+      remoteAddress: q.socket.remoteAddress,
+      headers: q.headers,
+      path: q.path,
+      token: q.get('X-CLT-Token') || undefined,
+    },
+    networkConfig,
+  );
+  if (why === 'unknown') return void r.status(404).end();
+  if (why === 'forbidden')
+    return void r.status(403).json({ error: refusal(q.headers, q.path) || 'Forbidden' });
   // Nothing here is meant to be framed by another site or guessed by content type.
   r.setHeader('X-Content-Type-Options', 'nosniff');
   r.setHeader('Referrer-Policy', 'no-referrer');
@@ -910,6 +937,62 @@ app.post('/api/open-folder', (_q, r) => {
 // leaves it on. Its code and password live in their own file: they are no part of the
 // settings that go to the panels, to a backup or to a shared profile.
 const remoteFile = join(dataDir, 'remote.json');
+// ---- Bitfocus Companion on another computer of the network (guard.ts) ----
+const networkFile = join(dataDir, 'network.json');
+let networkConfig: NetworkConfig | undefined;
+async function saveNetwork() {
+  const tmp = networkFile + '.tmp';
+  await writeFile(tmp, JSON.stringify(networkConfig, null, 2));
+  await rename(tmp, networkFile);
+}
+/** The network too, only while the Companion access is on; this computer alone otherwise. */
+const listenHost = () => (networkConfig?.enabled ? '0.0.0.0' : '127.0.0.1');
+/** Listens again on the other address. The open connections (dock, OBS) are not touched. */
+const relisten = () =>
+  new Promise<void>((ok, fail) => {
+    const host = listenHost(),
+      address = server.address();
+    if (!port || (address && typeof address === 'object' && address.address === host)) return ok();
+    server.close();
+    server.once('error', fail);
+    server.listen(port, host, () => {
+      server.off('error', fail);
+      ok();
+    });
+  });
+function networkInfo(error?: string) {
+  const cfg = (networkConfig ??= networkConfigFrom(undefined)),
+    address = server.address();
+  return {
+    enabled: cfg.enabled,
+    running: !!address && typeof address === 'object' && address.address === '0.0.0.0',
+    token: cfg.token,
+    port,
+    addresses: cfg.enabled ? lanAddresses() : [],
+    error,
+  };
+}
+app.get('/api/network', (_q, r) => r.json(networkInfo()));
+app.post('/api/network', async (q, r) => {
+  try {
+    const b = (q.body || {}) as Record<string, unknown>,
+      next = { ...(networkConfig ??= networkConfigFrom(undefined)) };
+    if (typeof b.enabled === 'boolean') next.enabled = b.enabled;
+    if (b.newToken === true) next.token = newToken();
+    networkConfig = next;
+    await saveNetwork();
+    let error: string | undefined;
+    try {
+      await relisten();
+    } catch (e) {
+      error = (e as Error).message;
+      logError('opening the Companion access on the network', e);
+    }
+    r.json(networkInfo(error));
+  } catch (e) {
+    r.status(500).json({ error: (e as Error).message });
+  }
+});
 const REMOTE_PORT_AFTER = 100;
 let remoteConfig: RemoteConfig = remoteConfigFrom(undefined);
 const remote = createRemote({ webRoot: webDir, config: () => remoteConfig, mainPort: () => port });
@@ -1052,9 +1135,14 @@ const listen = (p: number): Promise<number> =>
     };
     server.once('error', onError);
     server.once('listening', onListening);
-    server.listen(p, '127.0.0.1');
+    server.listen(p, listenHost());
   });
 wss.on('error', () => {});
+networkConfig = networkConfigFrom(
+  await readFile(networkFile, 'utf8')
+    .then((text) => JSON.parse(text))
+    .catch(() => undefined),
+);
 try {
   port = await listen(defaultPort);
 } catch (e) {
@@ -1063,6 +1151,7 @@ try {
 }
 baseUrl = `http://127.0.0.1:${port}`;
 remember(port);
+if (networkConfig.enabled) console.log(`Companion access on the network: port ${port}`);
 remoteConfig = remoteConfigFrom(
   await readFile(remoteFile, 'utf8')
     .then((text) => JSON.parse(text))
