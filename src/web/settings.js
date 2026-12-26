@@ -3429,6 +3429,7 @@ const pages = {
         ),
       ),
       pluginsCard(),
+      networkCard(),
       card(
         'Endereços para outros controles',
         hint(
@@ -4522,6 +4523,101 @@ function pluginsCard() {
         'Salva o plugin na pasta Downloads. No Spresenter: Configurações › Plugins › Instalar (.zip). Ele mostra um elemento quando uma mídia escolhida entra no ar.',
       ),
     ),
+  );
+}
+// ---- Bitfocus Companion on another computer of the network ----
+let networkState = null,
+  networkAsked = false,
+  networkBusy = false,
+  networkNet = '';
+async function networkSet(change, done) {
+  networkBusy = true;
+  const r = await api('/api/network', { method: 'POST', body: change });
+  networkBusy = false;
+  if (r.error) toast(friendly(r.error));
+  else {
+    networkState = r;
+    if (done) toast(t(done));
+  }
+  renderForm();
+}
+function networkCard() {
+  if (!networkAsked) {
+    networkAsked = true;
+    api('/api/network').then((r) => {
+      if (r.error) return;
+      networkState = r;
+      renderForm();
+    });
+  }
+  const s = networkState,
+    on = !!s?.enabled,
+    at = s?.addresses?.includes(networkNet) ? networkNet : s?.addresses?.[0];
+  return card(
+    'Companion em outro computador',
+    hint(
+      'Desligado, só o Companion instalado neste computador alcança o programa. Ligado, um Companion da mesma rede também alcança, com o código abaixo; o resto do programa continua fechado para a rede. Não funciona pela internet, de fora da rede.',
+    ),
+    h(
+      'label',
+      { class: 'field check remoteSwitch' },
+      h('input', {
+        type: 'checkbox',
+        checked: on,
+        disabled: !s || networkBusy,
+        onchange: (e) => networkSet({ enabled: e.target.checked }),
+      }),
+      h('span', {}, 'Permitir o Companion de outro computador da rede'),
+    ),
+    !on
+      ? null
+      : s.error
+        ? h(
+            'p',
+            { class: 'hint bad', 'data-raw': '' },
+            t('Não foi possível abrir para a rede: {reason}', { reason: friendly(s.error) }),
+          )
+        : !at
+          ? hint('Este computador não está em nenhuma rede. Conecte ao Wi-Fi ou ao cabo.', 'bad')
+          : grid(
+              field(
+                'Endereço (Host, no módulo)',
+                s.addresses.length > 1
+                  ? h(
+                      'select',
+                      {
+                        'data-raw': '',
+                        onchange: (e) => {
+                          networkNet = e.target.value;
+                          renderForm();
+                        },
+                      },
+                      s.addresses.map((a) => h('option', { value: a, selected: a === at }, a)),
+                    )
+                  : copyRow(at, { title: 'Copia o endereço' }),
+              ),
+              field('Porta', h('code', { class: 'remoteCode', 'data-raw': '' }, String(s.port))),
+              field('Código (Token, no módulo)', copyRow(s.token, { title: 'Copia o código' })),
+            ),
+    on
+      ? h(
+          'div',
+          { class: 'fillRow remoteActions' },
+          h(
+            'button',
+            {
+              disabled: networkBusy,
+              onclick: () =>
+                confirm(
+                  t(
+                    'O Companion que usa o código atual para de funcionar até receber o novo. Continuar?',
+                  ),
+                ) && networkSet({ newToken: true }, 'Novo código gerado'),
+            },
+            'Gerar novo código',
+          ),
+        )
+      : null,
   );
 }
 function remoteCard() {

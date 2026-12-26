@@ -574,6 +574,19 @@ export default {
   'Encaixar nos guias ao arrastar': 'Snap to the guides while dragging',
   'As bordas e o centro do elemento grudam no guia mais próximo. Segure Alt para posicionar livre.':
     'The edges and the centre of the element stick to the nearest guide. Hold Alt to place it freely.',
+  'Companion em outro computador': 'Companion on another computer',
+  'Desligado, só o Companion instalado neste computador alcança o programa. Ligado, um Companion da mesma rede também alcança, com o código abaixo; o resto do programa continua fechado para a rede. Não funciona pela internet, de fora da rede.':
+    'Off, only a Companion installed on this computer reaches the program. On, a Companion on the same network reaches it too, with the code below; the rest of the program stays closed to the network. It does not work over the internet, from outside the network.',
+  'Permitir o Companion de outro computador da rede':
+    'Allow Companion from another computer on the network',
+  'Não foi possível abrir para a rede: {reason}': 'Could not open to the network: {reason}',
+  'Endereço (Host, no módulo)': 'Address (Host, in the module)',
+  'Copia o endereço': 'Copies the address',
+  'Código (Token, no módulo)': 'Code (Token, in the module)',
+  'Copia o código': 'Copies the code',
+  'O Companion que usa o código atual para de funcionar até receber o novo. Continuar?':
+    'The Companion using the current code stops working until it gets the new one. Continue?',
+  'Novo código gerado': 'New code generated',
   'No ar agora': 'On air now',
   'No ar': 'On air',
   'Fora do ar': 'Off air',

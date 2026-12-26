@@ -1,0 +1,69 @@
+Companion em outro computador
+Companion on another computer
+Companion en otro ordenador
+Companion su un altro computer
+Companion auf einem anderen Computer
+Companion sur un autre ordinateur
+
+Desligado, só o Companion instalado neste computador alcança o programa. Ligado, um Companion da mesma rede também alcança, com o código abaixo; o resto do programa continua fechado para a rede. Não funciona pela internet, de fora da rede.
+Off, only a Companion installed on this computer reaches the program. On, a Companion on the same network reaches it too, with the code below; the rest of the program stays closed to the network. It does not work over the internet, from outside the network.
+Apagado, solo un Companion instalado en este ordenador alcanza el programa. Encendido, un Companion de la misma red también lo alcanza, con el código de abajo; el resto del programa sigue cerrado para la red. No funciona por internet, desde fuera de la red.
+Spento, solo un Companion installato su questo computer raggiunge il programma. Acceso, anche un Companion della stessa rete lo raggiunge, con il codice qui sotto; il resto del programma resta chiuso alla rete. Non funziona via internet, da fuori della rete.
+Aus: nur ein auf diesem Computer installiertes Companion erreicht das Programm. An: auch ein Companion im selben Netzwerk, mit dem Code unten; der Rest des Programms bleibt für das Netzwerk geschlossen. Über das Internet, von außerhalb des Netzwerks, funktioniert es nicht.
+Désactivé : seul un Companion installé sur cet ordinateur atteint le programme. Activé : un Companion du même réseau l’atteint aussi, avec le code ci-dessous ; le reste du programme reste fermé au réseau. Cela ne fonctionne pas par internet, depuis l’extérieur du réseau.
+
+Permitir o Companion de outro computador da rede
+Allow Companion from another computer on the network
+Permitir Companion desde otro ordenador de la red
+Consenti Companion da un altro computer della rete
+Companion von einem anderen Computer im Netzwerk erlauben
+Autoriser Companion depuis un autre ordinateur du réseau
+
+Não foi possível abrir para a rede: {reason}
+Could not open to the network: {reason}
+No se pudo abrir a la red: {reason}
+Impossibile aprire alla rete: {reason}
+Konnte nicht für das Netzwerk geöffnet werden: {reason}
+Impossible d’ouvrir au réseau : {reason}
+
+Endereço (Host, no módulo)
+Address (Host, in the module)
+Dirección (Host, en el módulo)
+Indirizzo (Host, nel modulo)
+Adresse (Host im Modul)
+Adresse (Host, dans le module)
+
+Copia o endereço
+Copies the address
+Copia la dirección
+Copia l'indirizzo
+Kopiert die Adresse
+Copie l’adresse
+
+Código (Token, no módulo)
+Code (Token, in the module)
+Código (Token, en el módulo)
+Codice (Token, nel modulo)
+Code (Token im Modul)
+Code (Token, dans le module)
+
+Copia o código
+Copies the code
+Copia el código
+Copia il codice
+Kopiert den Code
+Copie le code
+
+O Companion que usa o código atual para de funcionar até receber o novo. Continuar?
+The Companion using the current code stops working until it gets the new one. Continue?
+El Companion que usa el código actual deja de funcionar hasta recibir el nuevo. ¿Continuar?
+Il Companion che usa il codice attuale smette di funzionare finché non riceve quello nuovo. Continuare?
+Das Companion mit dem aktuellen Code funktioniert erst wieder, wenn es den neuen erhält. Fortfahren?
+Le Companion qui utilise le code actuel cesse de fonctionner jusqu’à recevoir le nouveau. Continuer ?
+
+Novo código gerado
+New code generated
+Código nuevo generado
+Nuovo codice generato
+Neuer Code erzeugt
+Nouveau code généré

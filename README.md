@@ -141,7 +141,7 @@ The settings open in the browser (`http://127.0.0.1:8795/settings`, or through t
 | Profiles                | Keep separate sets (church name, logo, look, names, offerings and texts) for each service or event |
 | Name list               | Pasted in or imported from a CSV file, with search in the panel                                    |
 | Vertical layout         | Sources of their own at 1080 × 1920 for vertical streams                                           |
-| Stream Deck, Ulanzi, Companion & Spresenter | Plugins that come with the program: keys with the names of your list, lit while the element is on air; in Spresenter, an element goes on air by itself when a chosen media does. Plain HTTP addresses also work, with no plugin |
+| Stream Deck, Ulanzi, Companion & Spresenter | Plugins that come with the program: keys with the names of your list, lit while the element is on air; in Spresenter, an element goes on air by itself when a chosen media does. Plain HTTP addresses also work, with no plugin. **Companion on another computer** of the same network: turn it on in Settings › OBS and shortcuts, which shows the address, port and code for the module's Host and Token fields; only the module's routes answer on the network, with that code |
 | Sharing                 | Custom styles and profiles travel in a file from one church to another                             |
 | Updates                 | The program tells you when there is a new version and updates with one click                       |
 | Languages               | Portuguese (Brazil and Portugal), English, Spanish, French, Italian and German                     |

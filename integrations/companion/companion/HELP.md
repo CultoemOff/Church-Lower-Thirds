@@ -2,11 +2,13 @@
 
 Shows and hides the graphics of [Church Lower Thirds](https://github.com/CultoemOff/Church-Lower-Thirds-Releases), by Culto em Off. The names, the looks and the order of service are set up in Church Lower Thirds; this module only sends commands to it and shows its state.
 
-Church Lower Thirds must be running on the same computer as Companion: it only answers to `127.0.0.1`.
+Church Lower Thirds runs on the same computer as Companion, or on another computer of the same network: for that, turn on **Allow Companion from another computer on the network** in its settings (OBS and shortcuts page), which shows the address, the port and the code to type here.
 
 ## Configuration
 
+- **Host**: `127.0.0.1` when Church Lower Thirds runs on this computer; otherwise the address its settings page shows.
 - **Port**: the port of Church Lower Thirds. It is `8795` unless that port was taken when the program started (the address of the settings page shows it).
+- **Token**: only for another computer, the code its settings page shows. Leave it empty on the same computer.
 
 ## Actions
 
