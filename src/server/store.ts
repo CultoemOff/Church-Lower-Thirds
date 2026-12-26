@@ -100,8 +100,11 @@ export interface SavedCard {
   id: string;
   title: string;
   subtitle: string;
-  /** giving = the church's main way; pixkey = another PIX key (qrText); url = a link or text */
-  qr: 'giving' | 'pixkey' | 'url';
+  /**
+   * giving = the church's main way; pixkey = another PIX key (qrText); url = a link or text;
+   * image = a ready QR picture the church uploaded (qrText holds its /media/ address)
+   */
+  qr: 'giving' | 'pixkey' | 'url' | 'image';
   qrText: string;
 }
 export interface CardDraft {
@@ -424,6 +427,7 @@ export function defaults() {
         giving: { title: 'Dízimos e ofertas', subtitle: 'Aponte a câmera do celular', qrText: '' },
         pixkey: { title: '', subtitle: '', qrText: '' },
         url: { title: '', subtitle: '', qrText: '' },
+        image: { title: '', subtitle: '', qrText: '' },
       } as CardDrafts,
     },
     ticker: {
@@ -796,7 +800,7 @@ const CHOICES: Record<string, string[]> = {
   'raffle.position': PLACES,
   'raffle.mode': ['names', 'numbers'],
   'raffle.reveal': ['all', 'one'],
-  'card.qr': ['giving', 'pixkey', 'url'],
+  'card.qr': ['giving', 'pixkey', 'url', 'image'],
   animation: ANIMATIONS,
   shadow: SHADOWS,
   'top.dateStyle': ['short', 'long', 'numeric'],
@@ -818,6 +822,15 @@ const CHOICES: Record<string, string[]> = {
 };
 /** Stored by versions that only knew PIX. */
 const qrKind = (v: unknown) => (v === 'pix' ? 'giving' : v);
+/** The text of a QR kind: nothing for the main way, an uploaded picture for "image". */
+const qrTextOf = (kind: string, raw: unknown) =>
+  kind === 'giving'
+    ? ''
+    : kind === 'image'
+      ? MEDIA.test(String(raw ?? ''))
+        ? String(raw)
+        : ''
+      : text(raw, 600).trim();
 const text = (v: unknown, max: number) =>
   String(v ?? '')
     .replace(/[\u0000-\u0008\u000b-\u001f]/g, '')
@@ -862,9 +875,9 @@ function clean(def: unknown, raw: unknown, path: string, key: string): unknown {
       one = (kind: string): CardDraft => ({
         title: text(r[kind]?.title, 60).trim(),
         subtitle: text(r[kind]?.subtitle, 90).trim(),
-        qrText: kind === 'giving' ? '' : text(r[kind]?.qrText, 600).trim(),
+        qrText: qrTextOf(kind, r[kind]?.qrText),
       });
-    return { giving: one('giving'), pixkey: one('pixkey'), url: one('url') };
+    return { giving: one('giving'), pixkey: one('pixkey'), url: one('url'), image: one('image') };
   }
   if (path === 'card.saved') {
     const seen = new Set<string>();
@@ -876,8 +889,8 @@ function clean(def: unknown, raw: unknown, path: string, key: string): unknown {
           id: typeof r.id === 'string' && /^[a-z0-9]{4,20}$/i.test(r.id) ? r.id : newId(),
           title: text(r.title, 60).trim(),
           subtitle: text(r.subtitle, 90).trim(),
-          qr: r.qr === 'url' || r.qr === 'pixkey' ? r.qr : 'giving',
-          qrText: text(r.qrText, 600).trim(),
+          qr: r.qr === 'url' || r.qr === 'pixkey' || r.qr === 'image' ? r.qr : 'giving',
+          qrText: qrTextOf(String(r.qr), r.qrText),
         };
         return c.title || c.qrText ? c : undefined;
       })
@@ -957,6 +970,7 @@ function clean(def: unknown, raw: unknown, path: string, key: string): unknown {
     return choices.includes(value) ? value : def;
   }
   if (path === 'giving.image') return MEDIA.test(String(raw)) ? String(raw) : '';
+  if (path === 'card.qrText' && MEDIA.test(String(raw))) return String(raw);
   if (path === 'giving.details')
     return text(raw, 400)
       .split(/\r?\n/)

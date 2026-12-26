@@ -55,6 +55,13 @@ export const fontCss = (font) =>
   (font ? `"${String(font).replace(/["\\]/g, '')}", ` : '') +
   'system-ui, "Segoe UI", Roboto, sans-serif';
 
+/** The picture of a QR of the card or an offering: the main way, a PIX key, a link or an uploaded image. */
+export function cardQr(config, kind, text, options) {
+  if (kind === 'giving') return givingQr(config, options);
+  if (kind === 'image') return /^\/media\//.test(text) ? text : '';
+  return text ? qrUrl(kind === 'pixkey' ? 'pixkey' : 'url', text, options) : '';
+}
+
 export function qrUrl(kind, text, { round = false, stamp = '', dark = '' } = {}) {
   const p = new URLSearchParams({
     kind: kind === 'giving' || kind === 'pixkey' ? kind : 'text',

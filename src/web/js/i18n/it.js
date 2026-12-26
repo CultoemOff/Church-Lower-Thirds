@@ -564,6 +564,16 @@ export default {
   'Endereços para outros controles': 'Indirizzi per altri controlli',
   'Estes endereços mostram e escondem os elementos sem plugin, em qualquer programa que abra um endereço. No Stream Deck, sem o plugin, use a ação "Site" com "Acessar em segundo plano".':
     'Questi indirizzi mostrano e nascondono gli elementi senza plugin, da qualsiasi programma che apra un indirizzo. Su Stream Deck, senza il plugin, usa l\'azione "Sito web" con "Accedi in background".',
+  'Uma imagem de QR Code pronta (enviada por você)':
+    "Un'immagine di codice QR pronta (caricata da te)",
+  'Use a imagem que o banco ou o serviço de pagamentos gerou. Fundo branco e boa resolução leem melhor.':
+    "Usa l'immagine generata dalla banca o dal servizio di pagamento. Sfondo bianco e buona risoluzione si leggono meglio.",
+  'Imagem enviada': 'Immagine caricata',
+  'Imagem do QR Code pronta, do banco ou do serviço de pagamentos':
+    'Immagine di codice QR pronta, dalla banca o dal servizio di pagamento',
+  Imagem: 'Immagine',
+  'Uma imagem de QR Code pronta, enviada por você (do banco ou de um serviço)':
+    "Un'immagine di codice QR pronta, caricata da te (dalla banca o da un servizio)",
   'No ar agora': 'In onda ora',
   'No ar': 'In onda',
   'Fora do ar': 'Non in onda',

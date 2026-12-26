@@ -9,6 +9,7 @@ import {
   givingText,
   onColor,
   qrInk,
+  cardQr,
   qrUrl,
   rgba,
   shadowCss,
@@ -168,7 +169,7 @@ if (thumb) {
       ? {
           title: String(title ?? ''),
           subtitle: String(subtitle ?? ''),
-          qr: ['giving', 'pixkey', 'url'].includes(qr) ? qr : 'giving',
+          qr: ['giving', 'pixkey', 'url', 'image'].includes(qr) ? qr : 'giving',
           qrText: String(qrText ?? ''),
         }
       : null;
@@ -472,17 +473,14 @@ function renderCard() {
   // The plaque draws the QR code in the dark color of the card itself.
   const ink = c.template === 'plaque' ? qrInk(c.fill.a) : '';
   const logo = c.showLogo && config.brand.logo,
-    qr =
-      c.qr === 'giving'
-        ? givingQr(config, { round: c.qrRound, stamp: givingStamp, dark: ink })
-        : c.qrText
-          ? qrUrl(c.qr === 'pixkey' ? 'pixkey' : 'url', c.qrText, { round: c.qrRound, dark: ink })
-          : '',
+    qr = cardQr(config, c.qr, c.qrText, { round: c.qrRound, stamp: givingStamp, dark: ink }),
     key = !c.showKey
       ? ''
       : c.qr === 'giving'
         ? givingText(config)
-        : c.qrText.replace(/^https?:\/\//, '');
+        : c.qr === 'image'
+          ? ''
+          : c.qrText.replace(/^https?:\/\//, '');
   for (const t of root.querySelectorAll('.title, .title2')) t.textContent = c.title;
   $('card', '.sub').textContent = c.subtitle;
   $('card', '.key').textContent = key;

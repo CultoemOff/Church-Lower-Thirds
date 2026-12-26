@@ -1716,3 +1716,14 @@ textarea.raffleList {
 .pluginRow .pluginSaved {
   color: #2fb36b;
 }
+
+/* Small preview of an uploaded QR picture, beside its file input */
+.rowline .qrMini {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 6px;
+  padding: 3px;
+  box-sizing: border-box;
+}
