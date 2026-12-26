@@ -641,6 +641,7 @@ test('the QR card: each kind of QR keeps its own texts', () => {
     giving: { title: 'Dízimos e ofertas', subtitle: 'Aponte a câmera do celular', qrText: '' },
     pixkey: { title: '', subtitle: '', qrText: '' },
     url: { title: '', subtitle: '', qrText: '' },
+    image: { title: '', subtitle: '', qrText: '' },
   });
   // Settings saved before: one title and one text for every kind. They stay with the kind
   // that was in use, and no longer show in the others.
@@ -660,6 +661,7 @@ test('the QR card: each kind of QR keeps its own texts', () => {
       subtitle: 'Mais info: igreja.com',
       qrText: 'https://igreja.com/missoes',
     },
+    image: { title: '', subtitle: '', qrText: '' },
   });
   const main = cleanConfig({ card: { title: 'Ofertas', subtitle: 'Deus abençoe', qr: 'giving' } });
   assert.deepEqual(main.card.drafts.giving, {
@@ -691,6 +693,7 @@ test('the QR card: each kind of QR keeps its own texts', () => {
     giving: { title: 'Ofertas', subtitle: 'Deus abençoe', qrText: '' },
     pixkey: { title: '', subtitle: '', qrText: '' },
     url: { title: 'Inscrições', subtitle: '7', qrText: 'https://x.org' },
+    image: { title: '', subtitle: '', qrText: '' },
   });
 });
 
@@ -701,4 +704,28 @@ test('the order of service can leave the dock; the QR card is not among what lea
   assert.equal(cleanConfig({ enabled: { lower: false } }).enabled.rundown, true);
   assert.deepEqual([...TIMED], ['lower', 'agenda', 'social', 'comment']);
   assert.deepEqual(liveDefaults().card, { on: false });
+});
+
+test('the QR card: an uploaded picture is a kind of QR, kept only as a /media/ address', () => {
+  const c = cleanConfig({
+    card: {
+      qr: 'image',
+      qrText: '/media/0123456789abcdef.png',
+      saved: [
+        { id: 'abcd', title: 'Missões', qr: 'image', qrText: '/media/0123456789abcdef.png' },
+        { id: 'efgh', title: 'Campanha', qr: 'image', qrText: 'https://evil.example/x.png' },
+      ],
+      drafts: { image: { title: 'Missões', subtitle: '', qrText: '/media/0123456789abcdef.png' } },
+    },
+  });
+  assert.equal(c.card.qr, 'image');
+  assert.equal(c.card.qrText, '/media/0123456789abcdef.png');
+  assert.deepEqual(
+    c.card.saved.map((s) => [s.qr, s.qrText]),
+    [
+      ['image', '/media/0123456789abcdef.png'],
+      ['image', ''],
+    ],
+  );
+  assert.equal(c.card.drafts.image.qrText, '/media/0123456789abcdef.png');
 });

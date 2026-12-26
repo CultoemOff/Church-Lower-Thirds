@@ -10,7 +10,7 @@ import {
   toggleTheme,
 } from './js/common.js';
 import { plain, STEP_NAMES, stepText } from './js/lists.js';
-import { givingQr, givingTag, NETWORKS, qrUrl, SOCIAL_ICONS } from './js/look.js';
+import { cardQr, givingTag, NETWORKS, SOCIAL_ICONS } from './js/look.js';
 import { autoLocalize, t, useLanguage } from './js/i18n.js';
 
 // The panel that lives in an OBS dock. Each tab has the text fields on top (or on the left
@@ -380,14 +380,13 @@ function buildLower() {
 }
 
 // ---------- QR / PIX ----------
-const MISSING = { url: 'Escreva o link do QR Code.', pixkey: 'Escreva a chave PIX desta oferta.' };
+const MISSING = {
+  url: 'Escreva o link do QR Code.',
+  pixkey: 'Escreva a chave PIX desta oferta.',
+  image: 'Envie a imagem do QR Code.',
+};
 /** The QR picture of an offering, for the lists ('' when it has none). */
-const offeringQr = (kind, text) =>
-  kind === 'giving'
-    ? givingQr(config)
-    : text
-      ? qrUrl(kind === 'pixkey' ? 'pixkey' : 'url', text)
-      : '';
+const offeringQr = (kind, text) => cardQr(config, kind, text);
 function buildCard() {
   let kind = config.card.qr;
   // Each kind of QR has its own title, text and key or link: choosing another kind shows
@@ -396,6 +395,25 @@ function buildCard() {
   const url = input('', 600),
     title = input('Título', 60),
     sub = input('Texto de apoio', 90);
+  // The "image" kind: the church sends a ready QR picture (from the bank or a service).
+  const file = h('input', {
+    type: 'file',
+    accept: 'image/png,image/jpeg,image/webp,image/svg+xml',
+    class: 'hidden',
+    title: 'Imagem do QR Code pronta, do banco ou do aplicativo de pagamentos',
+    onchange: async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      const r = await api('/api/media', {
+        method: 'POST',
+        raw: f,
+        type: f.type || 'application/octet-stream',
+      });
+      if (r.error) return toast(friendly(r.error));
+      drafts.image.qrText = r.url;
+      send();
+    },
+  });
   const seg = h('div', { class: 'seg' });
   const values = () => ({ ...drafts[kind], qr: kind });
   // The miniature: the card itself, drawn by the same page OBS shows, with what is written
@@ -435,7 +453,8 @@ function buildCard() {
     title.value = d.title;
     sub.value = d.subtitle;
     url.value = d.qrText;
-    url.classList.toggle('hidden', kind === 'giving');
+    url.classList.toggle('hidden', kind === 'giving' || kind === 'image');
+    file.classList.toggle('hidden', kind !== 'image');
     url.placeholder = t(
       kind === 'pixkey' ? 'Chave PIX desta oferta' : 'Link do QR Code: https://…',
     );
@@ -471,6 +490,11 @@ function buildCard() {
             ]
           : []),
         ['url', 'Link', 'QR Code que abre um site, uma inscrição, uma rede social…'],
+        [
+          'image',
+          'Imagem',
+          'Uma imagem de QR Code pronta, enviada por você (do banco ou de um serviço)',
+        ],
       ].map(([v, l, t]) =>
         h(
           'button',
@@ -545,6 +569,7 @@ function buildCard() {
         thumb,
         change,
         url,
+        file,
         h('div', { class: 'pair' }, title, sub),
         h('div', { class: 'actions' }, show, hide, save),
         h(
@@ -582,7 +607,12 @@ function buildCard() {
             c.qrText === s.qrText &&
             c.subtitle === s.subtitle;
           const picture = offeringQr(s.qr, s.qrText),
-            holds = s.qr === 'giving' ? t('Contribuição principal') : s.qrText;
+            holds =
+              s.qr === 'giving'
+                ? t('Contribuição principal')
+                : s.qr === 'image'
+                  ? t('Imagem enviada')
+                  : s.qrText;
           return h(
             'button',
             {
@@ -610,7 +640,13 @@ function buildCard() {
             h(
               'span',
               { class: 'tag' },
-              s.qr === 'giving' ? givingTag(config) : s.qr === 'pixkey' ? 'PIX' : 'LINK',
+              s.qr === 'giving'
+                ? givingTag(config)
+                : s.qr === 'pixkey'
+                  ? 'PIX'
+                  : s.qr === 'image'
+                    ? 'QR'
+                    : 'LINK',
             ),
             mini('×', 'Remover da lista', () => drop('card.saved', s), 'del'),
           );

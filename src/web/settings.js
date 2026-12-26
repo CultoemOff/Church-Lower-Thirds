@@ -1700,6 +1700,7 @@ const qrChoice = (el) => [
         ? [['pixkey', 'Outra chave PIX (uma oferta específica)']]
         : []),
       ['url', 'Um link (site, inscrição, redes sociais)'],
+      ...(el === 'card' ? [['image', 'Uma imagem de QR Code pronta (enviada por você)']] : []),
     ],
     { rerender: true },
   ),
@@ -1709,7 +1710,52 @@ const qrChoice = (el) => [
   get(`${el}.qr`) === 'pixkey'
     ? textInput(`${el}.qrText`, 'Chave PIX desta oferta', { max: 77 })
     : null,
+  get(`${el}.qr`) === 'image' ? qrPictureField(`${el}.qrText`) : null,
 ];
+/** Upload of a ready QR picture for a card or an offering; the path holds its address. */
+const qrPictureField = (path, onDone) =>
+  field(
+    'Imagem do QR Code',
+    h(
+      'div',
+      { class: 'rowline' },
+      h('input', {
+        type: 'file',
+        accept: 'image/png,image/jpeg,image/webp,image/svg+xml',
+        onchange: (e) => uploadQrPicture(e.target.files[0], path, onDone),
+      }),
+      get(path) ? h('img', { src: get(path), alt: '', class: 'qrMini' }) : null,
+      get(path)
+        ? h(
+            'button',
+            {
+              title: 'Tira a imagem enviada',
+              onclick: () => {
+                set(path, '');
+                renderForm();
+              },
+            },
+            'Remover',
+          )
+        : null,
+    ),
+    {
+      wide: true,
+      tip: 'Use a imagem que o banco ou o serviço de pagamentos gerou. Fundo branco e boa resolução leem melhor.',
+    },
+  );
+async function uploadQrPicture(file, path, onDone) {
+  if (!file) return;
+  const r = await api('/api/media', {
+    method: 'POST',
+    raw: file,
+    type: file.type || 'application/octet-stream',
+  });
+  if (r.error) return toast(friendly(r.error));
+  if (onDone) onDone(r.url);
+  else set(path, r.url);
+  renderForm();
+}
 /** The saved offerings: each one a title, a line under it and its own QR code. */
 const savedOfferings = () =>
   card(
@@ -1748,16 +1794,30 @@ const savedOfferings = () =>
               ? [['pixkey', 'Outra chave PIX']]
               : []),
             ['url', 'Link'],
+            ['image', 'Imagem enviada'],
           ].map(([v, l]) => h('option', { value: v, selected: item.qr === v }, l)),
         ),
         item.qr === 'giving'
           ? null
-          : h('input', {
-              value: item.qrText,
-              placeholder: item.qr === 'pixkey' ? 'Chave PIX desta oferta' : 'https://…',
-              maxlength: 600,
-              oninput: (e) => change({ qrText: e.target.value }),
-            }),
+          : item.qr === 'image'
+            ? h(
+                'div',
+                { class: 'rowline' },
+                h('input', {
+                  type: 'file',
+                  accept: 'image/png,image/jpeg,image/webp,image/svg+xml',
+                  title: 'Imagem do QR Code pronta, do banco ou do serviço de pagamentos',
+                  onchange: (e) =>
+                    uploadQrPicture(e.target.files[0], '', (url) => change({ qrText: url })),
+                }),
+                item.qrText ? h('img', { src: item.qrText, alt: '', class: 'qrMini' }) : null,
+              )
+            : h('input', {
+                value: item.qrText,
+                placeholder: item.qr === 'pixkey' ? 'Chave PIX desta oferta' : 'https://…',
+                maxlength: 600,
+                oninput: (e) => change({ qrText: e.target.value }),
+              }),
       ],
     ),
   );

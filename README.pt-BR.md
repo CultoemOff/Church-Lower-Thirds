@@ -36,7 +36,7 @@ São nove elementos. Cada um liga e desliga sozinho, e todos seguem o mesmo tema
 | Elemento            | O que mostra                                                                            |
 | ------------------- | --------------------------------------------------------------------------------------- |
 | Nomes               | Nome e legenda do pregador, cantor ou convidado, digitados na hora ou salvos numa lista |
-| Ofertas e dízimos   | Cartão com QR Code de PIX, de link ou com os dados bancários; várias ofertas salvas     |
+| Ofertas e dízimos   | Cartão com QR Code de PIX, de link, imagem enviada ou com os dados bancários; várias ofertas salvas |
 | Selo superior       | Logo, nome da igreja, "ao vivo", hora, data e recados, num canto da tela                |
 | Barra inferior      | Avisos em texto rolando                                                                 |
 | Agenda              | Dias e horários dos cultos, um dia por vez                                              |
@@ -129,6 +129,7 @@ Durante o culto, o operador só usa o painel, sem sair do OBS.
 - **Chave liga/desliga.** Cinza é fora do ar; vermelha é no ar. O elemento entra e sai com a animação do modelo.
 - **Lista pronta.** Um clique num nome salvo coloca esse nome na tela. Também dá para digitar um nome na hora.
 - **Grupos de nomes.** Os nomes salvos podem ficar em grupos (Pastores, Louvor, Convidados…), que se minimizam. A busca procura em todos os grupos de uma vez.
+- **Sua própria imagem de QR Code.** Além da contribuição principal, de outra chave PIX e de um link, uma oferta pode usar uma imagem de QR Code pronta que você envia (do banco ou de um serviço de pagamentos), no tipo "Imagem" do painel e nas ofertas salvas.
 - **Ofertas com miniatura.** A aba de ofertas mostra o cartão como ele vai ao ar: o QR Code, os textos e as cores. O cartão fica na tela até ser desligado.
 - **Tempo na tela.** Um tempo global tira nomes, redes e comentários sozinhos, e o alfinete fixa o que deve ficar.
 - **Roteiro do culto.** Põe em ordem o que vai ao ar e avança com um clique em "Próximo". Quem não usa pode esconder a aba.

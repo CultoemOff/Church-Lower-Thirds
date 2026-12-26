@@ -1,0 +1,41 @@
+Uma imagem de QR Code pronta (enviada por você)
+A ready QR code picture (uploaded by you)
+Una imagen de código QR lista (enviada por ti)
+Un'immagine di codice QR pronta (caricata da te)
+Ein fertiges QR-Code-Bild (von dir hochgeladen)
+Une image de QR code prête (envoyée par vous)
+
+Use a imagem que o banco ou o serviço de pagamentos gerou. Fundo branco e boa resolução leem melhor.
+Use the picture the bank or the payment service made. A white background and good resolution scan better.
+Usa la imagen que generó el banco o el servicio de pagos. Fondo blanco y buena resolución se leen mejor.
+Usa l'immagine generata dalla banca o dal servizio di pagamento. Sfondo bianco e buona risoluzione si leggono meglio.
+Nutze das Bild, das die Bank oder der Zahlungsdienst erstellt hat. Weißer Hintergrund und gute Auflösung lassen sich besser lesen.
+Utilisez l'image générée par la banque ou le service de paiement. Fond blanc et bonne résolution se lisent mieux.
+
+Imagem enviada
+Uploaded picture
+Imagen enviada
+Immagine caricata
+Hochgeladenes Bild
+Image envoyée
+
+Imagem do QR Code pronta, do banco ou do serviço de pagamentos
+Ready QR code picture, from the bank or the payment service
+Imagen de código QR lista, del banco o del servicio de pagos
+Immagine di codice QR pronta, dalla banca o dal servizio di pagamento
+Fertiges QR-Code-Bild von der Bank oder dem Zahlungsdienst
+Image de QR code prête, de la banque ou du service de paiement
+
+Imagem
+Picture
+Imagen
+Immagine
+Bild
+Image
+
+Uma imagem de QR Code pronta, enviada por você (do banco ou de um serviço)
+A ready QR code picture you upload (from the bank or a service)
+Una imagen de código QR lista, enviada por ti (del banco o de un servicio)
+Un'immagine di codice QR pronta, caricata da te (dalla banca o da un servizio)
+Ein fertiges QR-Code-Bild, das du hochlädst (von der Bank oder einem Dienst)
+Une image de QR code prête, envoyée par vous (de la banque ou d'un service)
