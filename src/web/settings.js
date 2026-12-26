@@ -3218,9 +3218,27 @@ const pages = {
         h('div', { style: 'height:10px' }),
         h(
           'div',
+          { class: 'fillRow' },
+          editorCheck(
+            'editGuides',
+            'Mostrar guias: grade, terços, centro e área segura',
+            'A área segura (5% de cada borda) é onde toda TV e todo celular ainda mostram a imagem.',
+          ),
+          editorCheck(
+            'editSnap',
+            'Encaixar nos guias ao arrastar',
+            'As bordas e o centro do elemento grudam no guia mais próximo. Segure Alt para posicionar livre.',
+          ),
+        ),
+        h(
+          'div',
           { class: 'previewBox editor' + (vertical ? ' tall' : '') },
           h('iframe', {
-            src: '/overlay?preview=all&edit=1' + (vertical ? '&layout=vertical' : ''),
+            src:
+              '/overlay?preview=all&edit=1' +
+              (vertical ? '&layout=vertical' : '') +
+              (editorPref('editGuides') ? '' : '&guides=0') +
+              (editorPref('editSnap') ? '' : '&snap=0'),
             title: 'Editor de posições',
           }),
         ),
@@ -3645,6 +3663,24 @@ function renderMoved() {
     at = controls(old).indexOf(document.activeElement);
   old.replaceWith(tune);
   if (at >= 0) controls(tune)[at]?.focus();
+}
+// The guides and the snapping of the layout editor are a choice of this computer, kept in
+// the browser, not in the church's settings (on by default).
+const editorPref = (key) => localStorage.getItem(key) !== '0';
+function editorCheck(key, label, tip) {
+  return h(
+    'label',
+    { class: 'field check', title: tip },
+    h('input', {
+      type: 'checkbox',
+      checked: editorPref(key),
+      onchange: (e) => {
+        localStorage.setItem(key, e.target.checked ? '1' : '0');
+        renderForm();
+      },
+    }),
+    h('span', {}, label),
+  );
 }
 // The layout editor is the overlay itself (?edit=1) inside this page: when an element is
 // dropped or resized there, it says where, and this page is the one that stores it. Each

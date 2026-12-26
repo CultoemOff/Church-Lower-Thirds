@@ -129,6 +129,7 @@ Durante o culto, o operador só usa o painel, sem sair do OBS.
 - **Chave liga/desliga.** Cinza é fora do ar; vermelha é no ar. O elemento entra e sai com a animação do modelo.
 - **Lista pronta.** Um clique num nome salvo coloca esse nome na tela. Também dá para digitar um nome na hora.
 - **Grupos de nomes.** Os nomes salvos podem ficar em grupos (Pastores, Louvor, Convidados…), que se minimizam. A busca procura em todos os grupos de uma vez.
+- **Guias no editor de posições.** Configurações › Posições na tela desenha a grade, os terços, as linhas de centro e a área segura de 5% sobre a imagem, e os elementos encaixam nelas ao arrastar (Alt para posicionar livre). Dá para desligar os dois.
 - **Sua própria imagem de QR Code.** Além da contribuição principal, de outra chave PIX e de um link, uma oferta pode usar uma imagem de QR Code pronta que você envia (do banco ou de um serviço de pagamentos), no tipo "Imagem" do painel e nas ofertas salvas.
 - **Ofertas com miniatura.** A aba de ofertas mostra o cartão como ele vai ao ar: o QR Code, os textos e as cores. O cartão fica na tela até ser desligado.
 - **Tempo na tela.** Um tempo global tira nomes, redes e comentários sozinhos, e o alfinete fixa o que deve ficar.

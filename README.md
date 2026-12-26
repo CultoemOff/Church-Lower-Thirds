@@ -97,6 +97,7 @@ During the service the operator only uses the panel, without leaving OBS.
 - **On/off switch.** Grey is off air; red is on air. The element comes in and goes out with the animation of the style.
 - **Ready list.** One click on a saved name puts that name on screen. A name can also be typed on the spot.
 - **Groups of names.** Saved names can be kept in groups (Pastors, Worship, Guests…) that fold. The search looks in every group at once.
+- **Guides in the position editor.** Settings › Positions on screen draws a grid, the thirds, the centre lines and the 5% safe area over the picture, and the elements snap to them while dragged (Alt for free placement). Both can be turned off.
 - **Your own QR picture.** Besides the main way of giving, another PIX key and a link, an offering can use a ready QR picture you upload (from the bank or a payment service), in the panel's "Picture" kind and in the saved offerings.
 - **Offerings with a miniature.** The offerings tab shows the card as it goes on air: the QR code, the texts and the colors. The card stays on screen until it is switched off.
 - **Time on screen.** A global time takes names, social networks and comments off by themselves, and the pin keeps what should stay.

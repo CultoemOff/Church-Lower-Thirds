@@ -577,6 +577,13 @@ export default {
   Imagem: 'Imagen',
   'Uma imagem de QR Code pronta, enviada por você (do banco ou de um serviço)':
     'Una imagen de código QR lista, enviada por ti (del banco o de un servicio)',
+  'Mostrar guias: grade, terços, centro e área segura':
+    'Mostrar guías: cuadrícula, tercios, centro y área segura',
+  'A área segura (5% de cada borda) é onde toda TV e todo celular ainda mostram a imagem.':
+    'El área segura (5% desde cada borde) es donde toda TV y todo móvil aún muestran la imagen.',
+  'Encaixar nos guias ao arrastar': 'Ajustar a las guías al arrastrar',
+  'As bordas e o centro do elemento grudam no guia mais próximo. Segure Alt para posicionar livre.':
+    'Los bordes y el centro del elemento se pegan a la guía más cercana. Mantén Alt para colocarlo libre.',
   'No ar agora': 'Al aire ahora',
   'No ar': 'Al aire',
   'Fora do ar': 'Fuera del aire',
